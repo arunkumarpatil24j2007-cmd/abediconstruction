@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AURA RESIDENCES — Ultra-Luxury Architectural Real Estate, Bangalore</title>
+  <meta name="description" content="Immersive architectural real estate in Sadashivanagar, Indiranagar, and Nandi Hills Bangalore. Crafted for elevation and quiet luxury.">
+  
+  <!-- Preconnect to Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,300;0,400;0,600;0,800;0,900;1,300&display=swap" rel="stylesheet">
+  
+  <!-- Lenis Smooth Scroll CDN -->
+  <script src="https://cdn.jsdelivr.net/npm/lenis@1.1.9/dist/lenis.min.js"></script>
+
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- Preloader -->
+  <div id="preloader" class="preloader">
+    <div class="preloader-content">
+      <div class="brand-title">AURA RESIDENCES</div>
+      <div class="loader-bar-bg">
+        <div id="loader-bar" class="loader-bar"></div>
+      </div>
+      <div id="loader-text" class="loader-text">LOADING EXPERIENCE — 0%</div>
+    </div>
+  </div>
+
+  <!-- Minimal Floating Header -->
+  <header class="navbar">
+    <a href="index.html" class="nav-logo">AURA</a>
+    <nav class="nav-links">
+      <a href="index.html" class="active">HOME</a>
+      <a href="properties.html">PROPERTIES</a>
+      <a href="architecture.html">ARCHITECTURE</a>
+      <a href="about.html">ABOUT</a>
+      <a href="contact.html">CONTACT</a>
+    </nav>
+    <a href="contact.html" class="btn-inquire">INQUIRE</a>
+  </header>
+
+  <!-- Hero 152-Frame Canvas Animation Section -->
+  <div id="hero-pin-section" class="hero-pin-section">
+    <div class="sticky-holder">
+      <canvas id="hero-canvas"></canvas>
+
+      <!-- Vignette Overlay -->
+      <div class="overlay-vignette"></div>
+
+      <!-- HUD Elements -->
+      <div id="frame-counter" class="frame-counter">FRAME 001 / 152</div>
+      <div id="scroll-hint" class="scroll-hint">
+        <span id="scroll-hint-text">SCROLL TO DISCOVER</span>
+        <div class="scroll-line"></div>
+      </div>
+
+      <!-- Minimal Transparent White Text Stages -->
+      <div id="text-stage-1" class="text-stage ts-left active">
+        <span class="minimal-tag">SADASHIVANAGAR • BANGALORE</span>
+        <h1 class="minimal-headline">ARCHITECTURAL<br>SANCTUARY</h1>
+        <p class="minimal-subtext">WHERE CRAFTSMANSHIP MEETS UNBOUNDED LUXURY</p>
+      </div>
+
+      <div id="text-stage-2" class="text-stage ts-right">
+        <span class="minimal-tag">INDIRANAGAR • SKY VILLAS</span>
+        <h2 class="minimal-headline">HARMONY OF STEEL,<br>GLASS & NATURE</h2>
+        <p class="minimal-subtext">ENGINEERED TO EMBRACE NATURAL ELEVATION</p>
+      </div>
+
+      <div id="text-stage-3" class="text-stage ts-left">
+        <span class="minimal-tag">NANDI HILLS • PRIVATE ESTATES</span>
+        <h2 class="minimal-headline">UNINTERRUPTED<br>HORIZON VIEWS</h2>
+        <p class="minimal-subtext">EXCLUSIVITY IN EVERY SQUARE FOOT</p>
+      </div>
+
+      <div id="text-stage-4" class="text-stage ts-center">
+        <span class="minimal-tag">BANGALORE'S FINEST ADDRESS</span>
+        <h2 class="minimal-headline">WELCOME TO YOUR<br>PRIVATE ESTATE</h2>
+        <p class="minimal-subtext">SCROLL DOWN TO EXPLORE FEATURED RESIDENCES</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- Main Website Content (Revealed ONLY after Frame 152 completes) -->
+  <section id="next-layout" class="next-layout">
+    
+    <!-- Property Specs Summary -->
+    <div class="specs-wrapper">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">BANGALORE PORTFOLIO SUMMARY</span>
+          <h2 class="section-title">THE SPECIFICATIONS</h2>
+        </div>
+        <div class="specs-grid">
+          <div class="spec-card">
+            <span class="spec-value">6,500</span>
+            <span class="spec-label">SQ FT AVG LIVING AREA</span>
+          </div>
+          <div class="spec-card">
+            <span class="spec-value">05</span>
+            <span class="spec-label">BEDROOM MASTER SUITES</span>
+          </div>
+          <div class="spec-card">
+            <span class="spec-value">360°</span>
+            <span class="spec-label">PANORAMIC VISTA BALCONIES</span>
+          </div>
+          <div class="spec-card">
+            <span class="spec-value">₹28Cr+</span>
+            <span class="spec-label">EXCLUSIVE OFFERING PRICE</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Featured Bangalore Residences Showcase Grid -->
+    <div class="section-padding" style="background-color: #08080c;">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">CURATED COLLECTION</span>
+          <h2 class="section-title">FEATURED BANGALORE DEVELOPMENTS</h2>
+        </div>
+
+        <div class="projects-grid">
+          <!-- Card 1 -->
+          <div class="project-card">
+            <div class="project-img-wrapper">
+              <img src="assets/sadashivanagar_pinnacle.png" alt="Sadashivanagar Pinnacle" class="project-img">
+              <span class="project-badge">SADASHIVANAGAR</span>
+            </div>
+            <div class="project-content">
+              <span class="project-location">NORTH BENGALURU</span>
+              <h3 class="project-title">THE PINNACLE AT SADASHIVANAGAR</h3>
+              <div class="project-specs">
+                <span>7,200 SQ FT</span>
+                <span>5 BEDS</span>
+                <span>DUPLEX PENTHOUSE</span>
+              </div>
+              <div class="project-price">₹42.5 Cr</div>
+              <a href="properties.html" class="btn-card-action">VIEW RESIDENCE SPECS</a>
+            </div>
+          </div>
+
+          <!-- Card 2 -->
+          <div class="project-card">
+            <div class="project-img-wrapper">
+              <img src="assets/indiranagar_sky_villa.png" alt="Indiranagar Sky Villa" class="project-img">
+              <span class="project-badge">INDIRANAGAR</span>
+            </div>
+            <div class="project-content">
+              <span class="project-location">EAST BENGALURU</span>
+              <h3 class="project-title">SKY VILLA AT 100FT ROAD</h3>
+              <div class="project-specs">
+                <span>6,100 SQ FT</span>
+                <span>4 BEDS</span>
+                <span>PRIVATE INFINITY POOL</span>
+              </div>
+              <div class="project-price">₹34.0 Cr</div>
+              <a href="properties.html" class="btn-card-action">VIEW RESIDENCE SPECS</a>
+            </div>
+          </div>
+
+          <!-- Card 3 -->
+          <div class="project-card">
+            <div class="project-img-wrapper">
+              <img src="assets/nandi_hills_estate.png" alt="Nandi Hills Estate" class="project-img">
+              <span class="project-badge">NANDI HILLS</span>
+            </div>
+            <div class="project-content">
+              <span class="project-location">GREATER BENGALURU</span>
+              <h3 class="project-title">ZENITH SANCTUARY ESTATE</h3>
+              <div class="project-specs">
+                <span>12,500 SQ FT</span>
+                <span>6 BEDS</span>
+                <span>1.5 ACRE PRIVATE GROUNDS</span>
+              </div>
+              <div class="project-price">₹58.0 Cr</div>
+              <a href="properties.html" class="btn-card-action">VIEW RESIDENCE SPECS</a>
+            </div>
+          </div>
+        </div>
+
+        <div style="text-align: center; margin-top: 4rem;">
+          <a href="properties.html" class="btn-inquire" style="padding: 1rem 3rem; font-size: 0.75rem;">EXPLORE ENTIRE COLLECTION →</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Architectural Studio & Experience Center Highlight -->
+    <div class="section-padding" style="background-color: #060608; border-top: 1px solid rgba(255,255,255,0.05);">
+      <div class="container" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 4rem; align-items: center;">
+        <div>
+          <span class="section-tag">BANGALORE DESIGN STUDIO</span>
+          <h2 class="section-title" style="margin-bottom: 1.5rem; text-align: left;">THE EXPERIENCE CENTER</h2>
+          <p style="color: var(--text-muted); font-size: 0.9rem; line-height: 1.8; margin-bottom: 2rem;">
+            Step inside our 8,000 sq ft flagship architectural gallery on 100ft Road, Indiranagar. Inspect 1:50 scale architectural physical models, touch imported Italian Statuario marble swatches, and experience our 152-frame 3D VR simulation lounge.
+          </p>
+          <a href="contact.html" class="btn-inquire">BOOK AN EXCLUSIVE STUDIO VISIT</a>
+        </div>
+        <div>
+          <img src="assets/experience_lounge.png" alt="Experience Lounge" style="width: 100%; border-radius: 16px; border: 1px solid rgba(255,255,255,0.1);">
+        </div>
+      </div>
+    </div>
+
+    <!-- Private Concierge Call To Action Form -->
+    <div id="inquire" class="cta-wrapper">
+      <div class="container text-center">
+        <span class="section-tag">PRIVATE INQUIRIES</span>
+        <h2 class="cta-headline">SCHEDULE A PRIVATE SITE VISIT</h2>
+        <p class="cta-subtext">Our Bangalore private client directors are available 7 days a week for discrete consultations.</p>
+        
+        <form class="cta-form" onsubmit="event.preventDefault(); alert('Thank you. A private concierge director will contact you within 2 hours.');">
+          <div class="form-group">
+            <input type="text" placeholder="YOUR FULL NAME" required class="input-field">
+            <input type="email" placeholder="YOUR EMAIL ADDRESS" required class="input-field">
+          </div>
+          <div class="form-group">
+            <input type="tel" placeholder="PHONE NUMBER (+91)" required class="input-field">
+            <select class="input-field" style="background: rgba(255,255,255,0.04); color: #fff;">
+              <option style="background: #000;">PREFERRED LOCATION</option>
+              <option style="background: #000;">Sadashivanagar Pinnacle</option>
+              <option style="background: #000;">Indiranagar Sky Villa</option>
+              <option style="background: #000;">Nandi Hills Estate</option>
+            </select>
+          </div>
+          <button type="submit" class="btn-submit">REQUEST CONFIDENTIAL BRIEFING</button>
+        </form>
+      </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <div class="container">
+        <div class="footer-grid">
+          <div>
+            <div class="footer-brand">AURA RESIDENCES</div>
+            <p class="footer-desc">
+              Pioneering ultra-luxury architectural sanctuaries across Sadashivanagar, Indiranagar, and Nandi Hills in Bengaluru, Karnataka.
+            </p>
+          </div>
+          <div>
+            <h4 class="footer-heading">NAVIGATION</h4>
+            <ul class="footer-links">
+              <li><a href="index.html">Home</a></li>
+              <li><a href="properties.html">The Collection</a></li>
+              <li><a href="architecture.html">Architecture & Craft</a></li>
+              <li><a href="about.html">Our Heritage</a></li>
+              <li><a href="contact.html">Private Concierge</a></li>
+            </ul>
+          </div>
+          <div>
+            <h4 class="footer-heading">LOCATIONS</h4>
+            <ul class="footer-links">
+              <li><a href="properties.html">Sadashivanagar, Bengaluru</a></li>
+              <li><a href="properties.html">100ft Road, Indiranagar</a></li>
+              <li><a href="properties.html">Nandi Hills Sanctuary</a></li>
+              <li><a href="properties.html">EPIP Zone, Whitefield</a></li>
+            </ul>
+          </div>
+          <div>
+            <h4 class="footer-heading">EXPERIENCE CENTER</h4>
+            <p class="footer-desc" style="margin-bottom: 0.8rem;">
+              Aura Design Studio, 100ft Road, Indiranagar, Bengaluru, Karnataka 560038
+            </p>
+            <p class="footer-desc">
+              Direct Line: +91 (80) 4900 8888
+            </p>
+          </div>
+        </div>
+        <div class="footer-bottom">
+          © 2026 AURA RESIDENCES BANGALORE PVT LTD. ALL RIGHTS RESERVED. ARCHITECTURAL LUXURY REDEFINED.
+        </div>
+      </div>
+    </footer>
+
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>

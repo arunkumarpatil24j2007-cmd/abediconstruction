@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>OUR HERITAGE — Aura Residences Bangalore</title>
+  <meta name="description" content="Learn about Aura Residences heritage, leadership, and vision in Bengaluru.">
+  
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;600;800;900&display=swap" rel="stylesheet">
+  
+  <script src="https://cdn.jsdelivr.net/npm/lenis@1.1.9/dist/lenis.min.js"></script>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- Minimal Header -->
+  <header class="navbar">
+    <a href="index.html" class="nav-logo">AURA</a>
+    <nav class="nav-links">
+      <a href="index.html">HOME</a>
+      <a href="properties.html">PROPERTIES</a>
+      <a href="architecture.html">ARCHITECTURE</a>
+      <a href="about.html" class="active">ABOUT</a>
+      <a href="contact.html">CONTACT</a>
+    </nav>
+    <a href="contact.html" class="btn-inquire">INQUIRE</a>
+  </header>
+
+  <!-- Page Banner -->
+  <section class="page-header">
+    <div class="container">
+      <span class="section-tag">OUR STORY</span>
+      <h1 class="page-title">OUR HERITAGE</h1>
+      <p class="page-subtitle">BUILDING SILICON VALLEY OF INDIA’S MOST ICONIC SKYLINE SANCTUARIES</p>
+    </div>
+  </section>
+
+  <!-- About Grid -->
+  <section class="section-padding" style="background-color: #060608;">
+    <div class="container">
+      <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 4rem; align-items: center; margin-bottom: 6rem;">
+        <div>
+          <span class="section-tag">ESTABLISHED 2012</span>
+          <h2 class="section-title" style="text-align: left; margin-bottom: 1.5rem;">CRAFTING UNRIVALED LUXURY</h2>
+          <p style="color: var(--text-muted); font-size: 0.9rem; line-height: 1.8; margin-bottom: 1.5rem;">
+            Founded over a decade ago in Bengaluru, Aura Residences was born out of a single vision: to redefine residential architecture in India through quiet luxury, ultra-low density planning, and timeless craftsmanship.
+          </p>
+          <p style="color: var(--text-muted); font-size: 0.9rem; line-height: 1.8;">
+            We build only one landmark project per year, ensuring every detail — from 152-frame digital twin simulations to hand-chiseled granite facades — receives uncompromised perfection.
+          </p>
+        </div>
+        <div>
+          <img src="assets/sadashivanagar_pinnacle.png" alt="Aura Architecture Landmark" style="width: 100%; border-radius: 16px; border: 1px solid rgba(255,255,255,0.1);">
+        </div>
+      </div>
+
+      <!-- Trust Metrics -->
+      <div class="specs-grid">
+        <div class="spec-card">
+          <span class="spec-value">14+</span>
+          <span class="spec-label">LANDMARK SANCTUARIES DELIVERED</span>
+        </div>
+        <div class="spec-card">
+          <span class="spec-value">100%</span>
+          <span class="spec-label">ON-TIME ARCHITECTURAL DELIVERY</span>
+        </div>
+        <div class="spec-card">
+          <span class="spec-value">₹2,800Cr</span>
+          <span class="spec-label">PORTFOLIO VALUATION</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <div class="footer-brand">AURA RESIDENCES</div>
+          <p class="footer-desc">
+            Pioneering ultra-luxury architectural sanctuaries across Sadashivanagar, Indiranagar, and Nandi Hills in Bengaluru.
+          </p>
+        </div>
+        <div>
+          <h4 class="footer-heading">NAVIGATION</h4>
+          <ul class="footer-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="properties.html">The Collection</a></li>
+            <li><a href="architecture.html">Architecture & Craft</a></li>
+            <li><a href="about.html">Our Heritage</a></li>
+            <li><a href="contact.html">Private Concierge</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="footer-heading">EXPERIENCE CENTER</h4>
+          <p class="footer-desc">
+            Aura Design Studio, 100ft Road, Indiranagar, Bengaluru, Karnataka 560038
+          </p>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        © 2026 AURA RESIDENCES BANGALORE PVT LTD. ALL RIGHTS RESERVED.
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    if (typeof Lenis !== 'undefined') {
+      const lenis = new Lenis({ duration: 1.2, smoothWheel: true });
+      function raf(time) { lenis.raf(time); requestAnimationFrame(raf); }
+      requestAnimationFrame(raf);
+    }
+  </script>
+</body>
+</html>

@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PRIVATE CONCIERGE — Aura Residences Bangalore</title>
+  <meta name="description" content="Schedule a discrete private site tour or consult with our Bangalore architectural directors.">
+  
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;600;800;900&display=swap" rel="stylesheet">
+  
+  <script src="https://cdn.jsdelivr.net/npm/lenis@1.1.9/dist/lenis.min.js"></script>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- Minimal Header -->
+  <header class="navbar">
+    <a href="index.html" class="nav-logo">AURA</a>
+    <nav class="nav-links">
+      <a href="index.html">HOME</a>
+      <a href="properties.html">PROPERTIES</a>
+      <a href="architecture.html">ARCHITECTURE</a>
+      <a href="about.html">ABOUT</a>
+      <a href="contact.html" class="active">CONTACT</a>
+    </nav>
+    <a href="contact.html" class="btn-inquire">INQUIRE</a>
+  </header>
+
+  <!-- Page Banner -->
+  <section class="page-header">
+    <div class="container">
+      <span class="section-tag">DISCRETE CONSULTATIONS</span>
+      <h1 class="page-title">PRIVATE CONCIERGE</h1>
+      <p class="page-subtitle">BANGALORE EXPERIENCE CENTER & GLOBAL ADVISORY DIRECTORS</p>
+    </div>
+  </section>
+
+  <!-- Contact & Studio Info -->
+  <section class="section-padding" style="background-color: #060608;">
+    <div class="container" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 4rem;">
+      
+      <!-- Contact Info Card -->
+      <div>
+        <span class="section-tag">BANGALORE HQ</span>
+        <h2 class="section-title" style="text-align: left; margin-bottom: 2rem;">EXPERIENCE CENTER</h2>
+        
+        <div style="margin-bottom: 2rem;">
+          <h4 style="font-size: 0.75rem; font-weight: 800; letter-spacing: 0.25em; color: var(--text-muted); margin-bottom: 0.5rem; text-transform: uppercase;">ADDRESS</h4>
+          <p style="font-size: 0.95rem; font-weight: 700; line-height: 1.6;">
+            Aura Design Studio & Gallery<br>
+            Plot 420, 100ft Road, Indiranagar<br>
+            Bengaluru, Karnataka 560038, India
+          </p>
+        </div>
+
+        <div style="margin-bottom: 2rem;">
+          <h4 style="font-size: 0.75rem; font-weight: 800; letter-spacing: 0.25em; color: var(--text-muted); margin-bottom: 0.5rem; text-transform: uppercase;">DIRECT VIP CONCIERGE</h4>
+          <p style="font-size: 0.95rem; font-weight: 700; line-height: 1.6;">
+            Phone: +91 (80) 4900 8888 / +91 98450 12345<br>
+            Email: concierge@auraresidences.in
+          </p>
+        </div>
+
+        <div style="margin-bottom: 2rem;">
+          <h4 style="font-size: 0.75rem; font-weight: 800; letter-spacing: 0.25em; color: var(--text-muted); margin-bottom: 0.5rem; text-transform: uppercase;">GALLERY HOURS</h4>
+          <p style="font-size: 0.95rem; font-weight: 700; line-height: 1.6;">
+            Monday – Sunday: 10:00 AM – 8:00 PM IST<br>
+            (Private After-Hours Site Visits Available By Appointment)
+          </p>
+        </div>
+
+        <img src="assets/experience_lounge.png" alt="Aura Experience Lounge" style="width: 100%; border-radius: 16px; border: 1px solid rgba(255,255,255,0.1);">
+      </div>
+
+      <!-- Private Inquiry Form -->
+      <div style="background: var(--bg-surface); padding: 3rem; border-radius: 20px; border: 1px solid var(--border-subtle);">
+        <span class="section-tag" style="margin-bottom: 0.5rem;">CONFIDENTIAL ADVISORY</span>
+        <h3 style="font-size: 1.8rem; font-weight: 900; margin-bottom: 2rem;">REQUEST PRIVATE SITE VISIT</h3>
+
+        <form class="cta-form" style="max-width: 100%;" onsubmit="event.preventDefault(); alert('Your confidential request has been logged. Our Private Client Director will contact you directly.');">
+          <div>
+            <label style="display: block; font-size: 0.68rem; font-weight: 800; letter-spacing: 0.2em; color: var(--text-muted); margin-bottom: 0.6rem;">FULL NAME</label>
+            <input type="text" placeholder="e.g. Vikramaditya Rao" required class="input-field">
+          </div>
+
+          <div>
+            <label style="display: block; font-size: 0.68rem; font-weight: 800; letter-spacing: 0.2em; color: var(--text-muted); margin-bottom: 0.6rem;">EMAIL ADDRESS</label>
+            <input type="email" placeholder="name@company.com" required class="input-field">
+          </div>
+
+          <div>
+            <label style="display: block; font-size: 0.68rem; font-weight: 800; letter-spacing: 0.2em; color: var(--text-muted); margin-bottom: 0.6rem;">PHONE NUMBER (+91)</label>
+            <input type="tel" placeholder="+91 98765 43210" required class="input-field">
+          </div>
+
+          <div>
+            <label style="display: block; font-size: 0.68rem; font-weight: 800; letter-spacing: 0.2em; color: var(--text-muted); margin-bottom: 0.6rem;">INTERESTED PROPERTY</label>
+            <select class="input-field" style="background: rgba(255,255,255,0.04); color: #fff;">
+              <option style="background: #000;">Sadashivanagar Pinnacle (Duplex Penthouse)</option>
+              <option style="background: #000;">Indiranagar Sky Villa (Infinity Pool)</option>
+              <option style="background: #000;">Nandi Hills Zenith Estate (Private Grounds)</option>
+              <option style="background: #000;">Whitefield Aura Sky Mansion</option>
+            </select>
+          </div>
+
+          <div>
+            <label style="display: block; font-size: 0.68rem; font-weight: 800; letter-spacing: 0.2em; color: var(--text-muted); margin-bottom: 0.6rem;">SPECIAL REQUIREMENTS / MESSAGE</label>
+            <textarea placeholder="Please specify preferred site visit dates or architectural inquiries..." class="textarea-field"></textarea>
+          </div>
+
+          <button type="submit" class="btn-submit">SUBMIT CONFIDENTIAL REQUEST</button>
+        </form>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <div class="footer-brand">AURA RESIDENCES</div>
+          <p class="footer-desc">
+            Pioneering ultra-luxury architectural sanctuaries across Sadashivanagar, Indiranagar, and Nandi Hills in Bengaluru.
+          </p>
+        </div>
+        <div>
+          <h4 class="footer-heading">NAVIGATION</h4>
+          <ul class="footer-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="properties.html">The Collection</a></li>
+            <li><a href="architecture.html">Architecture & Craft</a></li>
+            <li><a href="about.html">Our Heritage</a></li>
+            <li><a href="contact.html">Private Concierge</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="footer-heading">EXPERIENCE CENTER</h4>
+          <p class="footer-desc">
+            Aura Design Studio, 100ft Road, Indiranagar, Bengaluru, Karnataka 560038
+          </p>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        © 2026 AURA RESIDENCES BANGALORE PVT LTD. ALL RIGHTS RESERVED.
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    if (typeof Lenis !== 'undefined') {
+      const lenis = new Lenis({ duration: 1.2, smoothWheel: true });
+      function raf(time) { lenis.raf(time); requestAnimationFrame(raf); }
+      requestAnimationFrame(raf);
+    }
+  </script>
+</body>
+</html>

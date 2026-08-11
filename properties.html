@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>THE COLLECTION — Aura Residences Bangalore</title>
+  <meta name="description" content="Explore ultra-luxury sky villas, penthouses, and private hill estates across Bangalore.">
+  
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;600;800;900&display=swap" rel="stylesheet">
+  
+  <script src="https://cdn.jsdelivr.net/npm/lenis@1.1.9/dist/lenis.min.js"></script>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- Minimal Header -->
+  <header class="navbar">
+    <a href="index.html" class="nav-logo">AURA</a>
+    <nav class="nav-links">
+      <a href="index.html">HOME</a>
+      <a href="properties.html" class="active">PROPERTIES</a>
+      <a href="architecture.html">ARCHITECTURE</a>
+      <a href="about.html">ABOUT</a>
+      <a href="contact.html">CONTACT</a>
+    </nav>
+    <a href="contact.html" class="btn-inquire">INQUIRE</a>
+  </header>
+
+  <!-- Page Banner -->
+  <section class="page-header">
+    <div class="container">
+      <span class="section-tag">BANGALORE PORTFOLIO</span>
+      <h1 class="page-title">THE COLLECTION</h1>
+      <p class="page-subtitle">CURATED SKY VILLAS, DUPLEX PENTHOUSES & PRIVATE HILL ESTATES</p>
+    </div>
+  </section>
+
+  <!-- Filterable Portfolio Grid -->
+  <section class="section-padding" style="background-color: #060608;">
+    <div class="container">
+      
+      <!-- Interactive Filter Bar -->
+      <div class="filter-bar">
+        <button class="filter-btn active" onclick="filterCategory('all')">ALL RESIDENCES</button>
+        <button class="filter-btn" onclick="filterCategory('sky-villas')">SKY VILLAS</button>
+        <button class="filter-btn" onclick="filterCategory('penthouses')">PENTHOUSES</button>
+        <button class="filter-btn" onclick="filterCategory('estates')">PRIVATE ESTATES</button>
+      </div>
+
+      <!-- Properties Grid -->
+      <div class="projects-grid" id="properties-grid">
+        
+        <!-- Residence 1 -->
+        <div class="project-card" data-category="penthouses">
+          <div class="project-img-wrapper">
+            <img src="assets/sadashivanagar_pinnacle.png" alt="Sadashivanagar Pinnacle" class="project-img">
+            <span class="project-badge">SADASHIVANAGAR</span>
+          </div>
+          <div class="project-content">
+            <span class="project-location">NORTH BENGALURU</span>
+            <h3 class="project-title">THE PINNACLE AT SADASHIVANAGAR</h3>
+            <p style="color: var(--text-muted); font-size: 0.8rem; margin-bottom: 1rem;">
+              Double-height duplex penthouse overlooking Sankey Tank with private lap pool and Italian statuario marble flooring.
+            </p>
+            <div class="project-specs">
+              <span>7,200 SQ FT</span>
+              <span>5 BEDS</span>
+              <span>FLOOR 24 & 25</span>
+            </div>
+            <div class="project-price">₹42.5 Cr</div>
+            <a href="contact.html" class="btn-card-action">INQUIRE PRIVATELY</a>
+          </div>
+        </div>
+
+        <!-- Residence 2 -->
+        <div class="project-card" data-category="sky-villas">
+          <div class="project-img-wrapper">
+            <img src="assets/indiranagar_sky_villa.png" alt="Indiranagar Sky Villa" class="project-img">
+            <span class="project-badge">INDIRANAGAR</span>
+          </div>
+          <div class="project-content">
+            <span class="project-location">EAST BENGALURU</span>
+            <h3 class="project-title">SKY VILLA AT 100FT ROAD</h3>
+            <p style="color: var(--text-muted); font-size: 0.8rem; margin-bottom: 1rem;">
+              Ultra-exclusive single-floor residence with a 45ft cantilevered private pool over the tree line of Indiranagar.
+            </p>
+            <div class="project-specs">
+              <span>6,100 SQ FT</span>
+              <span>4 BEDS</span>
+              <span>PRIVATE POOL</span>
+            </div>
+            <div class="project-price">₹34.0 Cr</div>
+            <a href="contact.html" class="btn-card-action">INQUIRE PRIVATELY</a>
+          </div>
+        </div>
+
+        <!-- Residence 3 -->
+        <div class="project-card" data-category="estates">
+          <div class="project-img-wrapper">
+            <img src="assets/nandi_hills_estate.png" alt="Nandi Hills Estate" class="project-img">
+            <span class="project-badge">NANDI HILLS</span>
+          </div>
+          <div class="project-content">
+            <span class="project-location">GREATER BENGALURU</span>
+            <h3 class="project-title">ZENITH SANCTUARY ESTATE</h3>
+            <p style="color: var(--text-muted); font-size: 0.8rem; margin-bottom: 1rem;">
+              Contemporary hill-top architectural compound surrounded by 1.5 acres of private botanical gardens and helipad.
+            </p>
+            <div class="project-specs">
+              <span>12,500 SQ FT</span>
+              <span>6 BEDS</span>
+              <span>1.5 ACRES</span>
+            </div>
+            <div class="project-price">₹58.0 Cr</div>
+            <a href="contact.html" class="btn-card-action">INQUIRE PRIVATELY</a>
+          </div>
+        </div>
+
+        <!-- Residence 4 -->
+        <div class="project-card" data-category="sky-villas">
+          <div class="project-img-wrapper">
+            <img src="assets/sadashivanagar_pinnacle.png" alt="Whitefield Sky Mansion" class="project-img">
+            <span class="project-badge">WHITEFIELD</span>
+          </div>
+          <div class="project-content">
+            <span class="project-location">EPIP ZONE, WHITEFIELD</span>
+            <h3 class="project-title">THE AURA SKY MANSION</h3>
+            <p style="color: var(--text-muted); font-size: 0.8rem; margin-bottom: 1rem;">
+              Seamless automated smart residence with private glass elevator and temperature-controlled wine cellar.
+            </p>
+            <div class="project-specs">
+              <span>8,400 SQ FT</span>
+              <span>5 BEDS</span>
+              <span>360° SKY DECK</span>
+            </div>
+            <div class="project-price">₹38.5 Cr</div>
+            <a href="contact.html" class="btn-card-action">INQUIRE PRIVATELY</a>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <div class="footer-brand">AURA RESIDENCES</div>
+          <p class="footer-desc">
+            Pioneering ultra-luxury architectural sanctuaries across Sadashivanagar, Indiranagar, and Nandi Hills in Bengaluru.
+          </p>
+        </div>
+        <div>
+          <h4 class="footer-heading">NAVIGATION</h4>
+          <ul class="footer-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="properties.html">The Collection</a></li>
+            <li><a href="architecture.html">Architecture & Craft</a></li>
+            <li><a href="about.html">Our Heritage</a></li>
+            <li><a href="contact.html">Private Concierge</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="footer-heading">LOCATIONS</h4>
+          <ul class="footer-links">
+            <li><a href="properties.html">Sadashivanagar, Bengaluru</a></li>
+            <li><a href="properties.html">100ft Road, Indiranagar</a></li>
+            <li><a href="properties.html">Nandi Hills Sanctuary</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="footer-heading">EXPERIENCE CENTER</h4>
+          <p class="footer-desc">
+            Aura Design Studio, 100ft Road, Indiranagar, Bengaluru, Karnataka 560038
+          </p>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        © 2026 AURA RESIDENCES BANGALORE PVT LTD. ALL RIGHTS RESERVED.
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    // Simple Client-side Filter
+    function filterCategory(cat) {
+      const buttons = document.querySelectorAll('.filter-btn');
+      buttons.forEach(b => b.classList.remove('active'));
+      event.target.classList.add('active');
+
+      const cards = document.querySelectorAll('#properties-grid .project-card');
+      cards.forEach(c => {
+        if (cat === 'all' || c.getAttribute('data-category') === cat) {
+          c.style.display = 'flex';
+        } else {
+          c.style.display = 'none';
+        }
+      });
+    }
+
+    // Lenis Smooth Scroll Setup
+    if (typeof Lenis !== 'undefined') {
+      const lenis = new Lenis({ duration: 1.2, smoothWheel: true });
+      function raf(time) { lenis.raf(time); requestAnimationFrame(raf); }
+      requestAnimationFrame(raf);
+    }
+  </script>
+</body>
+</html>
