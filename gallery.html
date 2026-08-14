@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>COMPLETED PROJECTS GALLERY — Aura Constructions Kalaburagi</title>
-  <meta name="description" content="Explore completed luxury villas, courtyard residences, and minimal architectural landmarks in Kalaburagi with an interactive 3D orbital wheel gallery.">
+  <title>PORTFOLIO SHOWCASE — Aura Constructions Kalaburagi</title>
+  <meta name="description" content="Explore completed luxury villas, courtyard residences, and minimal architectural landmarks in Kalaburagi.">
   
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -33,63 +33,65 @@
     <a href="contact.html" class="btn-inquire">GET FREE ESTIMATE</a>
   </header>
 
-  <!-- Page Banner -->
+  <!-- Page Header -->
   <section class="page-header">
     <div class="container">
-      <span class="section-tag">MINIMAL ARCHITECTURAL PORTFOLIO</span>
-      <h1 class="page-title">3D ORBITAL IMAGE WHEEL</h1>
-      <p class="page-subtitle">SCROLL DOWN TO ROTATE THE 3D WHEEL & EXPLORE MINIMALIST ARCHITECTURAL SHOWCASES</p>
+      <span class="section-tag">ARCHITECTURAL PORTFOLIO</span>
+      <h1 class="page-title">COMPLETED RESIDENCES & LANDMARKS</h1>
+      <p class="page-subtitle">SCROLL DOWN TO ROTATE THE PORTFOLIO SHOWCASE & EXPLORE COMPLETED DESIGNS</p>
     </div>
   </section>
 
-  <!-- 3D ORBITAL IMAGE WHEEL SECTION (GSAP Component Implementation) -->
+  <!-- ORBITAL IMAGE WHEEL SECTION -->
   <section id="oiw-section" class="oiw-section">
     <div id="oiw-viewport" class="oiw-viewport">
       
-      <!-- 3D Wheel Container -->
-      <div id="oiw-wheel" class="oiw-wheel">
-        
-        <!-- Minimal Card 1 -->
-        <figure class="oiw-item" data-label="Minimal Villa Facade" data-subtitle="Contemporary Minimal Geometric Villa">
-          <div class="oiw-item-bg" style="background-image: url('assets/minimal_villa_facade.png');"></div>
-        </figure>
-
-        <!-- Minimal Card 2 -->
-        <figure class="oiw-item" data-label="Courtyard Water Pool" data-subtitle="Serene Reflection Water Courtyard">
-          <div class="oiw-item-bg" style="background-image: url('assets/minimal_courtyard_water.png');"></div>
-        </figure>
-
-        <!-- Minimal Card 3 -->
-        <figure class="oiw-item" data-label="Teak & Glass Residence" data-subtitle="Teak Wood Louvers & Open Pavilion">
-          <div class="oiw-item-bg" style="background-image: url('assets/house_after_construction.png');"></div>
-        </figure>
-
-        <!-- Minimal Card 4 -->
-        <figure class="oiw-item" data-label="Statuary Living Interior" data-subtitle="Double-Height Marble Sanctuary">
-          <div class="oiw-item-bg" style="background-image: url('assets/gallery_interior_living.png');"></div>
-        </figure>
-
-        <!-- Minimal Card 5 -->
-        <figure class="oiw-item" data-label="Rooftop Infinity Deck" data-subtitle="Cantilevered Lap Pool at Sunset">
-          <div class="oiw-item-bg" style="background-image: url('assets/gallery_terrace_garden.png');"></div>
-        </figure>
-
-        <!-- Minimal Card 6 -->
-        <figure class="oiw-item" data-label="Aiwan-e-Shahi Manor" data-subtitle="Shahabad Stone Legacy Residence">
-          <div class="oiw-item-bg" style="background-image: url('assets/luxury_residential_construction.png');"></div>
-        </figure>
-
+      <div class="section-header text-center" style="margin-bottom: 1rem;">
+        <span class="section-tag">FEATURED PORTFOLIO</span>
+        <h2 class="section-title">PROJECT SHOWCASE</h2>
       </div>
 
-      <!-- Centered Subtitle & Dynamic Title Track -->
-      <div style="position: absolute; bottom: 12vh; left: 0; right: 0; pointer-events: none; z-index: 30; text-align: center;">
-        
-        <!-- Animated Subtitle -->
+      <!-- 3D Wheel Center Container -->
+      <div class="oiw-wheel-center">
+        <div id="oiw-wheel" class="oiw-wheel">
+          <!-- Card 1 -->
+          <figure class="oiw-item" data-label="Minimal Villa Facade" data-subtitle="Contemporary Minimal Geometric Villa">
+            <img src="assets/minimal_villa_facade.png" alt="Minimal Villa Facade" style="width: 100%; height: 100%; object-fit: cover; display: block;">
+          </figure>
+
+          <!-- Card 2 -->
+          <figure class="oiw-item" data-label="Courtyard Water Pool" data-subtitle="Serene Reflection Water Courtyard">
+            <img src="assets/minimal_courtyard_water.png" alt="Courtyard Water Pool" style="width: 100%; height: 100%; object-fit: cover; display: block;">
+          </figure>
+
+          <!-- Card 3 -->
+          <figure class="oiw-item" data-label="Teak & Glass Residence" data-subtitle="Teak Wood Louvers & Open Pavilion">
+            <img src="assets/house_after_construction.png" alt="Teak & Glass Residence" style="width: 100%; height: 100%; object-fit: cover; display: block;">
+          </figure>
+
+          <!-- Card 4 -->
+          <figure class="oiw-item" data-label="Statuario Living Interior" data-subtitle="Double-Height Marble Sanctuary">
+            <img src="assets/gallery_interior_living.png" alt="Statuario Living Interior" style="width: 100%; height: 100%; object-fit: cover; display: block;">
+          </figure>
+
+          <!-- Card 5 -->
+          <figure class="oiw-item" data-label="Rooftop Infinity Deck" data-subtitle="Cantilevered Lap Pool at Sunset">
+            <img src="assets/gallery_terrace_garden.png" alt="Rooftop Infinity Deck" style="width: 100%; height: 100%; object-fit: cover; display: block;">
+          </figure>
+
+          <!-- Card 6 -->
+          <figure class="oiw-item" data-label="Aiwan-e-Shahi Manor" data-subtitle="Shahabad Stone Legacy Residence">
+            <img src="assets/luxury_residential_construction.png" alt="Aiwan-e-Shahi Manor" style="width: 100%; height: 100%; object-fit: cover; display: block;">
+          </figure>
+        </div>
+      </div>
+
+      <!-- Caption & Dynamic Title Track -->
+      <div class="oiw-caption-box">
         <div id="oiw-subtitle" class="oiw-subtitle-text">
           Contemporary Minimal Geometric Villa
         </div>
 
-        <!-- Title Track Mask Container -->
         <div class="oiw-title-viewport">
           <div id="oiw-title-track" class="oiw-title-track">
             <!-- Buttons injected by JS -->
@@ -135,7 +137,7 @@
     </div>
   </footer>
 
-  <!-- GSAP Orbital Image Wheel Implementation matching user's React logic -->
+  <!-- GSAP Orbital Image Wheel Script -->
   <script>
     gsap.registerPlugin(ScrollTrigger);
 
@@ -149,26 +151,15 @@
       if (!section || !wheel || items.length === 0) return;
 
       const total = items.length;
-      const TURNS = 4;
-      const BLUR = 4;
-      const DIM = 40;
-      const BRIGHTNESS_BOOST = 30;
-      const DARKNESS_STRENGTH = 1.05;
-      const MIN_SATURATION = 55;
-      const SATURATION_STRENGTH = 0.6;
-      const FOCUS_SPREAD = 0.34;
-      const SCALE_EFFECT = 0.06;
-      const RADIUS = Math.min(window.innerWidth * 0.825, 1100);
-
+      const TURNS = 3;
       let activeIndex = 0;
-      let previousActive = -1;
+      let wheelScrollTriggerRef = null;
 
-      // GSAP quickTo for smooth title track movement
       const xTo = gsap.quickTo(titleTrack, "x", { duration: 0.62, ease: "power4.out" });
 
       // Build Title Track Buttons
       items.forEach((item, i) => {
-        const label = item.getAttribute('data-label') || `Image ${i+1}`;
+        const label = item.getAttribute('data-label') || `Project ${i+1}`;
         const btn = document.createElement('button');
         btn.type = 'button';
         btn.className = `oiw-title-item ${i === 0 ? 'active' : ''}`;
@@ -181,9 +172,10 @@
       function applyWheelState(progress) {
         const rotation = -progress * TURNS * Math.PI * 2;
         const topAnchor = -Math.PI / 2;
-        const focusArc = Math.PI * FOCUS_SPREAD;
 
-        // Calculate focused index with hysteresis
+        const rx = Math.min(window.innerWidth * 0.38, 450);
+        const ry = 140;
+
         const phaseRaw = total * (0.25 + progress * TURNS);
         const phase = ((phaseRaw % total) + total) % total;
         let focusedIndex = Math.round(phase) % total;
@@ -191,28 +183,29 @@
         items.forEach((card, index) => {
           const base = (index / total) * Math.PI * 2 - Math.PI;
           const theta = base + rotation;
-          const x = Math.cos(theta) * RADIUS;
-          const y = Math.sin(theta) * RADIUS;
+          
+          const x = Math.cos(theta) * rx;
+          const y = Math.sin(theta) * ry;
 
-          // Shortest angular distance to top focus zone
           let diff = theta - topAnchor;
           let distanceToFocus = Math.abs(Math.atan2(Math.sin(diff), Math.cos(diff)));
-          let focusIntensity = Math.min(1, Math.max(0, distanceToFocus / focusArc));
+          let normDist = Math.min(1, distanceToFocus / (Math.PI * 0.4));
 
-          let darkIntensity = Math.min(1, Math.max(0, focusIntensity * DARKNESS_STRENGTH));
-          let saturationIntensity = Math.min(1, Math.max(0, focusIntensity * SATURATION_STRENGTH));
+          let scale = 1.08 - (normDist * 0.25);
+          let opacity = 1 - (normDist * 0.65);
+          let depth = Math.round((1 - normDist) * 100);
+          let tilt = (x / rx) * 8;
 
-          let currentBlur = darkIntensity * BLUR;
-          let peakBrightness = Math.min(220, Math.max(100, 100 + BRIGHTNESS_BOOST));
-          let currentBrightness = DIM + (1 - darkIntensity) * (peakBrightness - DIM);
-          let currentSaturation = MIN_SATURATION + (1 - saturationIntensity) * (100 - MIN_SATURATION);
-          let currentScale = 1 - darkIntensity * SCALE_EFFECT;
-          let depth = Math.min(100, Math.max(0, (1 - focusIntensity) * 100));
-          let tilt = (x / RADIUS) * 8;
-
-          card.style.transform = `translate(${x}px, ${y}px) translate(-50%, -50%) rotate(${tilt}deg) scale(${currentScale})`;
-          card.style.filter = `blur(${currentBlur}px) brightness(${currentBrightness}%) saturate(${currentSaturation}%)`;
-          card.style.zIndex = Math.round(depth);
+          gsap.set(card, {
+            x: x,
+            y: y,
+            xPercent: -50,
+            yPercent: -50,
+            scale: scale,
+            rotate: tilt,
+            opacity: opacity,
+            zIndex: depth
+          });
         });
 
         if (focusedIndex !== activeIndex) {
@@ -234,20 +227,15 @@
             btn.style.transform = 'scale(1)';
           } else if (dist === 1) {
             btn.classList.remove('active');
-            btn.style.opacity = '0.58';
-            btn.style.transform = 'scale(0.96)';
-          } else if (dist === 2) {
-            btn.classList.remove('active');
-            btn.style.opacity = '0.32';
+            btn.style.opacity = '0.6';
             btn.style.transform = 'scale(0.96)';
           } else {
             btn.classList.remove('active');
-            btn.style.opacity = '0.16';
-            btn.style.transform = 'scale(0.96)';
+            btn.style.opacity = '0.3';
+            btn.style.transform = 'scale(0.92)';
           }
         });
 
-        // Center active title button in viewport
         const activeBtn = buttons[idx];
         if (activeBtn) {
           const viewportWidth = titleTrack.parentElement.clientWidth;
@@ -258,16 +246,12 @@
       }
 
       function handleTitleClick(idx) {
-        const scrollTrigger = wheelScrollTriggerRef;
-        if (!scrollTrigger) return;
+        if (!wheelScrollTriggerRef) return;
         const targetProgress = (idx / total) / TURNS;
-        const scrollRange = scrollTrigger.end - scrollTrigger.start;
-        const targetY = scrollTrigger.start + (targetProgress * scrollRange);
-
+        const scrollRange = wheelScrollTriggerRef.end - wheelScrollTriggerRef.start;
+        const targetY = wheelScrollTriggerRef.start + (targetProgress * scrollRange);
         window.scrollTo({ top: targetY, behavior: 'smooth' });
       }
-
-      let wheelScrollTriggerRef = null;
 
       ScrollTrigger.create({
         trigger: section,
