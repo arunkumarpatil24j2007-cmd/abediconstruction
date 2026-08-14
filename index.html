@@ -4,15 +4,17 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>AURA CONSTRUCTIONS KALABURAGI — Building Kalaburagi's Timeless Legacy</title>
-  <meta name="description" content="Kalaburagi's #1 trusted construction company. Specializing in luxury villas, commercial towers, and turnkey Contracting across Sedam Road, Ring Road, Aiwan-e-Shahi, and Gubbi Colony.">
+  <meta name="description" content="Kalaburagi's #1 trusted construction company. Specializing in luxury villas, commercial towers, and turnkey contracting across Sedam Road, Ring Road, Aiwan-e-Shahi, and Gubbi Colony.">
   
   <!-- Preconnect to Google Fonts -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,300;0,400;0,600;0,800;0,900;1,300&display=swap" rel="stylesheet">
   
-  <!-- Lenis Smooth Scroll CDN -->
+  <!-- Lenis & GSAP CDN -->
   <script src="https://cdn.jsdelivr.net/npm/lenis@1.1.9/dist/lenis.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
 
   <link rel="stylesheet" href="styles.css">
 </head>
@@ -43,7 +45,7 @@
     <a href="contact.html" class="btn-inquire">GET FREE ESTIMATE</a>
   </header>
 
-  <!-- Hero 152-Frame Canvas Animation Section (NO FOGGY GLOW & NO FRAME COUNTER) -->
+  <!-- Hero 152-Frame Canvas Animation Section (NO FOGGY GLOW & NO FRAME COUNTER & HIGH-CONTRAST FROSTED STAGE CARDS) -->
   <div id="hero-pin-section" class="hero-pin-section">
     <div class="sticky-holder">
       <canvas id="hero-canvas"></canvas>
@@ -54,32 +56,28 @@
         <div class="scroll-line"></div>
       </div>
 
-      <!-- Text Stage 1: TRUST -->
+      <!-- Text Stage 1: TRUST (No subtext, high-visibility clean card backdrop) -->
       <div id="text-stage-1" class="text-stage ts-left active">
         <span class="minimal-tag">KALABURAGI'S #1 MOST TRUSTED BUILDER</span>
         <h1 class="minimal-headline">ENGINEERING<br>KALABURAGI'S FUTURE</h1>
-        <p class="minimal-subtext">350+ DELIVERED LANDMARKS • 100% KDA & RERA APPROVED • GUARANTEED FIXED BOQ</p>
       </div>
 
-      <!-- Text Stage 2: DESIRE -->
+      <!-- Text Stage 2: DESIRE (No subtext, high-visibility clean card backdrop) -->
       <div id="text-stage-2" class="text-stage ts-right">
         <span class="minimal-tag">SEDAM ROAD • AIWAN-E-SHAHI • RING ROAD</span>
         <h2 class="minimal-headline">WHERE SHAHABAD STONE<br>MEETS ITALIAN ELEGANCE</h2>
-        <p class="minimal-subtext">BESPOKE COURTYARD VILLAS & HIGH-RISE COMMERCIAL HUBS</p>
       </div>
 
-      <!-- Text Stage 3: ASPIRATION -->
+      <!-- Text Stage 3: ASPIRATION (No subtext, high-visibility clean card backdrop) -->
       <div id="text-stage-3" class="text-stage ts-left">
         <span class="minimal-tag">BUILD YOUR FAMILY'S TIMELESS LEGACY</span>
         <h2 class="minimal-headline">CRAFTING LANDMARKS<br>THAT STAND FOR DECADES</h2>
-        <p class="minimal-subtext">INSPIRING KALABURAGI'S VISIONARY FAMILIES & BUSINESS LEADERS</p>
       </div>
 
-      <!-- Text Stage 4: CALL TO ACTION -->
+      <!-- Text Stage 4: CALL TO ACTION (No subtext, high-visibility clean card backdrop) -->
       <div id="text-stage-4" class="text-stage ts-center">
         <span class="minimal-tag">READY TO BUILD IN KALABURAGI?</span>
         <h2 class="minimal-headline">YOUR DREAM PROJECT<br>STARTS HERE</h2>
-        <p class="minimal-subtext">SCROLL DOWN FOR INSTANT KALABURAGI COST CALCULATOR & FREE BOQ</p>
       </div>
     </div>
   </div>
@@ -246,129 +244,63 @@
       </div>
     </div>
 
-    <!-- Featured Kalaburagi Projects Showcase -->
-    <div class="section-padding" style="background-color: var(--bg-color);">
-      <div class="container">
-        <div class="section-header">
-          <span class="section-tag">ARCHITECTURAL MARVELS IN KALABURAGI</span>
-          <h2 class="section-title">FEATURED KALABURAGI LANDMARKS</h2>
+    <!-- 3D ORBITAL IMAGE WHEEL PORTFOLIO SHOWCASE SECTION -->
+    <section id="oiw-section" class="oiw-section">
+      <div id="oiw-viewport" class="oiw-viewport">
+        
+        <div style="position: absolute; top: 8vh; left: 0; right: 0; z-index: 10; text-align: center;">
+          <span class="section-tag">MINIMAL ARCHITECTURAL SHOWCASE</span>
+          <h2 class="section-title">3D ORBITAL PORTFOLIO WHEEL</h2>
         </div>
 
-        <div class="projects-grid">
-          <!-- Landmark 1: Aiwan-e-Shahi -->
-          <div class="project-card">
-            <div class="project-img-wrapper">
-              <img src="assets/luxury_residential_construction.png" alt="Royal Estate Aiwan-e-Shahi" class="project-img">
-              <span class="project-badge">AIWAN-E-SHAHI</span>
-            </div>
-            <div class="project-content">
-              <span class="project-location">OFFICERS LAYOUT • KALABURAGI</span>
-              <h3 class="project-title">THE ROYAL ESTATE AT AIWAN-E-SHAHI</h3>
-              <p style="color: var(--text-muted); font-size: 0.8rem; margin-bottom: 0.8rem;">
-                Bespoke 12,000 sq ft courtyard villa with royal Shahabad stone masonry, Italian statuario marble flooring, and private glass terrace.
-              </p>
-              <div class="project-specs">
-                <span>12,000 SQ FT</span>
-                <span>COURTYARD POOL</span>
-                <span>SHAHABAD CRAFT</span>
-              </div>
-              <div class="project-price">Scope: ₹3.8 Cr</div>
-              <a href="architecture.html" class="btn-card-action">EXPLORE PROJECT DETAILS</a>
-            </div>
+        <!-- 3D Wheel Container -->
+        <div id="oiw-wheel" class="oiw-wheel">
+          <!-- Minimal Card 1 -->
+          <figure class="oiw-item" data-label="Minimal Villa Facade" data-subtitle="Contemporary Minimal Geometric Villa">
+            <div class="oiw-item-bg" style="background-image: url('assets/minimal_villa_facade.png');"></div>
+          </figure>
+
+          <!-- Minimal Card 2 -->
+          <figure class="oiw-item" data-label="Courtyard Water Pool" data-subtitle="Serene Reflection Water Courtyard">
+            <div class="oiw-item-bg" style="background-image: url('assets/minimal_courtyard_water.png');"></div>
+          </figure>
+
+          <!-- Minimal Card 3 -->
+          <figure class="oiw-item" data-label="Teak & Glass Residence" data-subtitle="Teak Wood Louvers & Open Pavilion">
+            <div class="oiw-item-bg" style="background-image: url('assets/house_after_construction.png');"></div>
+          </figure>
+
+          <!-- Minimal Card 4 -->
+          <figure class="oiw-item" data-label="Statuary Living Interior" data-subtitle="Double-Height Marble Sanctuary">
+            <div class="oiw-item-bg" style="background-image: url('assets/gallery_interior_living.png');"></div>
+          </figure>
+
+          <!-- Minimal Card 5 -->
+          <figure class="oiw-item" data-label="Rooftop Infinity Deck" data-subtitle="Cantilevered Lap Pool at Sunset">
+            <div class="oiw-item-bg" style="background-image: url('assets/gallery_terrace_garden.png');"></div>
+          </figure>
+
+          <!-- Minimal Card 6 -->
+          <figure class="oiw-item" data-label="Aiwan-e-Shahi Manor" data-subtitle="Shahabad Stone Legacy Residence">
+            <div class="oiw-item-bg" style="background-image: url('assets/luxury_residential_construction.png');"></div>
+          </figure>
+        </div>
+
+        <!-- Centered Subtitle & Dynamic Title Track -->
+        <div style="position: absolute; bottom: 10vh; left: 0; right: 0; pointer-events: none; z-index: 30; text-align: center;">
+          <div id="oiw-subtitle" class="oiw-subtitle-text">
+            Contemporary Minimal Geometric Villa
           </div>
 
-          <!-- Landmark 2: Sedam Road Commercial -->
-          <div class="project-card">
-            <div class="project-img-wrapper">
-              <img src="assets/commercial_tower_construction.png" alt="Sedam Road Commercial Tower" class="project-img">
-              <span class="project-badge">SEDAM ROAD</span>
-            </div>
-            <div class="project-content">
-              <span class="project-location">COMMERCIAL HUB • KALABURAGI</span>
-              <h3 class="project-title">SEDAM ROAD COMMERCIAL TECH TOWER</h3>
-              <p style="color: var(--text-muted); font-size: 0.8rem; margin-bottom: 0.8rem;">
-                12-story Grade-A corporate tower featuring 180,000 sq ft of column-free showroom & office spaces with double-glazed thermal curtain walls.
-              </p>
-              <div class="project-specs">
-                <span>180,000 SQ FT</span>
-                <span>12 FLOORS</span>
-                <span>GRADE-A STEEL</span>
-              </div>
-              <div class="project-price">Scope: ₹48 Cr</div>
-              <a href="architecture.html" class="btn-card-action">EXPLORE PROJECT DETAILS</a>
-            </div>
-          </div>
-
-          <!-- Landmark 3: Ring Road Infra Span -->
-          <div class="project-card">
-            <div class="project-img-wrapper">
-              <img src="assets/heavy_infra_bridge.png" alt="Ring Road Infrastructure Span" class="project-img">
-              <span class="project-badge">RING ROAD</span>
-            </div>
-            <div class="project-content">
-              <span class="project-location">RING ROAD CORRIDOR • KALABURAGI</span>
-              <h3 class="project-title">KALABURAGI RING ROAD INFRA SPAN</h3>
-              <p style="color: var(--text-muted); font-size: 0.8rem; margin-bottom: 0.8rem;">
-                3.5 KM elevated flyover and heavy civil junction built with pre-stressed M80 concrete girders to connect Kalaburagi's expanding industrial corridor.
-              </p>
-              <div class="project-specs">
-                <span>3.5 KM SPAN</span>
-                <span>M80 CONCRETE</span>
-                <span>50-YR WARRANTY</span>
-              </div>
-              <div class="project-price">Scope: ₹120 Cr</div>
-              <a href="architecture.html" class="btn-card-action">EXPLORE PROJECT DETAILS</a>
-            </div>
-          </div>
-
-          <!-- Landmark 4: Gubbi Colony Manor -->
-          <div class="project-card">
-            <div class="project-img-wrapper">
-              <img src="assets/construction_machinery_fleet.png" alt="Gubbi Colony Executive Manor" class="project-img">
-              <span class="project-badge">GUBBI COLONY</span>
-            </div>
-            <div class="project-content">
-              <span class="project-location">JAY NAGAR / GUBBI COLONY</span>
-              <h3 class="project-title">GUBBI COLONY EXECUTIVE MANOR</h3>
-              <p style="color: var(--text-muted); font-size: 0.8rem; margin-bottom: 0.8rem;">
-                Contemporary 6,500 sq ft luxury family residence with smart home automation, solar power integration, and landscaped terrace gardens.
-              </p>
-              <div class="project-specs">
-                <span>6,500 SQ FT</span>
-                <span>SMART HOME</span>
-                <span>TERRACE GARDEN</span>
-              </div>
-              <div class="project-price">Scope: ₹1.9 Cr</div>
-              <a href="architecture.html" class="btn-card-action">EXPLORE PROJECT DETAILS</a>
+          <div class="oiw-title-viewport">
+            <div id="oiw-title-track" class="oiw-title-track">
+              <!-- Injected by JS -->
             </div>
           </div>
         </div>
 
-        <div style="text-align: center; margin-top: 4rem;">
-          <a href="architecture.html" class="btn-inquire" style="padding: 1rem 3rem; font-size: 0.75rem;">VIEW FULL KALABURAGI PORTFOLIO →</a>
-        </div>
       </div>
-    </div>
-
-    <!-- ASPIRATION & HERITAGE SECTION -->
-    <div class="section-padding" style="background-color: #ffffff; border-top: 1px solid rgba(0,0,0,0.06);">
-      <div class="container" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 4rem; align-items: center;">
-        <div>
-          <span class="section-tag">BUILDING FOR GENERATIONS</span>
-          <h2 class="section-title" style="text-align: left; margin-bottom: 1.5rem;">DONT JUST BUILD A HOUSE.<br>CONSTRUCT YOUR FAMILY'S LEGACY.</h2>
-          <p style="color: var(--text-muted); font-size: 0.95rem; line-height: 1.8; margin-bottom: 1.5rem;">
-            Kalaburagi is rapidly growing into North Karnataka's premier economic and educational powerhouse. A home or commercial building constructed by Aura is more than just concrete and steel—it is a statement of your hard-won success, prestige, and vision for your family's future.
-          </p>
-          <p style="color: var(--text-muted); font-size: 0.9rem; line-height: 1.8; margin-bottom: 2rem;">
-            We combine centuries-old Shahabad stone durability with modern earthquake-resistant structural engineering, giving you a legacy property that remains pristine for over 50 years.
-          </p>
-          <a href="about.html" class="btn-inquire" style="background: var(--gold-accent); color: #ffffff; border-color: var(--gold-accent);">DISCOVER OUR KALABURAGI HERITAGE</a>
-        </div>
-        <div>
-          <img src="assets/luxury_residential_construction.png" alt="Kalaburagi Aspirational Home" style="width: 100%; border-radius: 16px; border: 1px solid rgba(200,134,16,0.3); box-shadow: 0 10px 30px rgba(0,0,0,0.08);">
-        </div>
-      </div>
-    </div>
+    </section>
 
     <!-- CONSULTATION BOOKING SYSTEM (Screenshot 2 Design Reference) -->
     <div id="inquire" class="cta-wrapper">
@@ -515,5 +447,149 @@
   </section>
 
   <script src="script.js"></script>
+
+  <!-- Orbital Image Wheel Animation Script -->
+  <script>
+    gsap.registerPlugin(ScrollTrigger);
+
+    (function() {
+      const section = document.getElementById('oiw-section');
+      const wheel = document.getElementById('oiw-wheel');
+      const items = Array.from(document.querySelectorAll('#oiw-section .oiw-item'));
+      const subtitleElem = document.getElementById('oiw-subtitle');
+      const titleTrack = document.getElementById('oiw-title-track');
+
+      if (!section || !wheel || items.length === 0) return;
+
+      const total = items.length;
+      const TURNS = 4;
+      const BLUR = 4;
+      const DIM = 40;
+      const BRIGHTNESS_BOOST = 30;
+      const DARKNESS_STRENGTH = 1.05;
+      const MIN_SATURATION = 55;
+      const SATURATION_STRENGTH = 0.6;
+      const FOCUS_SPREAD = 0.34;
+      const SCALE_EFFECT = 0.06;
+      const RADIUS = Math.min(window.innerWidth * 0.825, 1100);
+
+      let activeIndex = 0;
+      const xTo = gsap.quickTo(titleTrack, "x", { duration: 0.62, ease: "power4.out" });
+
+      items.forEach((item, i) => {
+        const label = item.getAttribute('data-label') || `Image ${i+1}`;
+        const btn = document.createElement('button');
+        btn.type = 'button';
+        btn.className = `oiw-title-item ${i === 0 ? 'active' : ''}`;
+        btn.setAttribute('data-index', i);
+        btn.textContent = label;
+        btn.onclick = () => handleTitleClick(i);
+        titleTrack.appendChild(btn);
+      });
+
+      function applyWheelState(progress) {
+        const rotation = -progress * TURNS * Math.PI * 2;
+        const topAnchor = -Math.PI / 2;
+        const focusArc = Math.PI * FOCUS_SPREAD;
+
+        const phaseRaw = total * (0.25 + progress * TURNS);
+        const phase = ((phaseRaw % total) + total) % total;
+        let focusedIndex = Math.round(phase) % total;
+
+        items.forEach((card, index) => {
+          const base = (index / total) * Math.PI * 2 - Math.PI;
+          const theta = base + rotation;
+          const x = Math.cos(theta) * RADIUS;
+          const y = Math.sin(theta) * RADIUS;
+
+          let diff = theta - topAnchor;
+          let distanceToFocus = Math.abs(Math.atan2(Math.sin(diff), Math.cos(diff)));
+          let focusIntensity = Math.min(1, Math.max(0, distanceToFocus / focusArc));
+
+          let darkIntensity = Math.min(1, Math.max(0, focusIntensity * DARKNESS_STRENGTH));
+          let saturationIntensity = Math.min(1, Math.max(0, focusIntensity * SATURATION_STRENGTH));
+
+          let currentBlur = darkIntensity * BLUR;
+          let peakBrightness = Math.min(220, Math.max(100, 100 + BRIGHTNESS_BOOST));
+          let currentBrightness = DIM + (1 - darkIntensity) * (peakBrightness - DIM);
+          let currentSaturation = MIN_SATURATION + (1 - saturationIntensity) * (100 - MIN_SATURATION);
+          let currentScale = 1 - darkIntensity * SCALE_EFFECT;
+          let depth = Math.min(100, Math.max(0, (1 - focusIntensity) * 100));
+          let tilt = (x / RADIUS) * 8;
+
+          card.style.transform = `translate(${x}px, ${y}px) translate(-50%, -50%) rotate(${tilt}deg) scale(${currentScale})`;
+          card.style.filter = `blur(${currentBlur}px) brightness(${currentBrightness}%) saturate(${currentSaturation}%)`;
+          card.style.zIndex = Math.round(depth);
+        });
+
+        if (focusedIndex !== activeIndex) {
+          activeIndex = focusedIndex;
+          updateTitleTrack(activeIndex);
+        }
+      }
+
+      function updateTitleTrack(idx) {
+        const subtitle = items[idx]?.getAttribute('data-subtitle') || '';
+        if (subtitleElem) subtitleElem.textContent = subtitle;
+
+        const buttons = titleTrack.querySelectorAll('.oiw-title-item');
+        buttons.forEach((btn, i) => {
+          const dist = Math.abs(i - idx);
+          if (dist === 0) {
+            btn.classList.add('active');
+            btn.style.opacity = '1';
+            btn.style.transform = 'scale(1)';
+          } else if (dist === 1) {
+            btn.classList.remove('active');
+            btn.style.opacity = '0.58';
+            btn.style.transform = 'scale(0.96)';
+          } else if (dist === 2) {
+            btn.classList.remove('active');
+            btn.style.opacity = '0.32';
+            btn.style.transform = 'scale(0.96)';
+          } else {
+            btn.classList.remove('active');
+            btn.style.opacity = '0.16';
+            btn.style.transform = 'scale(0.96)';
+          }
+        });
+
+        const activeBtn = buttons[idx];
+        if (activeBtn) {
+          const viewportWidth = titleTrack.parentElement.clientWidth;
+          const activeCenter = activeBtn.offsetLeft + (activeBtn.offsetWidth / 2);
+          const targetX = Math.round((viewportWidth / 2) - activeCenter);
+          xTo(targetX);
+        }
+      }
+
+      function handleTitleClick(idx) {
+        if (!wheelScrollTriggerRef) return;
+        const targetProgress = (idx / total) / TURNS;
+        const scrollRange = wheelScrollTriggerRef.end - wheelScrollTriggerRef.start;
+        const targetY = wheelScrollTriggerRef.start + (targetProgress * scrollRange);
+        window.scrollTo({ top: targetY, behavior: 'smooth' });
+      }
+
+      let wheelScrollTriggerRef = null;
+
+      ScrollTrigger.create({
+        trigger: section,
+        start: 'top top',
+        end: 'bottom bottom',
+        scrub: true,
+        onUpdate: (self) => {
+          applyWheelState(self.progress);
+        },
+        onInit: (self) => {
+          wheelScrollTriggerRef = self;
+          applyWheelState(0);
+        }
+      });
+
+      applyWheelState(0);
+      updateTitleTrack(0);
+    })();
+  </script>
 </body>
 </html>

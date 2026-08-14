@@ -255,12 +255,12 @@ body {
   z-index: 1;
 }
 
-/* NO FOGGY GLOW EFFECT - Set overlay-vignette to completely hidden */
+/* NO FOGGY GLOW EFFECT */
 .overlay-vignette {
   display: none !important;
 }
 
-/* NO FRAME COUNTER - Set frame-counter to completely hidden */
+/* NO FRAME COUNTER */
 .frame-counter {
   display: none !important;
 }
@@ -318,20 +318,27 @@ body {
 }
 
 /* --------------------------------------------------------------------------
-   Text Stages (Hero Light Overlays)
+   Text Stages — Clean Frosted Backdrop Cards & High Contrast Visibility
    -------------------------------------------------------------------------- */
 .text-stage {
   position: absolute;
   z-index: 5;
-  max-width: 900px;
+  max-width: 820px;
   width: 85%;
   pointer-events: none;
-  background: transparent !important;
-  border: none !important;
   opacity: 0;
   transform: translateY(50px);
   will-change: transform, opacity;
   transition: opacity 0.65s var(--transition-ease), transform 0.65s var(--transition-ease);
+
+  /* Clean White Frosted Backdrop Card - Maximum Contrast & Zero Foggy Glow */
+  background: rgba(255, 255, 255, 0.94) !important;
+  backdrop-filter: blur(20px) !important;
+  -webkit-backdrop-filter: blur(20px) !important;
+  padding: 2.5rem 3.2rem;
+  border-radius: 28px;
+  border: 1px solid rgba(0, 0, 0, 0.08) !important;
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.12);
 }
 
 .text-stage.ts-left {
@@ -379,37 +386,32 @@ body {
 
 .minimal-tag {
   display: inline-block;
-  font-size: clamp(0.65rem, 1.5vw, 0.75rem);
+  font-size: clamp(0.65rem, 1.4vw, 0.75rem);
   font-weight: 800;
   letter-spacing: 0.35em;
   color: var(--gold-accent);
-  background: rgba(255, 255, 255, 0.95);
+  background: rgba(200, 134, 16, 0.08);
   padding: 0.4rem 1.2rem;
   border-radius: 30px;
   border: 1px solid rgba(200, 134, 16, 0.3);
-  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
   margin-bottom: 1rem;
   text-transform: uppercase;
 }
 
 .minimal-headline {
-  font-size: clamp(2rem, 5.5vw, 5.8rem);
+  font-size: clamp(1.8rem, 4.5vw, 4.5rem);
   font-weight: 900;
-  line-height: 1.05;
+  line-height: 1.08;
   letter-spacing: -0.03em;
   color: #111318;
   text-transform: uppercase;
-  text-shadow: 0 2px 25px rgba(255, 255, 255, 0.95), 0 0 50px rgba(255, 255, 255, 0.9);
-  margin-bottom: 0.8rem;
+  text-shadow: none !important; /* NO FOGGY TEXT SHADOW */
+  margin-bottom: 0;
 }
 
+/* HIDE SMALL SUBTEXT EVERYWHERE AS REQUESTED */
 .minimal-subtext {
-  font-size: clamp(0.72rem, 1.6vw, 0.88rem);
-  font-weight: 800;
-  letter-spacing: 0.22em;
-  color: #2d3748;
-  text-transform: uppercase;
-  text-shadow: 0 1px 15px rgba(255, 255, 255, 0.95);
+  display: none !important;
 }
 
 /* --------------------------------------------------------------------------
@@ -601,36 +603,6 @@ body {
   color: #ffffff;
 }
 
-/* Portfolio Filters */
-.filter-bar {
-  display: flex;
-  justify-content: center;
-  gap: 0.8rem;
-  margin-bottom: 3.5rem;
-  flex-wrap: wrap;
-}
-
-.filter-btn {
-  background: #ffffff;
-  border: 1px solid rgba(0, 0, 0, 0.12);
-  color: var(--text-muted);
-  padding: 0.65rem 1.5rem;
-  border-radius: 40px;
-  font-size: 0.7rem;
-  font-weight: 800;
-  letter-spacing: 0.18em;
-  cursor: pointer;
-  transition: all 0.3s ease;
-  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.02);
-}
-
-.filter-btn:hover,
-.filter-btn.active {
-  background: var(--text-white);
-  color: #ffffff;
-  border-color: var(--text-white);
-}
-
 /* Specs Grid */
 .specs-grid {
   display: grid;
@@ -758,7 +730,7 @@ body {
 }
 
 /* --------------------------------------------------------------------------
-   PILL SELECTOR CONSULTATION SYSTEM (Second Screenshot Design Reference)
+   PILL SELECTOR CONSULTATION SYSTEM
    -------------------------------------------------------------------------- */
 .pill-selector-group {
   display: flex;
@@ -796,7 +768,7 @@ body {
 }
 
 .pill-preview-headline {
-  font-size: clamp(2.5rem, 5vw, 4rem);
+  font-size: clamp(2.2rem, 4.5vw, 3.8rem);
   font-weight: 900;
   letter-spacing: -0.03em;
   color: #111318;
@@ -894,12 +866,12 @@ body {
 }
 
 /* --------------------------------------------------------------------------
-   ORBITAL IMAGE WHEEL GALLERY (3D Scroll Animation Page)
+   ORBITAL IMAGE WHEEL GALLERY (GSAP Component Implementation)
    -------------------------------------------------------------------------- */
 .oiw-section {
   position: relative;
   width: 100%;
-  height: 350vh;
+  height: 330vh;
   background: var(--bg-color);
 }
 
@@ -914,27 +886,18 @@ body {
 .oiw-wheel {
   position: absolute;
   left: 50%;
-  bottom: -900px;
-  width: 1600px;
-  height: 1600px;
+  bottom: -75%;
   transform: translateX(-50%);
-  perspective: 1200px;
-}
-
-@media (max-width: 1024px) {
-  .oiw-wheel {
-    bottom: -650px;
-    width: 1200px;
-    height: 1200px;
-  }
+  width: clamp(900px, 165vw, 2400px);
+  height: clamp(900px, 165vw, 2400px);
 }
 
 .oiw-item {
   position: absolute;
   left: 50%;
   top: 50%;
-  width: 260px;
-  height: 350px;
+  width: 220px;
+  height: 300px;
   margin: 0;
   border-radius: 16px;
   overflow: hidden;
@@ -951,32 +914,62 @@ body {
   background-position: center;
 }
 
+/* Title Track Container Mask */
+.oiw-title-viewport {
+  pointer-events: auto;
+  margin: 0 auto;
+  width: min(92vw, 760px);
+  overflow: hidden;
+  padding: 0.25rem 0;
+  -webkit-mask-image: linear-gradient(to right, transparent 0%, black 14%, black 86%, transparent 100%);
+  mask-image: linear-gradient(to right, transparent 0%, black 14%, black 86%, transparent 100%);
+}
+
+.oiw-title-track {
+  display: flex;
+  width: max-content;
+  align-items: center;
+  will-change: transform;
+}
+
 .oiw-title-item {
+  margin-right: 0.75rem;
   display: inline-flex;
+  shrink: 0;
+  cursor: pointer;
   align-items: center;
   justify-content: center;
   white-space: nowrap;
-  border-radius: 40px;
-  border: 1px solid rgba(17, 19, 24, 0.25);
-  padding: 0.6rem 1.6rem;
-  font-size: clamp(0.95rem, 2vw, 1.6rem);
-  font-weight: 800;
-  color: #111318;
-  cursor: pointer;
-  transition: all 0.3s ease;
-  margin-right: 0.8rem;
+  border-radius: 9999px;
+  border: 1px solid rgba(17, 19, 24, 0.28);
+  padding: 0.6rem 1.8rem;
+  text-align: center;
+  line-height: 1;
+  font-size: clamp(1.05rem, 2.25vw, 2rem);
+  font-weight: 600;
+  letter-spacing: -0.02em;
+  color: rgba(17, 19, 24, 0.45);
   background: #ffffff;
-  box-shadow: 0 2px 10px rgba(0,0,0,0.03);
+  transition: opacity 0.3s ease, transform 0.3s ease, color 0.3s ease, border-color 0.3s ease;
 }
 
 .oiw-title-item.active {
-  background: #111318;
-  color: #ffffff;
-  border-color: #111318;
-  box-shadow: 0 4px 20px rgba(17,19,24,0.2);
+  border-color: rgba(17, 19, 24, 0.4);
+  color: #111318;
+  opacity: 1 !important;
+  transform: scale(1) !important;
 }
 
-/* Footer (Dark Anchored Charcoal Footer for Premium Contrast) */
+/* Subtitle character reveal styling */
+.oiw-subtitle-text {
+  margin-bottom: 0.5rem;
+  font-size: clamp(0.8rem, 1vw, 0.95rem);
+  letter-spacing: 0.04em;
+  color: rgba(17, 19, 24, 0.55);
+  font-weight: 700;
+}
+
+/* Footer */
 .footer {
   background: #111318;
   color: #ffffff;
@@ -1044,10 +1037,7 @@ body {
   color: rgba(255, 255, 255, 0.45);
 }
 
-/* --------------------------------------------------------------------------
-   Responsive Breakpoints
-   -------------------------------------------------------------------------- */
-
+/* Responsive Breakpoints */
 @media (max-width: 1024px) {
   .navbar {
     padding: 1.2rem 2rem;
@@ -1086,6 +1076,7 @@ body {
     right: 2rem !important;
     width: auto !important;
     text-align: left !important;
+    padding: 1.8rem 2rem !important;
   }
   .text-stage.ts-right,
   .text-stage.ts-center {
