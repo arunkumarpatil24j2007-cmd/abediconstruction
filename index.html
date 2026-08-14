@@ -45,7 +45,7 @@
     <a href="contact.html" class="btn-inquire">GET FREE ESTIMATE</a>
   </header>
 
-  <!-- Hero 152-Frame Canvas Animation Section (NO FOGGY GLOW, NO FRAME COUNTER & PURE TEXT - NO BACKGROUND SQUARE) -->
+  <!-- Hero 152-Frame Canvas Animation Section (NO FOGGY GLOW, NO FRAME COUNTER & TRANSLUCENT BOX WITHOUT BORDER) -->
   <div id="hero-pin-section" class="hero-pin-section">
     <div class="sticky-holder">
       <canvas id="hero-canvas"></canvas>
@@ -56,25 +56,25 @@
         <div class="scroll-line"></div>
       </div>
 
-      <!-- Text Stage 1: TRUST (No background square, pure crisp text) -->
+      <!-- Text Stage 1: TRUST (Translucent box without border) -->
       <div id="text-stage-1" class="text-stage ts-left active">
         <span class="minimal-tag">KALABURAGI'S #1 MOST TRUSTED BUILDER</span>
         <h1 class="minimal-headline">ENGINEERING<br>KALABURAGI'S FUTURE</h1>
       </div>
 
-      <!-- Text Stage 2: DESIRE (No background square, pure crisp text) -->
+      <!-- Text Stage 2: DESIRE (Translucent box without border) -->
       <div id="text-stage-2" class="text-stage ts-right">
         <span class="minimal-tag">SEDAM ROAD • AIWAN-E-SHAHI • RING ROAD</span>
         <h2 class="minimal-headline">WHERE SHAHABAD STONE<br>MEETS ITALIAN ELEGANCE</h2>
       </div>
 
-      <!-- Text Stage 3: ASPIRATION (No background square, pure crisp text) -->
+      <!-- Text Stage 3: ASPIRATION (Translucent box without border) -->
       <div id="text-stage-3" class="text-stage ts-left">
         <span class="minimal-tag">BUILD YOUR FAMILY'S TIMELESS LEGACY</span>
         <h2 class="minimal-headline">CRAFTING LANDMARKS<br>THAT STAND FOR DECADES</h2>
       </div>
 
-      <!-- Text Stage 4: CALL TO ACTION (No background square, pure crisp text) -->
+      <!-- Text Stage 4: CALL TO ACTION (Translucent box without border) -->
       <div id="text-stage-4" class="text-stage ts-center">
         <span class="minimal-tag">READY TO BUILD IN KALABURAGI?</span>
         <h2 class="minimal-headline">YOUR DREAM PROJECT<br>STARTS HERE</h2>
@@ -113,260 +113,424 @@
       </div>
     </div>
 
-    <!-- OPTIMIZED LIVSPACE-INSPIRED HOUSE CONSTRUCTION PRICE CALCULATOR -->
-    <div class="section-padding" style="background-color: #ffffff; border-top: 1px solid var(--border-subtle); border-bottom: 1px solid var(--border-subtle);">
-      <div class="container" style="max-width: 1080px;">
-        <div class="section-header text-center" style="margin-bottom: 2.5rem;">
-          <span class="section-tag">HOUSE CONSTRUCTION COST ESTIMATOR</span>
-          <h2 class="section-title">KALABURAGI HOUSE CONSTRUCTION CALCULATOR</h2>
-          <p style="color: var(--text-muted); font-size: 0.9rem; max-width: 650px; margin: 0.5rem auto 0;">
-            Customize your floors, plot area, quality package, and optional add-ons to generate your instant structural BOQ estimate.
+    <!-- HOMEPAGE PROJECT SHOWCASE — VERTICAL CARD STACKING ANIMATION (Matching Ref Images 1, 2, 3) -->
+    <section id="stacking-section" class="stacking-section">
+      <div class="container">
+        <div class="section-header text-center" style="margin-bottom: 2rem;">
+          <span class="section-tag">FEATURED LANDMARKS</span>
+          <h2 class="section-title">COMPLETED SHOWCASES</h2>
+          <p style="color: var(--text-muted); font-size: 0.9rem; max-width: 600px; margin: 0.5rem auto 0;">
+            Scroll to explore our iconic luxury villas and engineering achievements in Kalaburagi.
           </p>
         </div>
 
-        <div style="background: #ffffff; padding: 3rem; border-radius: 24px; border: 1px solid rgba(200,134,16,0.3); box-shadow: 0 12px 40px rgba(0,0,0,0.06);">
-          
-          <!-- Step 1: Floors Selector -->
-          <div style="margin-bottom: 2rem;">
-            <label style="display: block; font-size: 0.72rem; font-weight: 800; letter-spacing: 0.18em; color: var(--gold-accent); margin-bottom: 0.8rem; text-transform: uppercase;">STEP 1: SELECT NUMBER OF FLOORS</label>
-            <div style="display: flex; gap: 0.8rem; flex-wrap: wrap;">
-              <button type="button" onclick="selectFloorType(1, 1.0, this)" style="background: #111318; color: #fff; border: 1px solid #111318; padding: 0.6rem 1.4rem; border-radius: 30px; font-size: 0.75rem; font-weight: 700; cursor: pointer;">1 Story (Ground)</button>
-              <button type="button" onclick="selectFloorType(2, 1.85, this)" style="background: rgba(0,0,0,0.04); color: #111318; border: 1px solid rgba(0,0,0,0.12); padding: 0.6rem 1.4rem; border-radius: 30px; font-size: 0.75rem; font-weight: 700; cursor: pointer;">2 Story Villa (G+1)</button>
-              <button type="button" onclick="selectFloorType(3, 2.7, this)" style="background: rgba(0,0,0,0.04); color: #111318; border: 1px solid rgba(0,0,0,0.12); padding: 0.6rem 1.4rem; border-radius: 30px; font-size: 0.75rem; font-weight: 700; cursor: pointer;">3 Story Mansion (G+2)</button>
-              <button type="button" onclick="selectFloorType(4, 3.5, this)" style="background: rgba(0,0,0,0.04); color: #111318; border: 1px solid rgba(0,0,0,0.12); padding: 0.6rem 1.4rem; border-radius: 30px; font-size: 0.75rem; font-weight: 700; cursor: pointer;">Duplex Villa + Terrace</button>
-            </div>
-          </div>
-
-          <!-- Step 2: Plot Area / Dimensions -->
-          <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 2rem; margin-bottom: 2.5rem;">
-            <div>
-              <label style="display: block; font-size: 0.72rem; font-weight: 800; letter-spacing: 0.18em; color: var(--gold-accent); margin-bottom: 0.6rem; text-transform: uppercase;">STEP 2: BUILT-UP AREA (SQ FT)</label>
-              <input type="number" id="calc-sqft" value="2400" min="500" max="50000" class="input-field" oninput="calculateKalaburagiCost()" style="font-size: 1.2rem; font-weight: 900; color: #111318;">
-              <div style="display: flex; gap: 0.5rem; margin-top: 0.8rem;">
-                <button type="button" onclick="setSqft(1200)" style="background: #f1f3f7; border: 1px solid rgba(0,0,0,0.12); color: #111; padding: 0.35rem 0.7rem; border-radius: 6px; font-size: 0.7rem; cursor: pointer;">30x40 (1,200)</button>
-                <button type="button" onclick="setSqft(2400)" style="background: #f1f3f7; border: 1px solid rgba(0,0,0,0.12); color: #111; padding: 0.35rem 0.7rem; border-radius: 6px; font-size: 0.7rem; cursor: pointer;">40x60 (2,400)</button>
-                <button type="button" onclick="setSqft(4000)" style="background: #f1f3f7; border: 1px solid rgba(0,0,0,0.12); color: #111; padding: 0.35rem 0.7rem; border-radius: 6px; font-size: 0.7rem; cursor: pointer;">50x80 (4,000)</button>
-              </div>
-            </div>
-
-            <div>
-              <label style="display: block; font-size: 0.72rem; font-weight: 800; letter-spacing: 0.18em; color: var(--gold-accent); margin-bottom: 0.6rem; text-transform: uppercase;">KALABURAGI LOCATION</label>
-              <select id="calc-location" onchange="calculateKalaburagiCost()" class="input-field" style="background: #ffffff; color: #111318; font-size: 0.95rem; font-weight: 700;">
-                <option style="background: #ffffff; color: #111;" value="sedam">Sedam Road (Commercial & Villa Hub)</option>
-                <option style="background: #ffffff; color: #111;" value="aiwan">Aiwan-e-Shahi / Officers Layout</option>
-                <option style="background: #ffffff; color: #111;" value="ring">Ring Road Corridor</option>
-                <option style="background: #ffffff; color: #111;" value="gubbi">Gubbi Colony / Jay Nagar</option>
-                <option style="background: #ffffff; color: #111;" value="station">Station Road / MSK Mill Area</option>
-                <option style="background: #ffffff; color: #111;" value="textile">Textile & Industrial Park Zone</option>
-              </select>
-            </div>
-          </div>
-
-          <!-- Step 3: Package Tiers Cards -->
-          <div style="margin-bottom: 2.5rem;">
-            <label style="display: block; font-size: 0.72rem; font-weight: 800; letter-spacing: 0.18em; color: var(--gold-accent); margin-bottom: 1rem; text-transform: uppercase;">STEP 3: CHOOSE PACKAGE TIER</label>
+        <div class="stacking-viewport">
+          <div id="stacking-cards-container" class="stacking-cards-container">
             
-            <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 1.5rem;">
-              <!-- Classic Package -->
-              <div class="package-card" onclick="selectPackage(1950, this)" style="border: 1px solid rgba(0,0,0,0.08); border-radius: 16px; padding: 1.5rem; cursor: pointer; transition: all 0.3s ease; background: #ffffff;">
-                <span style="font-size: 0.65rem; font-weight: 800; letter-spacing: 0.2em; color: var(--text-muted); display: block; margin-bottom: 0.4rem;">CLASSIC ESSENTIAL</span>
-                <h4 style="font-size: 1.3rem; font-weight: 900; color: #111318; margin-bottom: 0.6rem;">₹1,950 <span style="font-size: 0.75rem; font-weight: 600;">/ sqft</span></h4>
-                <ul style="font-size: 0.72rem; color: var(--text-muted); line-height: 1.6; padding-left: 1.2rem; margin: 0;">
-                  <li>Fe-550D TMT Steel & UltraTech Cement</li>
-                  <li>Vitrified Tiles (4x2 ft)</li>
-                  <li>Teak Wood Frame Doors</li>
-                </ul>
+            <!-- Card 01+ -->
+            <div class="stacking-card" style="z-index: 10;">
+              <div class="stacking-card-header">
+                <span class="stacking-card-badge">01+</span>
+                <div class="stacking-card-icon">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/></svg>
+                </div>
               </div>
-
-              <!-- Royal Luxury Package -->
-              <div class="package-card" onclick="selectPackage(2650, this)" style="border: 1px solid var(--gold-accent); border-radius: 16px; padding: 1.5rem; cursor: pointer; transition: all 0.3s ease; background: rgba(200,134,16,0.04);">
-                <span style="font-size: 0.65rem; font-weight: 800; letter-spacing: 0.2em; color: var(--gold-accent); display: block; margin-bottom: 0.4rem;">ROYAL LUXURY (POPULAR)</span>
-                <h4 style="font-size: 1.3rem; font-weight: 900; color: #111318; margin-bottom: 0.6rem;">₹2,650 <span style="font-size: 0.75rem; font-weight: 600;">/ sqft</span></h4>
-                <ul style="font-size: 0.72rem; color: var(--text-muted); line-height: 1.6; padding-left: 1.2rem; margin: 0;">
-                  <li>Shahabad Cladding & Italian Marble</li>
-                  <li>Kohler Sanitary & UPVC Windows</li>
-                  <li>Bespoke Teak Main Door</li>
-                </ul>
-              </div>
-
-              <!-- Imperial Package -->
-              <div class="package-card" onclick="selectPackage(3450, this)" style="border: 1px solid rgba(0,0,0,0.08); border-radius: 16px; padding: 1.5rem; cursor: pointer; transition: all 0.3s ease; background: #ffffff;">
-                <span style="font-size: 0.65rem; font-weight: 800; letter-spacing: 0.2em; color: var(--text-muted); display: block; margin-bottom: 0.4rem;">IMPERIAL SIGNATURE</span>
-                <h4 style="font-size: 1.3rem; font-weight: 900; color: #111318; margin-bottom: 0.6rem;">₹3,450 <span style="font-size: 0.75rem; font-weight: 600;">/ sqft</span></h4>
-                <ul style="font-size: 0.72rem; color: var(--text-muted); line-height: 1.6; padding-left: 1.2rem; margin: 0;">
-                  <li>Double Height Courtyard & Pool</li>
-                  <li>Smart Automation & Structural Glass</li>
-                  <li>Custom Italian Statuario Slabs</li>
-                </ul>
+              <img src="assets/minimal_villa_facade.png" alt="Minimal Villa Facade" class="stacking-card-image">
+              <div class="stacking-card-body">
+                <h3 class="stacking-card-title">Minimal Villa Facade</h3>
+                <span class="stacking-card-subtitle">Contemporary Geometric Villa • Sedam Road</span>
               </div>
             </div>
-          </div>
 
-          <!-- Step 4: Add-On Customizations -->
-          <div style="margin-bottom: 2.5rem;">
-            <label style="display: block; font-size: 0.72rem; font-weight: 800; letter-spacing: 0.18em; color: var(--gold-accent); margin-bottom: 0.8rem; text-transform: uppercase;">STEP 4: OPTIONAL ADD-ONS</label>
-            <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 1rem;">
-              <label style="display: flex; align-items: center; gap: 0.6rem; font-size: 0.75rem; font-weight: 700; color: #111318; cursor: pointer;">
-                <input type="checkbox" id="addon-solar" onchange="calculateKalaburagiCost()"> Solar Rooftop (+₹1.8L)
-              </label>
-              <label style="display: flex; align-items: center; gap: 0.6rem; font-size: 0.75rem; font-weight: 700; color: #111318; cursor: pointer;">
-                <input type="checkbox" id="addon-sump" onchange="calculateKalaburagiCost()" checked> Concrete Sump 15k L (+₹1.2L)
-              </label>
-              <label style="display: flex; align-items: center; gap: 0.6rem; font-size: 0.75rem; font-weight: 700; color: #111318; cursor: pointer;">
-                <input type="checkbox" id="addon-smart" onchange="calculateKalaburagiCost()"> Smart Automation (+₹2.5L)
-              </label>
-              <label style="display: flex; align-items: center; gap: 0.6rem; font-size: 0.75rem; font-weight: 700; color: #111318; cursor: pointer;">
-                <input type="checkbox" id="addon-garden" onchange="calculateKalaburagiCost()"> Terrace Garden (+₹1.5L)
-              </label>
+            <!-- Card 02+ -->
+            <div class="stacking-card" style="z-index: 20;">
+              <div class="stacking-card-header">
+                <span class="stacking-card-badge">02+</span>
+                <div class="stacking-card-icon">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+                </div>
+              </div>
+              <img src="assets/minimal_courtyard_water.png" alt="Courtyard Water Pool" class="stacking-card-image">
+              <div class="stacking-card-body">
+                <h3 class="stacking-card-title">Courtyard Water Sanctuary</h3>
+                <span class="stacking-card-subtitle">Serene Reflection Water Courtyard • Aiwan-e-Shahi</span>
+              </div>
             </div>
-          </div>
 
-          <!-- Hidden Tier Select for sync -->
-          <select id="calc-tier" onchange="calculateKalaburagiCost()" style="display:none;">
-            <option value="1950">1950</option>
-            <option value="2650" selected>2650</option>
-            <option value="3450">3450</option>
-          </select>
-
-          <!-- Total Result Banner -->
-          <div style="background: rgba(200,134,16,0.06); border: 1px dashed var(--gold-accent); padding: 1.8rem; border-radius: 16px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 1.5rem;">
-            <div>
-              <span style="font-size: 0.7rem; font-weight: 800; letter-spacing: 0.2em; color: var(--text-muted); display: block; text-transform: uppercase;">ESTIMATED TOTAL HOUSE CONSTRUCTION COST</span>
-              <div id="calc-result" style="font-size: 2.4rem; font-weight: 900; color: #111318; font-family: var(--font-family);">₹64.80 Lakhs</div>
-              <span id="calc-breakdown-text" style="font-size: 0.75rem; color: var(--gold-accent); font-weight: 700;">Includes Fe-550D TMT Steel, UltraTech Cement, Shahabad Cladding & Selected Add-ons.</span>
+            <!-- Card 03+ -->
+            <div class="stacking-card" style="z-index: 30;">
+              <div class="stacking-card-header">
+                <span class="stacking-card-badge">03+</span>
+                <div class="stacking-card-icon">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M9 3v18"/></svg>
+                </div>
+              </div>
+              <img src="assets/house_after_construction.png" alt="Teak & Glass Residence" class="stacking-card-image">
+              <div class="stacking-card-body">
+                <h3 class="stacking-card-title">Teak & Glass Pavilion</h3>
+                <span class="stacking-card-subtitle">Teak Wood Louvers & Open Living • Ring Road</span>
+              </div>
             </div>
-            <div>
-              <a href="contact.html" class="btn-inquire" style="background: var(--gold-accent); color: #ffffff; border-color: var(--gold-accent); font-size: 0.82rem; padding: 0.9rem 2.2rem;">CLAIM DETAILED ITEMISED BOQ →</a>
+
+            <!-- Card 04+ -->
+            <div class="stacking-card" style="z-index: 40;">
+              <div class="stacking-card-header">
+                <span class="stacking-card-badge">04+</span>
+                <div class="stacking-card-icon">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                </div>
+              </div>
+              <img src="assets/gallery_interior_living.png" alt="Statuario Living Interior" class="stacking-card-image">
+              <div class="stacking-card-body">
+                <h3 class="stacking-card-title">Statuario Living Hall</h3>
+                <span class="stacking-card-subtitle">Double-Height Italian Marble Sanctuary • Gubbi Colony</span>
+              </div>
             </div>
-          </div>
 
-        </div>
-      </div>
-    </div>
+            <!-- Card 05+ -->
+            <div class="stacking-card" style="z-index: 50;">
+              <div class="stacking-card-header">
+                <span class="stacking-card-badge">05+</span>
+                <div class="stacking-card-icon">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/></svg>
+                </div>
+              </div>
+              <img src="assets/luxury_residential_construction.png" alt="Aiwan-e-Shahi Manor" class="stacking-card-image">
+              <div class="stacking-card-body">
+                <h3 class="stacking-card-title">Aiwan-e-Shahi Heritage Manor</h3>
+                <span class="stacking-card-subtitle">Shahabad Stone Legacy Villa • Officers Sector</span>
+              </div>
+            </div>
 
-    <!-- ORBITAL IMAGE WHEEL PORTFOLIO SHOWCASE SECTION -->
-    <section id="oiw-section" class="oiw-section">
-      <div id="oiw-viewport" class="oiw-viewport">
-        
-        <div class="section-header text-center" style="margin-bottom: 1rem;">
-          <span class="section-tag">ARCHITECTURAL PORTFOLIO</span>
-          <h2 class="section-title">COMPLETED SHOWCASES</h2>
-        </div>
-
-        <!-- 3D Wheel Center Container -->
-        <div class="oiw-wheel-center">
-          <div id="oiw-wheel" class="oiw-wheel">
-            <!-- Card 1 -->
-            <figure class="oiw-item" data-label="Minimal Villa Facade" data-subtitle="Contemporary Minimal Geometric Villa">
-              <img src="assets/minimal_villa_facade.png" alt="Minimal Villa Facade" style="width: 100%; height: 100%; object-fit: cover; display: block;">
-            </figure>
-
-            <!-- Card 2 -->
-            <figure class="oiw-item" data-label="Courtyard Water Pool" data-subtitle="Serene Reflection Water Courtyard">
-              <img src="assets/minimal_courtyard_water.png" alt="Courtyard Water Pool" style="width: 100%; height: 100%; object-fit: cover; display: block;">
-            </figure>
-
-            <!-- Card 3 -->
-            <figure class="oiw-item" data-label="Teak & Glass Residence" data-subtitle="Teak Wood Louvers & Open Pavilion">
-              <img src="assets/house_after_construction.png" alt="Teak & Glass Residence" style="width: 100%; height: 100%; object-fit: cover; display: block;">
-            </figure>
-
-            <!-- Card 4 -->
-            <figure class="oiw-item" data-label="Statuario Living Interior" data-subtitle="Double-Height Marble Sanctuary">
-              <img src="assets/gallery_interior_living.png" alt="Statuario Living Interior" style="width: 100%; height: 100%; object-fit: cover; display: block;">
-            </figure>
-
-            <!-- Card 5 -->
-            <figure class="oiw-item" data-label="Rooftop Infinity Deck" data-subtitle="Cantilevered Lap Pool at Sunset">
-              <img src="assets/gallery_terrace_garden.png" alt="Rooftop Infinity Deck" style="width: 100%; height: 100%; object-fit: cover; display: block;">
-            </figure>
-
-            <!-- Card 6 -->
-            <figure class="oiw-item" data-label="Aiwan-e-Shahi Manor" data-subtitle="Shahabad Stone Legacy Residence">
-              <img src="assets/luxury_residential_construction.png" alt="Aiwan-e-Shahi Manor" style="width: 100%; height: 100%; object-fit: cover; display: block;">
-            </figure>
           </div>
         </div>
-
-        <!-- Caption & Dynamic Title Track -->
-        <div class="oiw-caption-box">
-          <div id="oiw-subtitle" class="oiw-subtitle-text">
-            Contemporary Minimal Geometric Villa
-          </div>
-
-          <div class="oiw-title-viewport">
-            <div id="oiw-title-track" class="oiw-title-track">
-              <!-- Injected by JS -->
-            </div>
-          </div>
-        </div>
-
       </div>
     </section>
 
-    <!-- CONSULTATION BOOKING SYSTEM (Screenshot 2 Design Reference) -->
+    <!-- MULTI-STEP HOUSE CONSTRUCTION CALCULATOR (Matching Ref Images 4 & 5) -->
+    <div id="calculator-section" class="section-padding" style="background-color: #ffffff; border-top: 1px solid var(--border-subtle); border-bottom: 1px solid var(--border-subtle);">
+      <div class="container">
+        
+        <div class="section-header text-center" style="margin-bottom: 2rem;">
+          <span class="section-tag">HOUSE CONSTRUCTION COST ESTIMATOR</span>
+          <h2 class="section-title">KALABURAGI CALCULATOR WIZARD</h2>
+        </div>
+
+        <!-- Wizard Wrapper (Ref Images 4 & 5 UI pattern) -->
+        <div class="wizard-card-wrapper">
+          
+          <!-- Progress Bar & Checkpoint Counter -->
+          <div class="wizard-progress-bar">
+            <div id="calc-seg-1" class="wizard-progress-segment active"></div>
+            <div id="calc-seg-2" class="wizard-progress-segment"></div>
+            <div id="calc-seg-3" class="wizard-progress-segment"></div>
+            <div id="calc-seg-4" class="wizard-progress-segment"></div>
+          </div>
+          <div id="calc-checkpoint-label" class="wizard-checkpoint-counter">Checkpoint 1 of 4</div>
+
+          <!-- Step Container -->
+          <div id="calc-wizard-steps">
+
+            <!-- STEP 1: Select Floors -->
+            <div id="calc-step-1" class="wizard-step">
+              <h3 class="wizard-question-title">How many stories are you planning to construct?</h3>
+              <p class="wizard-question-desc">Select the number of floors for your plot in Kalaburagi.</p>
+              
+              <div class="wizard-options-list">
+                <div class="wizard-option-item selected" onclick="selectCalcOption(1, 1.0, this)">
+                  <div class="wizard-option-left">
+                    <div class="wizard-radio-circle"></div>
+                    <div class="wizard-option-info">
+                      <span class="wizard-option-title">1 Story (Ground Floor)</span>
+                      <span class="wizard-option-desc">Ideal for compact bungalow residence</span>
+                    </div>
+                  </div>
+                  <div class="wizard-option-badge">1</div>
+                </div>
+
+                <div class="wizard-option-item" onclick="selectCalcOption(1, 1.85, this)">
+                  <div class="wizard-option-left">
+                    <div class="wizard-radio-circle"></div>
+                    <div class="wizard-option-info">
+                      <span class="wizard-option-title">2 Story Villa (Ground + 1)</span>
+                      <span class="wizard-option-desc">Most popular family villa format in Kalaburagi</span>
+                    </div>
+                  </div>
+                  <div class="wizard-option-badge">2</div>
+                </div>
+
+                <div class="wizard-option-item" onclick="selectCalcOption(1, 2.7, this)">
+                  <div class="wizard-option-left">
+                    <div class="wizard-radio-circle"></div>
+                    <div class="wizard-option-info">
+                      <span class="wizard-option-title">3 Story Mansion (Ground + 2)</span>
+                      <span class="wizard-option-desc">Spacious multi-generational residence</span>
+                    </div>
+                  </div>
+                  <div class="wizard-option-badge">3</div>
+                </div>
+
+                <div class="wizard-option-item" onclick="selectCalcOption(1, 3.5, this)">
+                  <div class="wizard-option-left">
+                    <div class="wizard-radio-circle"></div>
+                    <div class="wizard-option-info">
+                      <span class="wizard-option-title">Duplex Villa + Terrace Garden</span>
+                      <span class="wizard-option-desc">Luxury cantilevered architectural plan</span>
+                    </div>
+                  </div>
+                  <div class="wizard-option-badge">4</div>
+                </div>
+              </div>
+            </div>
+
+            <!-- STEP 2: Built-Up Area & Location -->
+            <div id="calc-step-2" class="wizard-step" style="display: none;">
+              <h3 class="wizard-question-title">What is your plot dimensions & built-up area?</h3>
+              <p class="wizard-question-desc">Specify built-up square footage and select your plot area in Kalaburagi.</p>
+
+              <div style="margin-bottom: 2rem;">
+                <label style="display: block; font-size: 0.75rem; font-weight: 800; color: #111318; margin-bottom: 0.5rem;">BUILT-UP AREA (SQ FT)</label>
+                <input type="number" id="wizard-sqft" value="2400" min="500" max="50000" class="input-field" style="font-size: 1.2rem; font-weight: 900; color: #111318;" oninput="recalcWizardTotal()">
+                <div style="display: flex; gap: 0.6rem; margin-top: 0.8rem;">
+                  <button type="button" onclick="setWizardSqft(1200)" style="background: #f4f5f8; border: 1px solid rgba(0,0,0,0.1); padding: 0.4rem 0.9rem; border-radius: 8px; font-size: 0.75rem; font-weight: 700; cursor: pointer;">30x40 (1,200 sqft)</button>
+                  <button type="button" onclick="setWizardSqft(2400)" style="background: #f4f5f8; border: 1px solid rgba(0,0,0,0.1); padding: 0.4rem 0.9rem; border-radius: 8px; font-size: 0.75rem; font-weight: 700; cursor: pointer;">40x60 (2,400 sqft)</button>
+                  <button type="button" onclick="setWizardSqft(4000)" style="background: #f4f5f8; border: 1px solid rgba(0,0,0,0.1); padding: 0.4rem 0.9rem; border-radius: 8px; font-size: 0.75rem; font-weight: 700; cursor: pointer;">50x80 (4,000 sqft)</button>
+                </div>
+              </div>
+
+              <div style="margin-bottom: 2rem;">
+                <label style="display: block; font-size: 0.75rem; font-weight: 800; color: #111318; margin-bottom: 0.5rem;">KALABURAGI PLOT LOCATION</label>
+                <select id="wizard-location" class="input-field" style="font-size: 0.95rem; font-weight: 700; background: #ffffff; color: #111;" onchange="recalcWizardTotal()">
+                  <option value="sedam">Sedam Road (Commercial & Villa Sector)</option>
+                  <option value="aiwan">Aiwan-e-Shahi / Officers Layout</option>
+                  <option value="ring">Ring Road Corridor</option>
+                  <option value="gubbi">Gubbi Colony / Jay Nagar</option>
+                  <option value="station">Station Road / MSK Mill Area</option>
+                </select>
+              </div>
+            </div>
+
+            <!-- STEP 3: Choose Package Tier -->
+            <div id="calc-step-3" class="wizard-step" style="display: none;">
+              <h3 class="wizard-question-title">Which construction quality tier fits your vision?</h3>
+              <p class="wizard-question-desc">Select material specification package.</p>
+
+              <div class="wizard-options-list">
+                <div class="wizard-option-item" onclick="selectCalcOption(3, 1950, this)">
+                  <div class="wizard-option-left">
+                    <div class="wizard-radio-circle"></div>
+                    <div class="wizard-option-info">
+                      <span class="wizard-option-title">Classic Essential — ₹1,950 / sqft</span>
+                      <span class="wizard-option-desc">Fe-550D TMT Steel, UltraTech Cement & Vitrified Tiles</span>
+                    </div>
+                  </div>
+                  <div class="wizard-option-badge">1</div>
+                </div>
+
+                <div class="wizard-option-item selected" onclick="selectCalcOption(3, 2650, this)">
+                  <div class="wizard-option-left">
+                    <div class="wizard-radio-circle"></div>
+                    <div class="wizard-option-info">
+                      <span class="wizard-option-title">Royal Luxury — ₹2,650 / sqft (Popular)</span>
+                      <span class="wizard-option-desc">Shahabad Stone Cladding, Italian Marble & Teak Fittings</span>
+                    </div>
+                  </div>
+                  <div class="wizard-option-badge">2</div>
+                </div>
+
+                <div class="wizard-option-item" onclick="selectCalcOption(3, 3450, this)">
+                  <div class="wizard-option-left">
+                    <div class="wizard-radio-circle"></div>
+                    <div class="wizard-option-info">
+                      <span class="wizard-option-title">Imperial Signature — ₹3,450 / sqft</span>
+                      <span class="wizard-option-desc">Double-Height Courtyard, Pool & Full Home Automation</span>
+                    </div>
+                  </div>
+                  <div class="wizard-option-badge">3</div>
+                </div>
+              </div>
+            </div>
+
+            <!-- STEP 4: Optional Add-ons & Summary -->
+            <div id="calc-step-4" class="wizard-step" style="display: none;">
+              <h3 class="wizard-question-title">Select optional upgrades & review estimate</h3>
+              <p class="wizard-question-desc">Add turnkey enhancements to your structural BOQ.</p>
+
+              <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 0.8rem; margin-bottom: 2rem;">
+                <label class="wizard-option-item" style="padding: 0.9rem 1.2rem; cursor: pointer;">
+                  <input type="checkbox" id="wiz-addon-solar" onchange="recalcWizardTotal()"> Solar Rooftop (+₹1.8L)
+                </label>
+                <label class="wizard-option-item selected" style="padding: 0.9rem 1.2rem; cursor: pointer;">
+                  <input type="checkbox" id="wiz-addon-sump" checked onchange="recalcWizardTotal()"> Concrete Sump 15k L (+₹1.2L)
+                </label>
+                <label class="wizard-option-item" style="padding: 0.9rem 1.2rem; cursor: pointer;">
+                  <input type="checkbox" id="wiz-addon-smart" onchange="recalcWizardTotal()"> Smart Home (+₹2.5L)
+                </label>
+              </div>
+
+              <!-- Estimated Result Banner -->
+              <div style="background: rgba(200,134,16,0.06); border: 1px dashed var(--gold-accent); padding: 1.5rem; border-radius: 18px; text-align: center;">
+                <span style="font-size: 0.7rem; font-weight: 800; letter-spacing: 0.2em; color: var(--text-muted); display: block; text-transform: uppercase;">YOUR CALCULATED BOQ ESTIMATE</span>
+                <div id="wizard-result-val" style="font-size: 2.2rem; font-weight: 900; color: #111318; margin: 0.3rem 0;">₹64.80 Lakhs</div>
+                <span style="font-size: 0.75rem; color: var(--gold-accent); font-weight: 700;">Fixed Price Contract • Zero Cost-Overrun Guarantee</span>
+              </div>
+            </div>
+
+          </div>
+
+          <!-- Wizard Navigation Bar (Ref Images 4 & 5) -->
+          <div class="wizard-nav-bar">
+            <button type="button" id="calc-btn-prev" class="btn-wizard-prev" onclick="navigateCalcWizard(-1)" style="visibility: hidden;">Previous</button>
+            <button type="button" id="calc-btn-next" class="btn-wizard-next" onclick="navigateCalcWizard(1)">Next</button>
+          </div>
+
+        </div>
+
+      </div>
+    </div>
+
+    <!-- MULTI-STEP CONSULTATION BOOKING WIZARD (Matching Ref Images 4 & 5) -->
     <div id="inquire" class="cta-wrapper">
-      <div class="container text-center">
-        <span class="section-tag">LIMITED CONSULTATION SLOTS</span>
-        <h2 class="cta-headline">BOOK A STRUCTURAL & BOQ CONSULTATION</h2>
-        <p class="cta-subtext">Select your preferred date, time slot, and meeting mode using the pill selectors below.</p>
-
-        <!-- Dynamic Preview Headline (Matching Screenshot 2 Design Reference) -->
-        <div id="pill-booking-preview" class="pill-preview-headline">Wed. 19 Aug • 10:00 AM</div>
-
-        <!-- 1. Day Slot Pill Selectors -->
-        <div style="margin-bottom: 1.5rem;">
-          <span style="font-size: 0.68rem; font-weight: 800; letter-spacing: 0.2em; color: var(--gold-accent); display: block; margin-bottom: 0.8rem; text-transform: uppercase;">1. CHOOSE DATE</span>
-          <div class="pill-selector-group">
-            <button type="button" class="slot-pill" onclick="selectPill('day', 'Mon. 17 Aug', this)">mon.</button>
-            <button type="button" class="slot-pill" onclick="selectPill('day', 'Tue. 18 Aug', this)">tue.</button>
-            <button type="button" class="slot-pill active" onclick="selectPill('day', 'Wed. 19 Aug', this)">wed.</button>
-            <button type="button" class="slot-pill" onclick="selectPill('day', 'Thu. 20 Aug', this)">thu.</button>
-            <button type="button" class="slot-pill" onclick="selectPill('day', 'Fri. 21 Aug', this)">fri.</button>
-            <button type="button" class="slot-pill" onclick="selectPill('day', 'Sat. 22 Aug', this)">sat.</button>
-          </div>
+      <div class="container">
+        
+        <div class="section-header text-center" style="margin-bottom: 2rem;">
+          <span class="section-tag">LIMITED CONSULTATION SLOTS</span>
+          <h2 class="cta-headline">BOOK A STRUCTURAL CONSULTATION</h2>
         </div>
 
-        <!-- 2. Time Slot Pill Selectors -->
-        <div style="margin-bottom: 1.5rem;">
-          <span style="font-size: 0.68rem; font-weight: 800; letter-spacing: 0.2em; color: var(--gold-accent); display: block; margin-bottom: 0.8rem; text-transform: uppercase;">2. CHOOSE TIME SLOT</span>
-          <div class="pill-selector-group">
-            <button type="button" class="slot-pill active" onclick="selectPill('time', '10:00 AM', this)">10:00 AM</button>
-            <button type="button" class="slot-pill" onclick="selectPill('time', '02:00 PM', this)">02:00 PM</button>
-            <button type="button" class="slot-pill" onclick="selectPill('time', '05:00 PM', this)">05:00 PM</button>
-            <button type="button" class="slot-pill" onclick="selectPill('time', '07:00 PM', this)">07:00 PM</button>
+        <div class="wizard-card-wrapper" style="text-align: left;">
+          
+          <!-- Progress Bar & Counter -->
+          <div class="wizard-progress-bar">
+            <div id="book-seg-1" class="wizard-progress-segment active"></div>
+            <div id="book-seg-2" class="wizard-progress-segment"></div>
+            <div id="book-seg-3" class="wizard-progress-segment"></div>
           </div>
-        </div>
+          <div id="book-checkpoint-label" class="wizard-checkpoint-counter">Checkpoint 1 of 3</div>
 
-        <!-- 3. Consultation Mode Pill Selectors -->
-        <div style="margin-bottom: 2.5rem;">
-          <span style="font-size: 0.68rem; font-weight: 800; letter-spacing: 0.2em; color: var(--gold-accent); display: block; margin-bottom: 0.8rem; text-transform: uppercase;">3. CONSULTATION MODE</span>
-          <div class="pill-selector-group">
-            <button type="button" class="slot-pill active" onclick="selectPill('mode', 'Sedam Road Studio Visit', this)">Sedam Road Studio Visit</button>
-            <button type="button" class="slot-pill" onclick="selectPill('mode', 'On-Site Plot Inspection', this)">On-Site Plot Inspection</button>
-            <button type="button" class="slot-pill" onclick="selectPill('mode', 'Direct Video Call', this)">Direct Video Call</button>
-          </div>
-        </div>
+          <div id="book-wizard-steps">
+            
+            <!-- STEP 1: Date Selection -->
+            <div id="book-step-1" class="wizard-step">
+              <h3 class="wizard-question-title">Select your preferred consultation date</h3>
+              <p class="wizard-question-desc">Pick an available slot with our Chief Civil Engineer in Kalaburagi.</p>
 
-        <!-- Booking Form Inputs -->
-        <form class="cta-form" onsubmit="event.preventDefault(); alert(`Thank you! Your consultation for ${selectedDaySlot} at ${selectedTimeSlot} (${selectedConsultMode}) has been booked. Our Chief Civil Engineer will confirm your appointment.`);">
-          <div class="form-group">
-            <input type="text" placeholder="YOUR FULL NAME" required class="input-field">
-            <input type="tel" placeholder="PHONE NUMBER (+91)" required class="input-field">
+              <div class="wizard-options-list">
+                <div class="wizard-option-item selected" onclick="selectBookOption(1, 'Wed. 19 Aug', this)">
+                  <div class="wizard-option-left">
+                    <div class="wizard-radio-circle"></div>
+                    <div class="wizard-option-info">
+                      <span class="wizard-option-title">Wednesday, 19 August</span>
+                      <span class="wizard-option-desc">3 slots remaining</span>
+                    </div>
+                  </div>
+                  <div class="wizard-option-badge">1</div>
+                </div>
+
+                <div class="wizard-option-item" onclick="selectBookOption(1, 'Thu. 20 Aug', this)">
+                  <div class="wizard-option-left">
+                    <div class="wizard-radio-circle"></div>
+                    <div class="wizard-option-info">
+                      <span class="wizard-option-title">Thursday, 20 August</span>
+                      <span class="wizard-option-desc">5 slots remaining</span>
+                    </div>
+                  </div>
+                  <div class="wizard-option-badge">2</div>
+                </div>
+
+                <div class="wizard-option-item" onclick="selectBookOption(1, 'Fri. 21 Aug', this)">
+                  <div class="wizard-option-left">
+                    <div class="wizard-radio-circle"></div>
+                    <div class="wizard-option-info">
+                      <span class="wizard-option-title">Friday, 21 August</span>
+                      <span class="wizard-option-desc">2 slots remaining</span>
+                    </div>
+                  </div>
+                  <div class="wizard-option-badge">3</div>
+                </div>
+
+                <div class="wizard-option-item" onclick="selectBookOption(1, 'Sat. 22 Aug', this)">
+                  <div class="wizard-option-left">
+                    <div class="wizard-radio-circle"></div>
+                    <div class="wizard-option-info">
+                      <span class="wizard-option-title">Saturday, 22 August</span>
+                      <span class="wizard-option-desc">Weekend VIP Consultation</span>
+                    </div>
+                  </div>
+                  <div class="wizard-option-badge">4</div>
+                </div>
+              </div>
+            </div>
+
+            <!-- STEP 2: Time Slot & Meeting Mode -->
+            <div id="book-step-2" class="wizard-step" style="display: none;">
+              <h3 class="wizard-question-title">Select time slot & consultation mode</h3>
+              <p class="wizard-question-desc">Choose how and when you would like to meet.</p>
+
+              <div style="margin-bottom: 2rem;">
+                <label style="display: block; font-size: 0.75rem; font-weight: 800; color: #111318; margin-bottom: 0.8rem;">TIME SLOT</label>
+                <div style="display: flex; gap: 0.6rem; flex-wrap: wrap;">
+                  <button type="button" class="slot-pill active" onclick="setBookTime('10:00 AM', this)">10:00 AM</button>
+                  <button type="button" class="slot-pill" onclick="setBookTime('02:00 PM', this)">02:00 PM</button>
+                  <button type="button" class="slot-pill" onclick="setBookTime('05:00 PM', this)">05:00 PM</button>
+                  <button type="button" class="slot-pill" onclick="setBookTime('07:00 PM', this)">07:00 PM</button>
+                </div>
+              </div>
+
+              <div>
+                <label style="display: block; font-size: 0.75rem; font-weight: 800; color: #111318; margin-bottom: 0.8rem;">MEETING MODE</label>
+                <div class="wizard-options-list">
+                  <div class="wizard-option-item selected" onclick="selectBookOption(2, 'Sedam Road Studio Visit', this)">
+                    <div class="wizard-option-left">
+                      <div class="wizard-radio-circle"></div>
+                      <span class="wizard-option-title">Sedam Road Studio Visit</span>
+                    </div>
+                  </div>
+                  <div class="wizard-option-item" onclick="selectBookOption(2, 'On-Site Plot Inspection', this)">
+                    <div class="wizard-option-left">
+                      <div class="wizard-radio-circle"></div>
+                      <span class="wizard-option-title">On-Site Plot Inspection in Kalaburagi</span>
+                    </div>
+                  </div>
+                  <div class="wizard-option-item" onclick="selectBookOption(2, 'Direct Video Call', this)">
+                    <div class="wizard-option-left">
+                      <div class="wizard-radio-circle"></div>
+                      <span class="wizard-option-title">Direct Video Call</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- STEP 3: Contact Details -->
+            <div id="book-step-3" class="wizard-step" style="display: none;">
+              <h3 class="wizard-question-title">Enter your contact details</h3>
+              <p class="wizard-question-desc">We will confirm your appointment via phone call / WhatsApp.</p>
+
+              <form id="book-final-form" onsubmit="handleBookSubmit(event)">
+                <div style="display: flex; flex-direction: column; gap: 1rem; margin-bottom: 1.5rem;">
+                  <input type="text" id="book-name" placeholder="YOUR FULL NAME" required class="input-field">
+                  <input type="tel" id="book-phone" placeholder="PHONE NUMBER (+91)" required class="input-field">
+                  <select id="book-location" class="input-field" style="background: #ffffff; color: #111;">
+                    <option value="Sedam Road">Sedam Road Area</option>
+                    <option value="Aiwan-e-Shahi">Aiwan-e-Shahi / Officers Layout</option>
+                    <option value="Ring Road">Ring Road Corridor</option>
+                    <option value="Gubbi Colony">Gubbi Colony / Jay Nagar</option>
+                    <option value="Other">Other Area in Kalaburagi District</option>
+                  </select>
+                </div>
+              </form>
+            </div>
+
           </div>
-          <div class="form-group">
-            <select class="input-field" style="background: #ffffff; color: #111;">
-              <option style="background: #fff; color: #111;">PLOT LOCATION IN KALABURAGI</option>
-              <option style="background: #fff; color: #111;">Sedam Road Area</option>
-              <option style="background: #fff; color: #111;">Aiwan-e-Shahi / Officers Layout</option>
-              <option style="background: #fff; color: #111;">Ring Road Corridor</option>
-              <option style="background: #fff; color: #111;">Gubbi Colony / Jay Nagar</option>
-              <option style="background: #fff; color: #111;">Station Road / MSK Mill Area</option>
-              <option style="background: #fff; color: #111;">Other Area in Kalaburagi District</option>
-            </select>
+
+          <!-- Navigation Bar -->
+          <div class="wizard-nav-bar">
+            <button type="button" id="book-btn-prev" class="btn-wizard-prev" onclick="navigateBookWizard(-1)" style="visibility: hidden;">Previous</button>
+            <button type="button" id="book-btn-next" class="btn-wizard-next" onclick="navigateBookWizard(1)">Next</button>
           </div>
-          <button type="submit" class="btn-submit" style="background: var(--gold-accent); color: #ffffff; font-size: 0.85rem; margin-top: 1rem;">CONFIRM APPOINTMENT & REQUEST BOQ</button>
-        </form>
+
+        </div>
 
       </div>
     </div>
@@ -450,137 +614,169 @@
 
   <script src="script.js"></script>
 
-  <!-- Orbital Image Wheel Animation Script -->
+  <!-- Homepage Card Stacking & Multi-Step Wizard GSAP Animations -->
   <script>
     gsap.registerPlugin(ScrollTrigger);
 
+    // 1. VERTICAL CARD STACKING ANIMATION FOR HOMEPAGE (Matching Ref 1, 2, 3)
     (function() {
-      const section = document.getElementById('oiw-section');
-      const wheel = document.getElementById('oiw-wheel');
-      const items = Array.from(document.querySelectorAll('#oiw-section .oiw-item'));
-      const subtitleElem = document.getElementById('oiw-subtitle');
-      const titleTrack = document.getElementById('oiw-title-track');
+      const cards = gsap.utils.toArray('.stacking-card');
+      if (cards.length === 0) return;
 
-      if (!section || !wheel || items.length === 0) return;
+      cards.forEach((card, i) => {
+        if (i === 0) return; // Base card stays pinned at top
 
-      const total = items.length;
-      const TURNS = 3;
-      let activeIndex = 0;
-      let wheelScrollTriggerRef = null;
-      const xTo = gsap.quickTo(titleTrack, "x", { duration: 0.62, ease: "power4.out" });
-
-      items.forEach((item, i) => {
-        const label = item.getAttribute('data-label') || `Project ${i+1}`;
-        const btn = document.createElement('button');
-        btn.type = 'button';
-        btn.className = `oiw-title-item ${i === 0 ? 'active' : ''}`;
-        btn.setAttribute('data-index', i);
-        btn.textContent = label;
-        btn.onclick = () => handleTitleClick(i);
-        titleTrack.appendChild(btn);
-      });
-
-      function applyWheelState(progress) {
-        const rotation = -progress * TURNS * Math.PI * 2;
-        const topAnchor = -Math.PI / 2;
-
-        const rx = Math.min(window.innerWidth * 0.38, 450);
-        const ry = 140;
-
-        const phaseRaw = total * (0.25 + progress * TURNS);
-        const phase = ((phaseRaw % total) + total) % total;
-        let focusedIndex = Math.round(phase) % total;
-
-        items.forEach((card, index) => {
-          const base = (index / total) * Math.PI * 2 - Math.PI;
-          const theta = base + rotation;
-          
-          const x = Math.cos(theta) * rx;
-          const y = Math.sin(theta) * ry;
-
-          let diff = theta - topAnchor;
-          let distanceToFocus = Math.abs(Math.atan2(Math.sin(diff), Math.cos(diff)));
-          let normDist = Math.min(1, distanceToFocus / (Math.PI * 0.4));
-
-          let scale = 1.08 - (normDist * 0.25);
-          let opacity = 1 - (normDist * 0.65);
-          let depth = Math.round((1 - normDist) * 100);
-          let tilt = (x / rx) * 8;
-
-          gsap.set(card, {
-            x: x,
-            y: y,
-            xPercent: -50,
-            yPercent: -50,
-            scale: scale,
-            rotate: tilt,
-            opacity: opacity,
-            zIndex: depth
-          });
-        });
-
-        if (focusedIndex !== activeIndex) {
-          activeIndex = focusedIndex;
-          updateTitleTrack(activeIndex);
-        }
-      }
-
-      function updateTitleTrack(idx) {
-        const subtitle = items[idx]?.getAttribute('data-subtitle') || '';
-        if (subtitleElem) subtitleElem.textContent = subtitle;
-
-        const buttons = titleTrack.querySelectorAll('.oiw-title-item');
-        buttons.forEach((btn, i) => {
-          const dist = Math.abs(i - idx);
-          if (dist === 0) {
-            btn.classList.add('active');
-            btn.style.opacity = '1';
-            btn.style.transform = 'scale(1)';
-          } else if (dist === 1) {
-            btn.classList.remove('active');
-            btn.style.opacity = '0.6';
-            btn.style.transform = 'scale(0.96)';
-          } else {
-            btn.classList.remove('active');
-            btn.style.opacity = '0.3';
-            btn.style.transform = 'scale(0.92)';
+        gsap.fromTo(card, 
+          { yPercent: 100, scale: 0.95 }, 
+          {
+            yPercent: 0,
+            scale: 1,
+            ease: "none",
+            scrollTrigger: {
+              trigger: "#stacking-section",
+              start: () => `top+=${(i - 1) * 350} top`,
+              end: () => `top+=${i * 350} top`,
+              scrub: true,
+              invalidateOnRefresh: true
+            }
           }
-        });
-
-        const activeBtn = buttons[idx];
-        if (activeBtn) {
-          const viewportWidth = titleTrack.parentElement.clientWidth;
-          const activeCenter = activeBtn.offsetLeft + (activeBtn.offsetWidth / 2);
-          const targetX = Math.round((viewportWidth / 2) - activeCenter);
-          xTo(targetX);
-        }
-      }
-
-      function handleTitleClick(idx) {
-        if (!wheelScrollTriggerRef) return;
-        const targetProgress = (idx / total) / TURNS;
-        const scrollRange = wheelScrollTriggerRef.end - wheelScrollTriggerRef.start;
-        const targetY = wheelScrollTriggerRef.start + (targetProgress * scrollRange);
-        window.scrollTo({ top: targetY, behavior: 'smooth' });
-      }
-
-      ScrollTrigger.create({
-        trigger: section,
-        start: 'top top',
-        end: 'bottom bottom',
-        scrub: true,
-        onUpdate: (self) => {
-          applyWheelState(self.progress);
-        },
-        onInit: (self) => {
-          wheelScrollTriggerRef = self;
-          applyWheelState(0);
-        }
+        );
       });
 
-      applyWheelState(0);
-      updateTitleTrack(0);
+      // Pin the stacking section during scroll
+      ScrollTrigger.create({
+        trigger: "#stacking-section",
+        start: "top top",
+        end: () => `+=${(cards.length - 1) * 350}`,
+        pin: true,
+        pinSpacing: true,
+        scrub: true
+      });
     })();
+
+    // 2. CALCULATOR MULTI-STEP WIZARD LOGIC (Matching Ref 4 & 5)
+    let currentCalcStep = 1;
+    let calcFloorMult = 1.0;
+    let calcRatePerSqft = 2650;
+    let wizardSqftVal = 2400;
+
+    function selectCalcOption(step, val, elem) {
+      const parent = elem.closest('.wizard-options-list');
+      if (parent) {
+        parent.querySelectorAll('.wizard-option-item').forEach(el => el.classList.remove('selected'));
+        elem.classList.add('selected');
+      }
+      if (step === 1) calcFloorMult = val;
+      if (step === 3) calcRatePerSqft = val;
+      recalcWizardTotal();
+    }
+
+    function setWizardSqft(sqft) {
+      wizardSqftVal = sqft;
+      document.getElementById('wizard-sqft').value = sqft;
+      recalcWizardTotal();
+    }
+
+    function recalcWizardTotal() {
+      const sqftInput = document.getElementById('wizard-sqft');
+      if (sqftInput) wizardSqftVal = parseFloat(sqftInput.value) || 2400;
+
+      let total = (wizardSqftVal * calcRatePerSqft * calcFloorMult);
+
+      if (document.getElementById('wiz-addon-solar')?.checked) total += 180000;
+      if (document.getElementById('wiz-addon-sump')?.checked) total += 120000;
+      if (document.getElementById('wiz-addon-smart')?.checked) total += 250000;
+
+      const lakhs = (total / 100000).toFixed(2);
+      const resElem = document.getElementById('wizard-result-val');
+      if (resElem) resElem.textContent = `₹${lakhs} Lakhs`;
+    }
+
+    function navigateCalcWizard(dir) {
+      const newStep = currentCalcStep + dir;
+      if (newStep < 1 || newStep > 4) return;
+
+      document.getElementById(`calc-step-${currentCalcStep}`).style.display = 'none';
+      document.getElementById(`calc-step-${newStep}`).style.display = 'block';
+
+      // Update progress segments
+      for (let i = 1; i <= 4; i++) {
+        const seg = document.getElementById(`calc-seg-${i}`);
+        if (i <= newStep) seg.classList.add('active');
+        else seg.classList.remove('active');
+      }
+
+      currentCalcStep = newStep;
+      document.getElementById('calc-checkpoint-label').textContent = `Checkpoint ${currentCalcStep} of 4`;
+
+      const prevBtn = document.getElementById('calc-btn-prev');
+      const nextBtn = document.getElementById('calc-btn-next');
+
+      prevBtn.style.visibility = currentCalcStep === 1 ? 'hidden' : 'visible';
+      nextBtn.textContent = currentCalcStep === 4 ? 'Calculate Estimate' : 'Next';
+
+      // GSAP smooth fade in step
+      gsap.fromTo(`#calc-step-${currentCalcStep}`, { opacity: 0, y: 15 }, { opacity: 1, y: 0, duration: 0.35 });
+    }
+
+    // 3. BOOKING MULTI-STEP WIZARD LOGIC (Matching Ref 4 & 5)
+    let currentBookStep = 1;
+    let selectedBookDate = 'Wed. 19 Aug';
+    let selectedBookTime = '10:00 AM';
+    let selectedBookMode = 'Sedam Road Studio Visit';
+
+    function selectBookOption(step, val, elem) {
+      const parent = elem.closest('.wizard-options-list');
+      if (parent) {
+        parent.querySelectorAll('.wizard-option-item').forEach(el => el.classList.remove('selected'));
+        elem.classList.add('selected');
+      }
+      if (step === 1) selectedBookDate = val;
+      if (step === 2) selectedBookMode = val;
+    }
+
+    function setBookTime(time, elem) {
+      const group = elem.parentElement;
+      group.querySelectorAll('.slot-pill').forEach(el => el.classList.remove('active'));
+      elem.classList.add('active');
+      selectedBookTime = time;
+    }
+
+    function navigateBookWizard(dir) {
+      if (dir === 1 && currentBookStep === 3) {
+        const name = document.getElementById('book-name').value;
+        const phone = document.getElementById('book-phone').value;
+        if (!name || !phone) {
+          alert("Please fill in your Full Name and Phone Number to complete appointment booking.");
+          return;
+        }
+        alert(`Thank you ${name}! Your consultation for ${selectedBookDate} at ${selectedBookTime} (${selectedBookMode}) has been booked. Our Chief Engineer will contact you shortly.`);
+        return;
+      }
+
+      const newStep = currentBookStep + dir;
+      if (newStep < 1 || newStep > 3) return;
+
+      document.getElementById(`book-step-${currentBookStep}`).style.display = 'none';
+      document.getElementById(`book-step-${newStep}`).style.display = 'block';
+
+      for (let i = 1; i <= 3; i++) {
+        const seg = document.getElementById(`book-seg-${i}`);
+        if (i <= newStep) seg.classList.add('active');
+        else seg.classList.remove('active');
+      }
+
+      currentBookStep = newStep;
+      document.getElementById('book-checkpoint-label').textContent = `Checkpoint ${currentBookStep} of 3`;
+
+      const prevBtn = document.getElementById('book-btn-prev');
+      const nextBtn = document.getElementById('book-btn-next');
+
+      prevBtn.style.visibility = currentBookStep === 1 ? 'hidden' : 'visible';
+      nextBtn.textContent = currentBookStep === 3 ? 'Confirm Appointment' : 'Next';
+
+      gsap.fromTo(`#book-step-${currentBookStep}`, { opacity: 0, y: 15 }, { opacity: 1, y: 0, duration: 0.35 });
+    }
   </script>
 </body>
 </html>

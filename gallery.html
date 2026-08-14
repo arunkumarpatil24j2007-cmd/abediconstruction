@@ -42,11 +42,11 @@
     </div>
   </section>
 
-  <!-- ORBITAL IMAGE WHEEL SECTION -->
+  <!-- ORBITAL IMAGE WHEEL SECTION (SINGLE 1.0 ROTATION & NO TEXT OVERLAP) -->
   <section id="oiw-section" class="oiw-section">
     <div id="oiw-viewport" class="oiw-viewport">
       
-      <div class="section-header text-center" style="margin-bottom: 1rem;">
+      <div class="section-header text-center" style="margin-bottom: 0;">
         <span class="section-tag">FEATURED PORTFOLIO</span>
         <h2 class="section-title">PROJECT SHOWCASE</h2>
       </div>
@@ -137,7 +137,7 @@
     </div>
   </footer>
 
-  <!-- GSAP Orbital Image Wheel Script -->
+  <!-- GSAP Orbital Image Wheel Script (TURNS = 1.0 for Single Smooth Rotation) -->
   <script>
     gsap.registerPlugin(ScrollTrigger);
 
@@ -151,7 +151,7 @@
       if (!section || !wheel || items.length === 0) return;
 
       const total = items.length;
-      const TURNS = 3;
+      const TURNS = 1.0; // SINGLE FULL ROTATION ONLY
       let activeIndex = 0;
       let wheelScrollTriggerRef = null;
 
@@ -173,8 +173,8 @@
         const rotation = -progress * TURNS * Math.PI * 2;
         const topAnchor = -Math.PI / 2;
 
-        const rx = Math.min(window.innerWidth * 0.38, 450);
-        const ry = 140;
+        const rx = Math.min(window.innerWidth * 0.36, 420);
+        const ry = 110;
 
         const phaseRaw = total * (0.25 + progress * TURNS);
         const phase = ((phaseRaw % total) + total) % total;
@@ -185,14 +185,14 @@
           const theta = base + rotation;
           
           const x = Math.cos(theta) * rx;
-          const y = Math.sin(theta) * ry;
+          const y = Math.sin(theta) * ry + 40; // Safely below text header
 
           let diff = theta - topAnchor;
           let distanceToFocus = Math.abs(Math.atan2(Math.sin(diff), Math.cos(diff)));
-          let normDist = Math.min(1, distanceToFocus / (Math.PI * 0.4));
+          let normDist = Math.min(1, distanceToFocus / (Math.PI * 0.45));
 
-          let scale = 1.08 - (normDist * 0.25);
-          let opacity = 1 - (normDist * 0.65);
+          let scale = 1.05 - (normDist * 0.25);
+          let opacity = 1 - (normDist * 0.6);
           let depth = Math.round((1 - normDist) * 100);
           let tilt = (x / rx) * 8;
 
