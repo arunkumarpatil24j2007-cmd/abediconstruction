@@ -36,22 +36,19 @@
       <a href="index.html" class="active">HOME</a>
       <a href="properties.html">SERVICES</a>
       <a href="architecture.html">PROJECTS</a>
+      <a href="gallery.html">GALLERY</a>
       <a href="about.html">ABOUT US</a>
       <a href="contact.html">CONTACT</a>
     </nav>
     <a href="contact.html" class="btn-inquire">GET FREE ESTIMATE</a>
   </header>
 
-  <!-- Hero 152-Frame Canvas Animation Section -->
+  <!-- Hero 152-Frame Canvas Animation Section (NO FOGGY GLOW & NO FRAME COUNTER) -->
   <div id="hero-pin-section" class="hero-pin-section">
     <div class="sticky-holder">
       <canvas id="hero-canvas"></canvas>
 
-      <!-- Vignette Overlay -->
-      <div class="overlay-vignette"></div>
-
       <!-- HUD Elements -->
-      <div id="frame-counter" class="frame-counter">FRAME 001 / 152</div>
       <div id="scroll-hint" class="scroll-hint">
         <span id="scroll-hint-text">SCROLL TO CALCULATE COST & EXPLORE LANDMARKS</span>
         <div class="scroll-line"></div>
@@ -118,34 +115,44 @@
       </div>
     </div>
 
-    <!-- INTERACTIVE KALABURAGI BUILDING COST CALCULATOR (High-Converting CTA) -->
+    <!-- OPTIMIZED LIVSPACE-INSPIRED HOUSE CONSTRUCTION PRICE CALCULATOR -->
     <div class="section-padding" style="background-color: #ffffff; border-top: 1px solid var(--border-subtle); border-bottom: 1px solid var(--border-subtle);">
-      <div class="container" style="max-width: 960px;">
+      <div class="container" style="max-width: 1080px;">
         <div class="section-header text-center" style="margin-bottom: 2.5rem;">
-          <span class="section-tag">INSTANT ESTIMATE WIDGET</span>
-          <h2 class="section-title">KALABURAGI CONSTRUCTION COST CALCULATOR</h2>
-          <p style="color: var(--text-muted); font-size: 0.9rem; max-width: 600px; margin: 0.5rem auto 0;">
-            Select your plot size, Kalaburagi location, and preferred finish quality to view an estimated structural BOQ cost in seconds.
+          <span class="section-tag">LIVSPACE-STYLE HOUSE ESTIMATOR</span>
+          <h2 class="section-title">KALABURAGI HOUSE CONSTRUCTION CALCULATOR</h2>
+          <p style="color: var(--text-muted); font-size: 0.9rem; max-width: 650px; margin: 0.5rem auto 0;">
+            Customize your floors, plot area, quality package, and optional add-ons to generate your instant structural BOQ estimate.
           </p>
         </div>
 
-        <div style="background: #ffffff; padding: 2.5rem; border-radius: 20px; border: 1px solid rgba(200,134,16,0.3); box-shadow: 0 10px 35px rgba(0,0,0,0.06);">
-          <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 1.8rem; margin-bottom: 2rem;">
-            
-            <!-- Plot Size Input -->
+        <div style="background: #ffffff; padding: 3rem; border-radius: 24px; border: 1px solid rgba(200,134,16,0.3); box-shadow: 0 12px 40px rgba(0,0,0,0.06);">
+          
+          <!-- Step 1: Floors Selector -->
+          <div style="margin-bottom: 2rem;">
+            <label style="display: block; font-size: 0.72rem; font-weight: 800; letter-spacing: 0.18em; color: var(--gold-accent); margin-bottom: 0.8rem; text-transform: uppercase;">STEP 1: SELECT NUMBER OF FLOORS</label>
+            <div style="display: flex; gap: 0.8rem; flex-wrap: wrap;">
+              <button type="button" onclick="selectFloorType(1, 1.0, this)" style="background: #111318; color: #fff; border: 1px solid #111318; padding: 0.6rem 1.4rem; border-radius: 30px; font-size: 0.75rem; font-weight: 700; cursor: pointer;">1 Story (Ground)</button>
+              <button type="button" onclick="selectFloorType(2, 1.85, this)" style="background: rgba(0,0,0,0.04); color: #111318; border: 1px solid rgba(0,0,0,0.12); padding: 0.6rem 1.4rem; border-radius: 30px; font-size: 0.75rem; font-weight: 700; cursor: pointer;">2 Story Villa (G+1)</button>
+              <button type="button" onclick="selectFloorType(3, 2.7, this)" style="background: rgba(0,0,0,0.04); color: #111318; border: 1px solid rgba(0,0,0,0.12); padding: 0.6rem 1.4rem; border-radius: 30px; font-size: 0.75rem; font-weight: 700; cursor: pointer;">3 Story Mansion (G+2)</button>
+              <button type="button" onclick="selectFloorType(4, 3.5, this)" style="background: rgba(0,0,0,0.04); color: #111318; border: 1px solid rgba(0,0,0,0.12); padding: 0.6rem 1.4rem; border-radius: 30px; font-size: 0.75rem; font-weight: 700; cursor: pointer;">Duplex Villa + Terrace</button>
+            </div>
+          </div>
+
+          <!-- Step 2: Plot Area / Dimensions -->
+          <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 2rem; margin-bottom: 2.5rem;">
             <div>
-              <label style="display: block; font-size: 0.72rem; font-weight: 800; letter-spacing: 0.18em; color: var(--gold-accent); margin-bottom: 0.6rem; text-transform: uppercase;">1. BUILT-UP AREA (SQ FT)</label>
-              <input type="number" id="calc-sqft" value="2400" min="500" max="50000" class="input-field" oninput="calculateKalaburagiCost()" style="font-size: 1.1rem; font-weight: 800; color: #111318;">
-              <div style="display: flex; gap: 0.5rem; margin-top: 0.5rem;">
-                <button type="button" onclick="setSqft(1200)" style="background: #f1f3f7; border: 1px solid rgba(0,0,0,0.12); color: #111; padding: 0.3rem 0.6rem; border-radius: 4px; font-size: 0.68rem; cursor: pointer;">30x40 (1,200)</button>
-                <button type="button" onclick="setSqft(2400)" style="background: #f1f3f7; border: 1px solid rgba(0,0,0,0.12); color: #111; padding: 0.3rem 0.6rem; border-radius: 4px; font-size: 0.68rem; cursor: pointer;">40x60 (2,400)</button>
-                <button type="button" onclick="setSqft(4000)" style="background: #f1f3f7; border: 1px solid rgba(0,0,0,0.12); color: #111; padding: 0.3rem 0.6rem; border-radius: 4px; font-size: 0.68rem; cursor: pointer;">50x80 (4,000)</button>
+              <label style="display: block; font-size: 0.72rem; font-weight: 800; letter-spacing: 0.18em; color: var(--gold-accent); margin-bottom: 0.6rem; text-transform: uppercase;">STEP 2: BUILT-UP AREA (SQ FT)</label>
+              <input type="number" id="calc-sqft" value="2400" min="500" max="50000" class="input-field" oninput="calculateKalaburagiCost()" style="font-size: 1.2rem; font-weight: 900; color: #111318;">
+              <div style="display: flex; gap: 0.5rem; margin-top: 0.8rem;">
+                <button type="button" onclick="setSqft(1200)" style="background: #f1f3f7; border: 1px solid rgba(0,0,0,0.12); color: #111; padding: 0.35rem 0.7rem; border-radius: 6px; font-size: 0.7rem; cursor: pointer;">30x40 (1,200)</button>
+                <button type="button" onclick="setSqft(2400)" style="background: #f1f3f7; border: 1px solid rgba(0,0,0,0.12); color: #111; padding: 0.35rem 0.7rem; border-radius: 6px; font-size: 0.7rem; cursor: pointer;">40x60 (2,400)</button>
+                <button type="button" onclick="setSqft(4000)" style="background: #f1f3f7; border: 1px solid rgba(0,0,0,0.12); color: #111; padding: 0.35rem 0.7rem; border-radius: 6px; font-size: 0.7rem; cursor: pointer;">50x80 (4,000)</button>
               </div>
             </div>
 
-            <!-- Kalaburagi Location Selector -->
             <div>
-              <label style="display: block; font-size: 0.72rem; font-weight: 800; letter-spacing: 0.18em; color: var(--gold-accent); margin-bottom: 0.6rem; text-transform: uppercase;">2. KALABURAGI LOCATION</label>
+              <label style="display: block; font-size: 0.72rem; font-weight: 800; letter-spacing: 0.18em; color: var(--gold-accent); margin-bottom: 0.6rem; text-transform: uppercase;">KALABURAGI LOCATION</label>
               <select id="calc-location" onchange="calculateKalaburagiCost()" class="input-field" style="background: #ffffff; color: #111318; font-size: 0.95rem; font-weight: 700;">
                 <option style="background: #ffffff; color: #111;" value="sedam">Sedam Road (Commercial & Villa Hub)</option>
                 <option style="background: #ffffff; color: #111;" value="aiwan">Aiwan-e-Shahi / Officers Layout</option>
@@ -155,35 +162,91 @@
                 <option style="background: #ffffff; color: #111;" value="textile">Textile & Industrial Park Zone</option>
               </select>
             </div>
-
-            <!-- Finish Tier Selector -->
-            <div>
-              <label style="display: block; font-size: 0.72rem; font-weight: 800; letter-spacing: 0.18em; color: var(--gold-accent); margin-bottom: 0.6rem; text-transform: uppercase;">3. FINISH TIER</label>
-              <select id="calc-tier" onchange="calculateKalaburagiCost()" class="input-field" style="background: #ffffff; color: #111318; font-size: 0.95rem; font-weight: 700;">
-                <option style="background: #ffffff; color: #111;" value="1950">Executive Standard (₹1,950 / sq ft)</option>
-                <option style="background: #ffffff; color: #111;" value="2650" selected>Royal Luxury (₹2,650 / sq ft)</option>
-                <option style="background: #ffffff; color: #111;" value="3450">Imperial Signature (₹3,450 / sq ft)</option>
-              </select>
-            </div>
-
           </div>
 
-          <!-- Calculation Output Display -->
-          <div style="background: rgba(200,134,16,0.06); border: 1px dashed var(--gold-accent); padding: 1.8rem; border-radius: 12px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 1.5rem;">
-            <div>
-              <span style="font-size: 0.7rem; font-weight: 800; letter-spacing: 0.2em; color: var(--text-muted); display: block; text-transform: uppercase;">ESTIMATED TOTAL STRUCTURAL COST</span>
-              <div id="calc-result" style="font-size: 2.2rem; font-weight: 900; color: #111318; font-family: var(--font-family);">₹63.60 Lakhs</div>
-              <span id="calc-breakdown-text" style="font-size: 0.75rem; color: var(--gold-accent); font-weight: 700;">Includes Fe-550D TMT Steel, UltraTech Cement, Shahabad Cladding & Architectural Plan</span>
-            </div>
-            <div>
-              <a href="contact.html" class="btn-inquire" style="background: var(--gold-accent); color: #ffffff; border-color: var(--gold-accent); font-size: 0.8rem; padding: 0.8rem 2rem;">CLAIM DETAILED ITEMISED BOQ →</a>
+          <!-- Step 3: Package Tiers Cards -->
+          <div style="margin-bottom: 2.5rem;">
+            <label style="display: block; font-size: 0.72rem; font-weight: 800; letter-spacing: 0.18em; color: var(--gold-accent); margin-bottom: 1rem; text-transform: uppercase;">STEP 3: CHOOSE PACKAGE TIER</label>
+            
+            <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 1.5rem;">
+              <!-- Classic Package -->
+              <div class="package-card" onclick="selectPackage(1950, this)" style="border: 1px solid rgba(0,0,0,0.08); border-radius: 16px; padding: 1.5rem; cursor: pointer; transition: all 0.3s ease; background: #ffffff;">
+                <span style="font-size: 0.65rem; font-weight: 800; letter-spacing: 0.2em; color: var(--text-muted); display: block; margin-bottom: 0.4rem;">CLASSIC ESSENTIAL</span>
+                <h4 style="font-size: 1.3rem; font-weight: 900; color: #111318; margin-bottom: 0.6rem;">₹1,950 <span style="font-size: 0.75rem; font-weight: 600;">/ sqft</span></h4>
+                <ul style="font-size: 0.72rem; color: var(--text-muted); line-height: 1.6; padding-left: 1.2rem; margin: 0;">
+                  <li>Fe-550D TMT Steel & UltraTech Cement</li>
+                  <li>Vitrified Tiles (4x2 ft)</li>
+                  <li>Teak Wood Frame Doors</li>
+                </ul>
+              </div>
+
+              <!-- Royal Luxury Package -->
+              <div class="package-card" onclick="selectPackage(2650, this)" style="border: 1px solid var(--gold-accent); border-radius: 16px; padding: 1.5rem; cursor: pointer; transition: all 0.3s ease; background: rgba(200,134,16,0.04);">
+                <span style="font-size: 0.65rem; font-weight: 800; letter-spacing: 0.2em; color: var(--gold-accent); display: block; margin-bottom: 0.4rem;">ROYAL LUXURY (POPULAR)</span>
+                <h4 style="font-size: 1.3rem; font-weight: 900; color: #111318; margin-bottom: 0.6rem;">₹2,650 <span style="font-size: 0.75rem; font-weight: 600;">/ sqft</span></h4>
+                <ul style="font-size: 0.72rem; color: var(--text-muted); line-height: 1.6; padding-left: 1.2rem; margin: 0;">
+                  <li>Shahabad Cladding & Italian Marble</li>
+                  <li>Kohler Sanitary & UPVC Windows</li>
+                  <li>Bespoke Teak Main Door</li>
+                </ul>
+              </div>
+
+              <!-- Imperial Package -->
+              <div class="package-card" onclick="selectPackage(3450, this)" style="border: 1px solid rgba(0,0,0,0.08); border-radius: 16px; padding: 1.5rem; cursor: pointer; transition: all 0.3s ease; background: #ffffff;">
+                <span style="font-size: 0.65rem; font-weight: 800; letter-spacing: 0.2em; color: var(--text-muted); display: block; margin-bottom: 0.4rem;">IMPERIAL SIGNATURE</span>
+                <h4 style="font-size: 1.3rem; font-weight: 900; color: #111318; margin-bottom: 0.6rem;">₹3,450 <span style="font-size: 0.75rem; font-weight: 600;">/ sqft</span></h4>
+                <ul style="font-size: 0.72rem; color: var(--text-muted); line-height: 1.6; padding-left: 1.2rem; margin: 0;">
+                  <li>Double Height Courtyard & Pool</li>
+                  <li>Smart Automation & Structural Glass</li>
+                  <li>Custom Italian Statuario Slabs</li>
+                </ul>
+              </div>
             </div>
           </div>
+
+          <!-- Step 4: Add-On Customizations -->
+          <div style="margin-bottom: 2.5rem;">
+            <label style="display: block; font-size: 0.72rem; font-weight: 800; letter-spacing: 0.18em; color: var(--gold-accent); margin-bottom: 0.8rem; text-transform: uppercase;">STEP 4: OPTIONAL ADD-ONS</label>
+            <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 1rem;">
+              <label style="display: flex; align-items: center; gap: 0.6rem; font-size: 0.75rem; font-weight: 700; color: #111318; cursor: pointer;">
+                <input type="checkbox" id="addon-solar" onchange="calculateKalaburagiCost()"> Solar Rooftop (+₹1.8L)
+              </label>
+              <label style="display: flex; align-items: center; gap: 0.6rem; font-size: 0.75rem; font-weight: 700; color: #111318; cursor: pointer;">
+                <input type="checkbox" id="addon-sump" onchange="calculateKalaburagiCost()" checked> Concrete Sump 15k L (+₹1.2L)
+              </label>
+              <label style="display: flex; align-items: center; gap: 0.6rem; font-size: 0.75rem; font-weight: 700; color: #111318; cursor: pointer;">
+                <input type="checkbox" id="addon-smart" onchange="calculateKalaburagiCost()"> Smart Automation (+₹2.5L)
+              </label>
+              <label style="display: flex; align-items: center; gap: 0.6rem; font-size: 0.75rem; font-weight: 700; color: #111318; cursor: pointer;">
+                <input type="checkbox" id="addon-garden" onchange="calculateKalaburagiCost()"> Terrace Garden (+₹1.5L)
+              </label>
+            </div>
+          </div>
+
+          <!-- Hidden Tier Select for sync -->
+          <select id="calc-tier" onchange="calculateKalaburagiCost()" style="display:none;">
+            <option value="1950">1950</option>
+            <option value="2650" selected>2650</option>
+            <option value="3450">3450</option>
+          </select>
+
+          <!-- Total Result Banner -->
+          <div style="background: rgba(200,134,16,0.06); border: 1px dashed var(--gold-accent); padding: 1.8rem; border-radius: 16px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 1.5rem;">
+            <div>
+              <span style="font-size: 0.7rem; font-weight: 800; letter-spacing: 0.2em; color: var(--text-muted); display: block; text-transform: uppercase;">ESTIMATED TOTAL HOUSE CONSTRUCTION COST</span>
+              <div id="calc-result" style="font-size: 2.4rem; font-weight: 900; color: #111318; font-family: var(--font-family);">₹64.80 Lakhs</div>
+              <span id="calc-breakdown-text" style="font-size: 0.75rem; color: var(--gold-accent); font-weight: 700;">Includes Fe-550D TMT Steel, UltraTech Cement, Shahabad Cladding & Selected Add-ons.</span>
+            </div>
+            <div>
+              <a href="contact.html" class="btn-inquire" style="background: var(--gold-accent); color: #ffffff; border-color: var(--gold-accent); font-size: 0.82rem; padding: 0.9rem 2.2rem;">CLAIM DETAILED ITEMISED BOQ →</a>
+            </div>
+          </div>
+
         </div>
       </div>
     </div>
 
-    <!-- Featured Kalaburagi Projects (DESIRE & ASPIRATION Showcase) -->
+    <!-- Featured Kalaburagi Projects Showcase -->
     <div class="section-padding" style="background-color: var(--bg-color);">
       <div class="container">
         <div class="section-header">
@@ -307,14 +370,52 @@
       </div>
     </div>
 
-    <!-- CONVERSION CTA FORM (HIGH-IMPACT CALL TO ACTION) -->
+    <!-- CONSULTATION BOOKING SYSTEM (Screenshot 2 Design Reference) -->
     <div id="inquire" class="cta-wrapper">
       <div class="container text-center">
         <span class="section-tag">LIMITED CONSULTATION SLOTS</span>
-        <h2 class="cta-headline">BOOK A FREE STRUCTURAL & BOQ CONSULTATION</h2>
-        <p class="cta-subtext">Our Chief Civil Engineer will personally review your site location in Kalaburagi, structural requirements, and issue an itemised budget forecast.</p>
-        
-        <form class="cta-form" onsubmit="event.preventDefault(); alert('Thank you. Our Chief Civil Engineer from our Sedam Road Kalaburagi office will call you within 2 hours.');">
+        <h2 class="cta-headline">BOOK A STRUCTURAL & BOQ CONSULTATION</h2>
+        <p class="cta-subtext">Select your preferred date, time slot, and meeting mode using the pill selectors below.</p>
+
+        <!-- Dynamic Preview Headline (Matching Screenshot 2 Design Reference) -->
+        <div id="pill-booking-preview" class="pill-preview-headline">Wed. 19 Aug • 10:00 AM</div>
+
+        <!-- 1. Day Slot Pill Selectors -->
+        <div style="margin-bottom: 1.5rem;">
+          <span style="font-size: 0.68rem; font-weight: 800; letter-spacing: 0.2em; color: var(--gold-accent); display: block; margin-bottom: 0.8rem; text-transform: uppercase;">1. CHOOSE DATE</span>
+          <div class="pill-selector-group">
+            <button type="button" class="slot-pill" onclick="selectPill('day', 'Mon. 17 Aug', this)">mon.</button>
+            <button type="button" class="slot-pill" onclick="selectPill('day', 'Tue. 18 Aug', this)">tue.</button>
+            <button type="button" class="slot-pill active" onclick="selectPill('day', 'Wed. 19 Aug', this)">wed.</button>
+            <button type="button" class="slot-pill" onclick="selectPill('day', 'Thu. 20 Aug', this)">thu.</button>
+            <button type="button" class="slot-pill" onclick="selectPill('day', 'Fri. 21 Aug', this)">fri.</button>
+            <button type="button" class="slot-pill" onclick="selectPill('day', 'Sat. 22 Aug', this)">sat.</button>
+          </div>
+        </div>
+
+        <!-- 2. Time Slot Pill Selectors -->
+        <div style="margin-bottom: 1.5rem;">
+          <span style="font-size: 0.68rem; font-weight: 800; letter-spacing: 0.2em; color: var(--gold-accent); display: block; margin-bottom: 0.8rem; text-transform: uppercase;">2. CHOOSE TIME SLOT</span>
+          <div class="pill-selector-group">
+            <button type="button" class="slot-pill active" onclick="selectPill('time', '10:00 AM', this)">10:00 AM</button>
+            <button type="button" class="slot-pill" onclick="selectPill('time', '02:00 PM', this)">02:00 PM</button>
+            <button type="button" class="slot-pill" onclick="selectPill('time', '05:00 PM', this)">05:00 PM</button>
+            <button type="button" class="slot-pill" onclick="selectPill('time', '07:00 PM', this)">07:00 PM</button>
+          </div>
+        </div>
+
+        <!-- 3. Consultation Mode Pill Selectors -->
+        <div style="margin-bottom: 2.5rem;">
+          <span style="font-size: 0.68rem; font-weight: 800; letter-spacing: 0.2em; color: var(--gold-accent); display: block; margin-bottom: 0.8rem; text-transform: uppercase;">3. CONSULTATION MODE</span>
+          <div class="pill-selector-group">
+            <button type="button" class="slot-pill active" onclick="selectPill('mode', 'Sedam Road Studio Visit', this)">Sedam Road Studio Visit</button>
+            <button type="button" class="slot-pill" onclick="selectPill('mode', 'On-Site Plot Inspection', this)">On-Site Plot Inspection</button>
+            <button type="button" class="slot-pill" onclick="selectPill('mode', 'Direct Video Call', this)">Direct Video Call</button>
+          </div>
+        </div>
+
+        <!-- Booking Form Inputs -->
+        <form class="cta-form" onsubmit="event.preventDefault(); alert(`Thank you! Your consultation for ${selectedDaySlot} at ${selectedTimeSlot} (${selectedConsultMode}) has been booked. Our Chief Civil Engineer will confirm your appointment.`);">
           <div class="form-group">
             <input type="text" placeholder="YOUR FULL NAME" required class="input-field">
             <input type="tel" placeholder="PHONE NUMBER (+91)" required class="input-field">
@@ -329,19 +430,36 @@
               <option style="background: #fff; color: #111;">Station Road / MSK Mill Area</option>
               <option style="background: #fff; color: #111;">Other Area in Kalaburagi District</option>
             </select>
-            <select class="input-field" style="background: #ffffff; color: #111;">
-              <option style="background: #fff; color: #111;">PROJECT TYPE</option>
-              <option style="background: #fff; color: #111;">Independent Luxury Villa / House</option>
-              <option style="background: #fff; color: #111;">Commercial Building / Showroom</option>
-              <option style="background: #fff; color: #111;">Apartment Complex / Gated Community</option>
-              <option style="background: #fff; color: #111;">Industrial Warehouse / Factory</option>
-            </select>
           </div>
-          <div class="form-group" style="margin-top: 1rem;">
-            <input type="text" placeholder="PLOT DIMENSION OR APPROX BUILT-UP AREA (e.g. 30x40, 40x60, 3000 sq ft)" class="input-field" style="width: 100%;">
-          </div>
-          <button type="submit" class="btn-submit" style="background: var(--gold-accent); color: #ffffff; font-size: 0.85rem;">REQUEST FREE KALABURAGI BOQ & CONSULTATION</button>
+          <button type="submit" class="btn-submit" style="background: var(--gold-accent); color: #ffffff; font-size: 0.85rem; margin-top: 1rem;">CONFIRM APPOINTMENT & REQUEST BOQ</button>
         </form>
+
+      </div>
+    </div>
+
+    <!-- SIDE-BY-SIDE BEFORE / AFTER SLIDER (One step above footer on Home Page Only) -->
+    <div class="section-padding" style="background-color: #ffffff; border-top: 1px solid var(--border-subtle);">
+      <div class="container text-center">
+        <span class="section-tag">STRUCTURAL TRANSFORMATION SHOWCASE</span>
+        <h2 class="section-title">FROM CONCRETE SHELL TO TIMELINES LEGACY</h2>
+        <p class="cta-subtext" style="margin-bottom: 2.5rem;">Hover or drag across the divider to compare the structural construction shell vs the completed residence.</p>
+        
+        <div id="side-by-side-container" class="side-by-side-container">
+          <!-- After Image (Bottom Layer) -->
+          <img src="assets/house_after_construction.png" alt="After Construction - Completed Residence" class="sbs-img sbs-after">
+          
+          <!-- Before Image (Clipped Top Layer) -->
+          <div id="sbs-before-wrapper" class="sbs-before-wrapper">
+            <img src="assets/house_before_construction.png" alt="Before Construction - Structural Concrete Shell" class="sbs-img sbs-before">
+          </div>
+          
+          <!-- Divider Line & Handle -->
+          <div id="sbs-divider" class="sbs-divider">
+            <div class="sbs-handle">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M18 8L22 12L18 16M6 8L2 12L6 16"/></svg>
+            </div>
+          </div>
+        </div>
       </div>
     </div>
 
@@ -361,6 +479,7 @@
               <li><a href="index.html">Home</a></li>
               <li><a href="properties.html">Services</a></li>
               <li><a href="architecture.html">Projects</a></li>
+              <li><a href="gallery.html">3D Gallery</a></li>
               <li><a href="about.html">About Us</a></li>
               <li><a href="contact.html">Contact Us</a></li>
             </ul>
@@ -396,33 +515,5 @@
   </section>
 
   <script src="script.js"></script>
-
-  <!-- Kalaburagi Cost Calculator Script -->
-  <script>
-    function setSqft(val) {
-      document.getElementById('calc-sqft').value = val;
-      calculateKalaburagiCost();
-    }
-
-    function calculateKalaburagiCost() {
-      const sqftInput = document.getElementById('calc-sqft');
-      const tierInput = document.getElementById('calc-tier');
-      const resultElem = document.getElementById('calc-result');
-
-      let sqft = parseFloat(sqftInput.value) || 0;
-      let rate = parseFloat(tierInput.value) || 2650;
-
-      let total = sqft * rate;
-
-      let formatted = '';
-      if (total >= 10000000) {
-        formatted = '₹' + (total / 10000000).toFixed(2) + ' Crores';
-      } else {
-        formatted = '₹' + (total / 100000).toFixed(2) + ' Lakhs';
-      }
-
-      resultElem.textContent = formatted;
-    }
-  </script>
 </body>
 </html>

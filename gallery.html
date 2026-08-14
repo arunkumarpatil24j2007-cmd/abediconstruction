@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>COMPLETED PROJECTS GALLERY — Aura Constructions Kalaburagi</title>
+  <meta name="description" content="Explore completed luxury villas, courtyard residences, and commercial landmarks in Kalaburagi with an interactive 3D orbital wheel gallery.">
+  
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;600;800;900&display=swap" rel="stylesheet">
+  
+  <!-- Lenis & GSAP CDN -->
+  <script src="https://cdn.jsdelivr.net/npm/lenis@1.1.9/dist/lenis.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- Minimal Header -->
+  <header class="navbar">
+    <a href="index.html" class="nav-logo">AURA <span style="font-weight:300; font-size:0.72rem; letter-spacing:0.22em; opacity:0.85; display:block; color:var(--gold-accent);">KALABURAGI</span></a>
+    <nav class="nav-links">
+      <a href="index.html">HOME</a>
+      <a href="properties.html">SERVICES</a>
+      <a href="architecture.html">PROJECTS</a>
+      <a href="gallery.html" class="active">GALLERY</a>
+      <a href="about.html">ABOUT US</a>
+      <a href="contact.html">CONTACT</a>
+    </nav>
+    <a href="contact.html" class="btn-inquire">GET FREE ESTIMATE</a>
+  </header>
+
+  <!-- Page Banner -->
+  <section class="page-header">
+    <div class="container">
+      <span class="section-tag">COMPLETED RESIDENCES & LANDMARKS</span>
+      <h1 class="page-title">3D ORBITAL PORTFOLIO GALLERY</h1>
+      <p class="page-subtitle">SCROLL DOWN TO ROTATE THE 3D WHEEL & EXPLORE FINISHED ARCHITECTURAL SHOWCASES</p>
+    </div>
+  </section>
+
+  <!-- 3D ORBITAL IMAGE WHEEL SECTION (GSAP ScrollTrigger Animation) -->
+  <section id="oiw-section" class="oiw-section">
+    <div id="oiw-viewport" class="oiw-viewport">
+      
+      <!-- 3D Wheel Container -->
+      <div id="oiw-wheel" class="oiw-wheel">
+        
+        <!-- Card 1 -->
+        <figure class="oiw-item" data-label="Aiwan-e-Shahi Villa" data-subtitle="Royal Shahabad Courtyard Manor">
+          <div class="oiw-item-bg" style="background-image: url('assets/luxury_residential_construction.png');"></div>
+        </figure>
+
+        <!-- Card 2 -->
+        <figure class="oiw-item" data-label="Teak & Glass Residence" data-subtitle="Contemporary Modern Indian Home">
+          <div class="oiw-item-bg" style="background-image: url('assets/house_after_construction.png');"></div>
+        </figure>
+
+        <!-- Card 3 -->
+        <figure class="oiw-item" data-label="Sedam Commercial Tower" data-subtitle="12-Story Grade-A Corporate Landmark">
+          <div class="oiw-item-bg" style="background-image: url('assets/commercial_tower_construction.png');"></div>
+        </figure>
+
+        <!-- Card 4 -->
+        <figure class="oiw-item" data-label="Double-Height Living" data-subtitle="Italian Statuario Marble Interior">
+          <div class="oiw-item-bg" style="background-image: url('assets/gallery_interior_living.png');"></div>
+        </figure>
+
+        <!-- Card 5 -->
+        <figure class="oiw-item" data-label="Rooftop Terrace Pool" data-subtitle="Cantilevered Lap Pool & Fire Pit">
+          <div class="oiw-item-bg" style="background-image: url('assets/gallery_terrace_garden.png');"></div>
+        </figure>
+
+        <!-- Card 6 -->
+        <figure class="oiw-item" data-label="Ring Road Infra Span" data-subtitle="3.5 KM Pre-Stressed Elevated Flyover">
+          <div class="oiw-item-bg" style="background-image: url('assets/heavy_infra_bridge.png');"></div>
+        </figure>
+
+        <!-- Card 7 -->
+        <figure class="oiw-item" data-label="Gubbi Colony Executive" data-subtitle="Smart Home & Solar Integration">
+          <div class="oiw-item-bg" style="background-image: url('assets/construction_machinery_fleet.png');"></div>
+        </figure>
+
+        <!-- Card 8 -->
+        <figure class="oiw-item" data-label="Design Studio & Lounge" data-subtitle="Sedam Road Experience Center">
+          <div class="oiw-item-bg" style="background-image: url('assets/experience_lounge.png');"></div>
+        </figure>
+
+      </div>
+
+      <!-- Bottom Centered Subtitle & Title Track -->
+      <div style="position: absolute; bottom: 8vh; left: 0; right: 0; pointer-events: none; z-index: 30; text-align: center;">
+        <div id="oiw-subtitle" style="font-size: clamp(0.75rem,1.2vw,0.9rem); font-weight: 800; letter-spacing: 0.22em; color: var(--gold-accent); margin-bottom: 0.8rem; text-transform: uppercase;">
+          Royal Shahabad Courtyard Manor
+        </div>
+
+        <div style="pointer-events: auto; max-width: 90vw; width: 760px; margin: 0 auto; overflow: hidden; padding: 0.5rem 0;">
+          <div id="oiw-title-track" style="display: flex; align-items: center; justify-content: center; transition: transform 0.4s ease;">
+            <!-- Rendered by JS -->
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <div class="footer-brand" style="color: var(--gold-accent);">AURA CONSTRUCTIONS KALABURAGI</div>
+          <p class="footer-desc">
+            Kalaburagi's premier civil engineering and construction firm. Delivering luxury villas, commercial towers, and infrastructure across Sedam Road, Aiwan-e-Shahi, and Ring Road.
+          </p>
+        </div>
+        <div>
+          <h4 class="footer-heading">NAVIGATION</h4>
+          <ul class="footer-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="properties.html">Services</a></li>
+            <li><a href="architecture.html">Projects</a></li>
+            <li><a href="gallery.html">3D Gallery</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="contact.html">Contact Us</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="footer-heading">KALABURAGI HQ</h4>
+          <p class="footer-desc">
+            Aura Tower, Opp. ESI Hospital, Sedam Road, Kalaburagi 585105<br>
+            Direct Line: +91 (8472) 250 888
+          </p>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        © 2026 AURA CONSTRUCTIONS KALABURAGI PVT LTD. ALL RIGHTS RESERVED.
+      </div>
+    </div>
+  </footer>
+
+  <!-- 3D Orbital Wheel Script (GSAP + ScrollTrigger) -->
+  <script>
+    gsap.registerPlugin(ScrollTrigger);
+
+    (function() {
+      const section = document.getElementById('oiw-section');
+      const wheel = document.getElementById('oiw-wheel');
+      const items = Array.from(document.querySelectorAll('.oiw-item'));
+      const subtitleElem = document.getElementById('oiw-subtitle');
+      const titleTrack = document.getElementById('oiw-title-track');
+
+      if (!section || !wheel || items.length === 0) return;
+
+      const totalItems = items.length;
+      let activeIndex = 0;
+
+      // Populate Title Track Buttons
+      items.forEach((item, i) => {
+        const label = item.getAttribute('data-label') || `Image ${i+1}`;
+        const btn = document.createElement('button');
+        btn.className = `oiw-title-item ${i === 0 ? 'active' : ''}`;
+        btn.textContent = label;
+        btn.onclick = () => scrollToItem(i);
+        titleTrack.appendChild(btn);
+      });
+
+      function updateWheel(progress) {
+        const turns = 3.5;
+        const radius = 800; // Wheel Radius
+        const topAnchor = -Math.PI / 2;
+        const focusArc = Math.PI * 0.35;
+
+        const rotation = -progress * turns * Math.PI * 2;
+        const focusedIndex = Math.floor((progress * turns * totalItems) % totalItems);
+        const safeIndex = Math.min(totalItems - 1, Math.max(0, focusedIndex));
+
+        items.forEach((item, index) => {
+          const base = (index / totalItems) * Math.PI * 2 - Math.PI;
+          const theta = base + rotation;
+          const x = Math.cos(theta) * radius;
+          const y = Math.sin(theta) * radius;
+
+          // Angular distance to top focus zone
+          let rawDiff = theta - topAnchor;
+          let distanceToFocus = Math.abs(Math.atan2(Math.sin(rawDiff), Math.cos(rawDiff)));
+          let focusIntensity = Math.min(1, distanceToFocus / focusArc);
+
+          let blur = focusIntensity * 6;
+          let brightness = 120 - (focusIntensity * 60);
+          let scale = 1 - (focusIntensity * 0.12);
+          let zIndex = Math.round((1 - focusIntensity) * 100);
+
+          item.style.transform = `translate(${x}px, ${y}px) translate(-50%, -50%) scale(${scale})`;
+          item.style.filter = `blur(${blur}px) brightness(${brightness}%)`;
+          item.style.zIndex = zIndex;
+        });
+
+        if (safeIndex !== activeIndex) {
+          activeIndex = safeIndex;
+          updateActiveTitle(activeIndex);
+        }
+      }
+
+      function updateActiveTitle(idx) {
+        const subtitle = items[idx]?.getAttribute('data-subtitle') || '';
+        if (subtitleElem) subtitleElem.textContent = subtitle;
+
+        const buttons = titleTrack.querySelectorAll('.oiw-title-item');
+        buttons.forEach((btn, i) => {
+          if (i === idx) {
+            btn.classList.add('active');
+          } else {
+            btn.classList.remove('active');
+          }
+        });
+      }
+
+      function scrollToItem(idx) {
+        const scrollRange = section.offsetHeight - window.innerHeight;
+        const targetProgress = (idx / totalItems) / 3.5;
+        const targetY = section.offsetTop + (targetProgress * scrollRange);
+
+        window.scrollTo({ top: targetY, behavior: 'smooth' });
+      }
+
+      // ScrollTrigger
+      ScrollTrigger.create({
+        trigger: section,
+        start: 'top top',
+        end: 'bottom bottom',
+        scrub: 1,
+        onUpdate: (self) => {
+          updateWheel(self.progress);
+        }
+      });
+
+      updateWheel(0);
+    })();
+
+    if (typeof Lenis !== 'undefined') {
+      const lenis = new Lenis({ duration: 1.2, smoothWheel: true });
+      function raf(time) { lenis.raf(time); requestAnimationFrame(raf); }
+      requestAnimationFrame(raf);
+    }
+  </script>
+</body>
+</html>
