@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>THE COLLECTION — Aura Residences Bangalore</title>
-  <meta name="description" content="Explore ultra-luxury sky villas, penthouses, and private hill estates across Bangalore.">
+  <title>KALABURAGI CONSTRUCTION SERVICES & ESTIMATES — Aura Constructions</title>
+  <meta name="description" content="Turnkey construction services in Kalaburagi. Transparent BOQ pricing, Fe-550D TMT steel, 100% KDA & RERA compliance for luxury villas, commercial hubs, and apartments.">
   
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -17,126 +17,127 @@
 
   <!-- Minimal Header -->
   <header class="navbar">
-    <a href="index.html" class="nav-logo">AURA</a>
+    <a href="index.html" class="nav-logo">AURA <span style="font-weight:300; font-size:0.72rem; letter-spacing:0.22em; opacity:0.85; display:block; color:var(--gold-accent);">KALABURAGI</span></a>
     <nav class="nav-links">
       <a href="index.html">HOME</a>
-      <a href="properties.html" class="active">PROPERTIES</a>
-      <a href="architecture.html">ARCHITECTURE</a>
-      <a href="about.html">ABOUT</a>
+      <a href="properties.html" class="active">SERVICES</a>
+      <a href="architecture.html">PROJECTS</a>
+      <a href="about.html">ABOUT US</a>
       <a href="contact.html">CONTACT</a>
     </nav>
-    <a href="contact.html" class="btn-inquire">INQUIRE</a>
+    <a href="contact.html" class="btn-inquire">GET FREE ESTIMATE</a>
   </header>
 
   <!-- Page Banner -->
   <section class="page-header">
     <div class="container">
-      <span class="section-tag">BANGALORE PORTFOLIO</span>
-      <h1 class="page-title">THE COLLECTION</h1>
-      <p class="page-subtitle">CURATED SKY VILLAS, DUPLEX PENTHOUSES & PRIVATE HILL ESTATES</p>
+      <span class="section-tag">TRUSTED SERVICES IN KALABURAGI</span>
+      <h1 class="page-title">KALABURAGI CONSTRUCTION CAPABILITIES</h1>
+      <p class="page-subtitle">TRANSPARENT BOQ PRICING, RERA APPROVED CONTRACTING & BESPOKE LUXURY EXECUTION</p>
     </div>
   </section>
 
-  <!-- Filterable Portfolio Grid -->
-  <section class="section-padding" style="background-color: #060608;">
+  <!-- Filterable Services Grid -->
+  <section class="section-padding" style="background-color: var(--bg-color);">
     <div class="container">
       
       <!-- Interactive Filter Bar -->
       <div class="filter-bar">
-        <button class="filter-btn active" onclick="filterCategory('all')">ALL RESIDENCES</button>
-        <button class="filter-btn" onclick="filterCategory('sky-villas')">SKY VILLAS</button>
-        <button class="filter-btn" onclick="filterCategory('penthouses')">PENTHOUSES</button>
-        <button class="filter-btn" onclick="filterCategory('estates')">PRIVATE ESTATES</button>
+        <button class="filter-btn active" onclick="filterCategory('all', event)">ALL SERVICES</button>
+        <button class="filter-btn" onclick="filterCategory('villas', event)">LUXURY VILLAS</button>
+        <button class="filter-btn" onclick="filterCategory('commercial', event)">COMMERCIAL HUBS</button>
+        <button class="filter-btn" onclick="filterCategory('apartments', event)">APARTMENT TOWERS</button>
+        <button class="filter-btn" onclick="filterCategory('turnkey', event)">TURNKEY EPC</button>
       </div>
 
-      <!-- Properties Grid -->
+      <!-- Services Grid -->
       <div class="projects-grid" id="properties-grid">
         
-        <!-- Residence 1 -->
-        <div class="project-card" data-category="penthouses">
+        <!-- Service 1: Luxury Villas -->
+        <div class="project-card" data-category="villas">
           <div class="project-img-wrapper">
-            <img src="assets/sadashivanagar_pinnacle.png" alt="Sadashivanagar Pinnacle" class="project-img">
-            <span class="project-badge">SADASHIVANAGAR</span>
+            <img src="assets/luxury_residential_construction.png" alt="Luxury Villa Construction Kalaburagi" class="project-img">
+            <span class="project-badge">LUXURY VILLAS</span>
           </div>
           <div class="project-content">
-            <span class="project-location">NORTH BENGALURU</span>
-            <h3 class="project-title">THE PINNACLE AT SADASHIVANAGAR</h3>
+            <span class="project-location">AIWAN-E-SHAHI / GUBBI COLONY</span>
+            <h3 class="project-title">BESPOKE RESIDENTIAL VILLAS</h3>
             <p style="color: var(--text-muted); font-size: 0.8rem; margin-bottom: 1rem;">
-              Double-height duplex penthouse overlooking Sankey Tank with private lap pool and Italian statuario marble flooring.
+              Custom architectural villa construction combining local Shahabad stone facades, double-height courtyards, and Italian statuario marble flooring.
             </p>
             <div class="project-specs">
-              <span>7,200 SQ FT</span>
-              <span>5 BEDS</span>
-              <span>FLOOR 24 & 25</span>
+              <span>Fe-550D STEEL</span>
+              <span>SHAHABAD STONE</span>
+              <span>30-YR GUARANTEE</span>
             </div>
-            <div class="project-price">₹42.5 Cr</div>
-            <a href="contact.html" class="btn-card-action">INQUIRE PRIVATELY</a>
+            <div class="project-price">Starting: ₹2,650 / sq ft</div>
+            <a href="contact.html" class="btn-card-action">REQUEST VILLA ESTIMATE</a>
           </div>
         </div>
 
-        <!-- Residence 2 -->
-        <div class="project-card" data-category="sky-villas">
+        <!-- Service 2: Commercial Hubs -->
+        <div class="project-card" data-category="commercial">
           <div class="project-img-wrapper">
-            <img src="assets/indiranagar_sky_villa.png" alt="Indiranagar Sky Villa" class="project-img">
-            <span class="project-badge">INDIRANAGAR</span>
+            <img src="assets/commercial_tower_construction.png" alt="Commercial Construction Kalaburagi" class="project-img">
+            <span class="project-badge">COMMERCIAL</span>
           </div>
           <div class="project-content">
-            <span class="project-location">EAST BENGALURU</span>
-            <h3 class="project-title">SKY VILLA AT 100FT ROAD</h3>
+            <span class="project-location">SEDAM ROAD / STATION ROAD</span>
+            <h3 class="project-title">COMMERCIAL TOWERS & SHOWROOMS</h3>
             <p style="color: var(--text-muted); font-size: 0.8rem; margin-bottom: 1rem;">
-              Ultra-exclusive single-floor residence with a 45ft cantilevered private pool over the tree line of Indiranagar.
+              Turnkey civil execution for corporate headquarters, retail showrooms, and hospital buildings with integrated MEP & thermal glass facades.
             </p>
             <div class="project-specs">
-              <span>6,100 SQ FT</span>
-              <span>4 BEDS</span>
-              <span>PRIVATE POOL</span>
+              <span>GRADE-A CONCRETE</span>
+              <span>100% KDA COMPLIANT</span>
+              <span>ELEVATOR READY</span>
             </div>
-            <div class="project-price">₹34.0 Cr</div>
-            <a href="contact.html" class="btn-card-action">INQUIRE PRIVATELY</a>
+            <div class="project-price">Scope: Custom BOQ</div>
+            <a href="contact.html" class="btn-card-action">REQUEST COMMERCIAL ESTIMATE</a>
           </div>
         </div>
 
-        <!-- Residence 3 -->
-        <div class="project-card" data-category="estates">
+        <!-- Service 3: Apartments -->
+        <div class="project-card" data-category="apartments">
           <div class="project-img-wrapper">
-            <img src="assets/nandi_hills_estate.png" alt="Nandi Hills Estate" class="project-img">
-            <span class="project-badge">NANDI HILLS</span>
+            <img src="assets/heavy_infra_bridge.png" alt="Apartment Construction Kalaburagi" class="project-img">
+            <span class="project-badge">APARTMENTS</span>
           </div>
           <div class="project-content">
-            <span class="project-location">GREATER BENGALURU</span>
-            <h3 class="project-title">ZENITH SANCTUARY ESTATE</h3>
+            <span class="project-location">RING ROAD / JAY NAGAR</span>
+            <h3 class="project-title">MULTI-FAMILY APARTMENTS</h3>
             <p style="color: var(--text-muted); font-size: 0.8rem; margin-bottom: 1rem;">
-              Contemporary hill-top architectural compound surrounded by 1.5 acres of private botanical gardens and helipad.
+              High-efficiency residential apartment towers engineered for low maintenance, subterranean stilt parking, and solar rainwater integration.
             </p>
             <div class="project-specs">
-              <span>12,500 SQ FT</span>
-              <span>6 BEDS</span>
-              <span>1.5 ACRES</span>
+              <span>RERA APPROVED</span>
+              <span>SEISMIC ZONE III</span>
+              <span>ON-TIME PROMISE</span>
             </div>
-            <div class="project-price">₹58.0 Cr</div>
-            <a href="contact.html" class="btn-card-action">INQUIRE PRIVATELY</a>
+            <div class="project-price">Scope: Custom BOQ</div>
+            <a href="contact.html" class="btn-card-action">REQUEST APARTMENT BOQ</a>
           </div>
         </div>
 
-        <!-- Residence 4 -->
-        <div class="project-card" data-category="sky-villas">
+        <!-- Service 4: Turnkey EPC -->
+        <div class="project-card" data-category="turnkey">
           <div class="project-img-wrapper">
-            <img src="assets/sadashivanagar_pinnacle.png" alt="Whitefield Sky Mansion" class="project-img">
-            <span class="project-badge">WHITEFIELD</span>
+            <img src="assets/construction_machinery_fleet.png" alt="Turnkey EPC Contracting Kalaburagi" class="project-img">
+            <span class="project-badge">TURNKEY EPC</span>
           </div>
           <div class="project-content">
-            <span class="project-location">EPIP ZONE, WHITEFIELD</span>
-            <h3 class="project-title">THE AURA SKY MANSION</h3>
+            <span class="project-location">ALL KALABURAGI DISTRICT</span>
+            <h3 class="project-title">COMPLETE TURNKEY CONTRACTING</h3>
             <p style="color: var(--text-muted); font-size: 0.8rem; margin-bottom: 1rem;">
-              Seamless automated smart residence with private glass elevator and temperature-controlled wine cellar.
+              From architectural blueprint design and KDA plan approval to complete structural build, interior woodwork, and key handover.
             </p>
             <div class="project-specs">
-              <span>8,400 SQ FT</span>
-              <span>5 BEDS</span>
-              <span>360° SKY DECK</span>
+              <span>ZERO COST-OVERRUN</span>
+              <span>DAILY SITE UPDATES</span>
+              <span>FIXED TIMELINE</span>
             </div>
-            <div class="project-price">₹38.5 Cr</div>
-            <a href="contact.html" class="btn-card-action">INQUIRE PRIVATELY</a>
+            <div class="project-price">100% Fixed Contract</div>
+            <a href="contact.html" class="btn-card-action">REQUEST TURNKEY ESTIMATE</a>
           </div>
         </div>
 
@@ -149,48 +150,42 @@
     <div class="container">
       <div class="footer-grid">
         <div>
-          <div class="footer-brand">AURA RESIDENCES</div>
+          <div class="footer-brand">AURA CONSTRUCTIONS KALABURAGI</div>
           <p class="footer-desc">
-            Pioneering ultra-luxury architectural sanctuaries across Sadashivanagar, Indiranagar, and Nandi Hills in Bengaluru.
+            Kalaburagi's premier civil engineering and construction firm. Delivering luxury villas, commercial towers, and infrastructure across Sedam Road, Aiwan-e-Shahi, and Ring Road.
           </p>
         </div>
         <div>
           <h4 class="footer-heading">NAVIGATION</h4>
           <ul class="footer-links">
             <li><a href="index.html">Home</a></li>
-            <li><a href="properties.html">The Collection</a></li>
-            <li><a href="architecture.html">Architecture & Craft</a></li>
-            <li><a href="about.html">Our Heritage</a></li>
-            <li><a href="contact.html">Private Concierge</a></li>
+            <li><a href="properties.html">Services</a></li>
+            <li><a href="architecture.html">Projects</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="contact.html">Contact Us</a></li>
           </ul>
         </div>
         <div>
-          <h4 class="footer-heading">LOCATIONS</h4>
-          <ul class="footer-links">
-            <li><a href="properties.html">Sadashivanagar, Bengaluru</a></li>
-            <li><a href="properties.html">100ft Road, Indiranagar</a></li>
-            <li><a href="properties.html">Nandi Hills Sanctuary</a></li>
-          </ul>
-        </div>
-        <div>
-          <h4 class="footer-heading">EXPERIENCE CENTER</h4>
+          <h4 class="footer-heading">KALABURAGI HQ</h4>
           <p class="footer-desc">
-            Aura Design Studio, 100ft Road, Indiranagar, Bengaluru, Karnataka 560038
+            Aura Tower, Opp. ESI Hospital, Sedam Road, Kalaburagi 585105<br>
+            Direct Line: +91 (8472) 250 888
           </p>
         </div>
       </div>
       <div class="footer-bottom">
-        © 2026 AURA RESIDENCES BANGALORE PVT LTD. ALL RIGHTS RESERVED.
+        © 2026 AURA CONSTRUCTIONS KALABURAGI PVT LTD. ALL RIGHTS RESERVED.
       </div>
     </div>
   </footer>
 
   <script>
-    // Simple Client-side Filter
-    function filterCategory(cat) {
+    function filterCategory(cat, e) {
       const buttons = document.querySelectorAll('.filter-btn');
       buttons.forEach(b => b.classList.remove('active'));
-      event.target.classList.add('active');
+      if (e && e.target) {
+        e.target.classList.add('active');
+      }
 
       const cards = document.querySelectorAll('#properties-grid .project-card');
       cards.forEach(c => {
@@ -202,7 +197,6 @@
       });
     }
 
-    // Lenis Smooth Scroll Setup
     if (typeof Lenis !== 'undefined') {
       const lenis = new Lenis({ duration: 1.2, smoothWheel: true });
       function raf(time) { lenis.raf(time); requestAnimationFrame(raf); }
