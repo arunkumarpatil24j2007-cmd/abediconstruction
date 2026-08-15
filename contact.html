@@ -76,45 +76,46 @@
       </div>
 
       <!-- Free BOQ Form -->
-      <div style="background: #ffffff; padding: 3rem; border-radius: 20px; border: 1px solid rgba(200,134,16,0.3); box-shadow: 0 10px 35px rgba(0,0,0,0.05);">
-        <span class="section-tag" style="margin-bottom: 0.5rem;">FREE CONSULTATION</span>
-        <h3 style="font-size: 1.8rem; font-weight: 900; margin-bottom: 2rem; color: #111318;">GET FREE KALABURAGI BOQ</h3>
+      <div class="wizard-card-wrapper" style="text-align: left; background: rgba(255, 255, 255, 0.96); backdrop-filter: blur(20px); border-radius: 28px; border: 1px solid rgba(200,134,16,0.35); box-shadow: 0 25px 70px rgba(0,0,0,0.12); padding: 3rem 2.5rem; margin: 0;">
+        <span class="section-tag" style="margin-bottom: 0.4rem; color: var(--gold-accent); font-weight: 800;">FREE STRUCTURAL CONSULTATION</span>
+        <h3 style="font-size: 1.85rem; font-weight: 900; margin-bottom: 0.4rem; color: #111318; letter-spacing: -0.02em;">GET FREE KALABURAGI BOQ</h3>
+        <p style="color: var(--text-muted); font-size: 0.85rem; font-weight: 600; margin-bottom: 2rem;">Itemized structural estimate & material quotation within 2 hours.</p>
 
-        <form class="cta-form" style="max-width: 100%;" onsubmit="event.preventDefault(); alert('Thank you! Our Chief Civil Engineer from our Sedam Road office will contact you within 2 hours with your BOQ estimate.');">
+        <form class="cta-form" style="max-width: 100%; display: flex; flex-direction: column; gap: 1.2rem;" onsubmit="event.preventDefault(); alert('Thank you! Our Chief Civil Engineer from our Sedam Road office will contact you within 2 hours with your BOQ estimate.');">
           <div>
-            <label style="display: block; font-size: 0.68rem; font-weight: 800; letter-spacing: 0.2em; color: var(--gold-accent); margin-bottom: 0.6rem;">FULL NAME</label>
-            <input type="text" placeholder="e.g. Anand Patil / Dr. Sharanbasappa" required class="input-field">
+            <label style="display: block; font-size: 0.72rem; font-weight: 800; letter-spacing: 0.15em; color: #111318; margin-bottom: 0.5rem;">FULL NAME</label>
+            <input type="text" placeholder="e.g. Anand Patil / Dr. Sharanbasappa" required class="theme-input-text">
           </div>
 
           <div>
-            <label style="display: block; font-size: 0.68rem; font-weight: 800; letter-spacing: 0.2em; color: var(--gold-accent); margin-bottom: 0.6rem;">PHONE NUMBER (+91)</label>
-            <input type="tel" placeholder="+91 98765 43210" required class="input-field">
+            <label style="display: block; font-size: 0.72rem; font-weight: 800; letter-spacing: 0.15em; color: #111318; margin-bottom: 0.5rem;">PHONE NUMBER (+91)</label>
+            <input type="tel" placeholder="+91 98765 43210" required class="theme-input-text">
           </div>
 
           <div>
-            <label style="display: block; font-size: 0.68rem; font-weight: 800; letter-spacing: 0.2em; color: var(--gold-accent); margin-bottom: 0.6rem;">PLOT LOCATION IN KALABURAGI</label>
-            <select class="input-field" style="background: #ffffff; color: #111;">
-              <option style="background: #fff; color: #111;">Sedam Road Area</option>
-              <option style="background: #fff; color: #111;">Aiwan-e-Shahi / Officers Layout</option>
-              <option style="background: #fff; color: #111;">Ring Road Corridor</option>
-              <option style="background: #fff; color: #111;">Gubbi Colony / Jay Nagar</option>
-              <option style="background: #fff; color: #111;">Station Road / MSK Mill Area</option>
-              <option style="background: #fff; color: #111;">Textile / Industrial Park Area</option>
-              <option style="background: #fff; color: #111;">Other Area in Kalaburagi District</option>
+            <label style="display: block; font-size: 0.72rem; font-weight: 800; letter-spacing: 0.15em; color: #111318; margin-bottom: 0.5rem;">PLOT LOCATION IN KALABURAGI</label>
+            <select class="theme-select-dropdown">
+              <option value="Sedam Road">Sedam Road Area</option>
+              <option value="Aiwan-e-Shahi">Aiwan-e-Shahi / Officers Layout</option>
+              <option value="Ring Road">Ring Road Corridor</option>
+              <option value="Gubbi Colony">Gubbi Colony / Jay Nagar</option>
+              <option value="Station Road">Station Road / MSK Mill Area</option>
+              <option value="Textile Park">Textile / Industrial Park Area</option>
+              <option value="Other">Other Area in Kalaburagi District</option>
             </select>
           </div>
 
           <div>
-            <label style="display: block; font-size: 0.68rem; font-weight: 800; letter-spacing: 0.2em; color: var(--gold-accent); margin-bottom: 0.6rem;">PLOT DIMENSIONS / BUILT-UP AREA</label>
-            <input type="text" placeholder="e.g. 30x40, 40x60, or 4000 sq ft" class="input-field">
+            <label style="display: block; font-size: 0.72rem; font-weight: 800; letter-spacing: 0.15em; color: #111318; margin-bottom: 0.5rem;">PLOT DIMENSIONS / BUILT-UP AREA</label>
+            <input type="text" placeholder="e.g. 30x40, 40x60, or 4,000 sq ft" class="theme-input-text">
           </div>
 
           <div>
-            <label style="display: block; font-size: 0.68rem; font-weight: 800; letter-spacing: 0.2em; color: var(--gold-accent); margin-bottom: 0.6rem;">PROJECT DETAILS / SPECIAL REQUIREMENTS</label>
-            <textarea placeholder="Specify preferred floors, timeline, or architectural ideas..." class="textarea-field"></textarea>
+            <label style="display: block; font-size: 0.72rem; font-weight: 800; letter-spacing: 0.15em; color: #111318; margin-bottom: 0.5rem;">PROJECT DETAILS / SPECIAL REQUIREMENTS</label>
+            <textarea placeholder="Specify preferred floors, timeline, or architectural ideas..." class="theme-input-text" style="border-radius: 20px; min-height: 100px; resize: vertical;"></textarea>
           </div>
 
-          <button type="submit" class="btn-submit" style="background: var(--gold-accent); color: #ffffff; font-size: 0.85rem;">CLAIM FREE STRUCTURAL BOQ & ESTIMATE</button>
+          <button type="submit" class="btn-wizard-next" style="width: 100%; border-radius: 40px; padding: 1.1rem; font-size: 0.88rem; font-weight: 900; margin-top: 0.5rem;">CLAIM FREE STRUCTURAL BOQ & ESTIMATE</button>
         </form>
       </div>
 
