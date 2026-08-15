@@ -116,10 +116,10 @@
     <!-- HOMEPAGE PROJECT SHOWCASE — VERTICAL CARD STACKING ANIMATION (Matching Ref Images 1, 2, 3) -->
     <section id="stacking-section" class="stacking-section">
       <div class="container">
-        <div class="section-header text-center" style="margin-bottom: 2rem;">
-          <span class="section-tag">FEATURED LANDMARKS</span>
-          <h2 class="section-title">COMPLETED SHOWCASES</h2>
-          <p style="color: var(--text-muted); font-size: 0.9rem; max-width: 600px; margin: 0.5rem auto 0;">
+        <div class="section-header text-center" style="margin-bottom: 0.5rem;">
+          <span class="section-tag" style="margin-bottom: 0.2rem;">FEATURED LANDMARKS</span>
+          <h2 class="section-title" style="margin-bottom: 0.1rem; line-height: 1.05;">COMPLETED SHOWCASES</h2>
+          <p style="color: var(--text-muted); font-size: 0.88rem; max-width: 600px; margin: 0.2rem auto 0; font-weight: 600;">
             Scroll to explore our iconic luxury villas and engineering achievements in Kalaburagi.
           </p>
         </div>
@@ -207,16 +207,23 @@
       </div>
     </section>
 
-    <!-- MULTI-STEP HOUSE CONSTRUCTION CALCULATOR (Matching Ref Images 4 & 5) -->
-    <div id="calculator-section" class="section-padding" style="background-color: #ffffff; border-top: 1px solid var(--border-subtle); border-bottom: 1px solid var(--border-subtle);">
-      <div class="container">
+    <!-- MULTI-STEP HOUSE CONSTRUCTION CALCULATOR WITH BLURRED HOUSE BACKGROUND -->
+    <div id="calculator-section" class="calculator-section-wrap">
+      <!-- Blurred Background Image Container -->
+      <div class="calculator-bg-backdrop"></div>
+      <div class="calculator-bg-overlay"></div>
+
+      <div class="container" style="position: relative; z-index: 10;">
         
-        <div class="section-header text-center" style="margin-bottom: 2rem;">
-          <span class="section-tag">HOUSE CONSTRUCTION COST ESTIMATOR</span>
-          <h2 class="section-title">KALABURAGI CALCULATOR WIZARD</h2>
+        <div class="section-header text-center" style="margin-bottom: 2.2rem;">
+          <span class="section-tag" style="color: #d4af37; text-shadow: 0 2px 10px rgba(0,0,0,0.8); letter-spacing: 0.35em;">CALCULATE YOUR HOUSE COST</span>
+          <h2 class="section-title" style="color: #ffffff; text-shadow: 0 4px 20px rgba(0,0,0,0.8); line-height: 1.1;">ESTIMATE YOUR HOME CONSTRUCTION COST</h2>
+          <p style="color: rgba(255,255,255,0.85); font-size: 0.95rem; max-width: 620px; margin: 0.5rem auto 0; font-weight: 600; text-shadow: 0 2px 8px rgba(0,0,0,0.8);">
+            Get an instant structural quotation breakdown & fixed cost contract estimate for your house in Kalaburagi.
+          </p>
         </div>
 
-        <!-- Wizard Wrapper (Ref Images 4 & 5 UI pattern) -->
+        <!-- Wizard Wrapper (Glassmorphic Blur Container over Blurred House Image) -->
         <div class="wizard-card-wrapper">
           
           <!-- Progress Bar & Checkpoint Counter -->
@@ -285,22 +292,22 @@
 
             <!-- STEP 2: Built-Up Area & Location -->
             <div id="calc-step-2" class="wizard-step" style="display: none;">
-              <h3 class="wizard-question-title">What is your plot dimensions & built-up area?</h3>
-              <p class="wizard-question-desc">Specify built-up square footage and select your plot area in Kalaburagi.</p>
+              <h3 class="wizard-question-title">What is your plot dimensions & construction area?</h3>
+              <p class="wizard-question-desc">Specify area size and select your plot location in Kalaburagi.</p>
 
               <div style="margin-bottom: 2rem;">
-                <label style="display: block; font-size: 0.75rem; font-weight: 800; color: #111318; margin-bottom: 0.5rem;">BUILT-UP AREA (SQ FT)</label>
-                <input type="number" id="wizard-sqft" value="2400" min="500" max="50000" class="input-field" style="font-size: 1.2rem; font-weight: 900; color: #111318;" oninput="recalcWizardTotal()">
-                <div style="display: flex; gap: 0.6rem; margin-top: 0.8rem;">
-                  <button type="button" onclick="setWizardSqft(1200)" style="background: #f4f5f8; border: 1px solid rgba(0,0,0,0.1); padding: 0.4rem 0.9rem; border-radius: 8px; font-size: 0.75rem; font-weight: 700; cursor: pointer;">30x40 (1,200 sqft)</button>
-                  <button type="button" onclick="setWizardSqft(2400)" style="background: #f4f5f8; border: 1px solid rgba(0,0,0,0.1); padding: 0.4rem 0.9rem; border-radius: 8px; font-size: 0.75rem; font-weight: 700; cursor: pointer;">40x60 (2,400 sqft)</button>
-                  <button type="button" onclick="setWizardSqft(4000)" style="background: #f4f5f8; border: 1px solid rgba(0,0,0,0.1); padding: 0.4rem 0.9rem; border-radius: 8px; font-size: 0.75rem; font-weight: 700; cursor: pointer;">50x80 (4,000 sqft)</button>
+                <label style="display: block; font-size: 0.75rem; font-weight: 800; color: #111318; margin-bottom: 0.6rem; letter-spacing: 0.15em;">AREA SIZE (SQ FT)</label>
+                <input type="number" id="wizard-sqft" value="2400" min="500" max="50000" class="theme-input-number" oninput="recalcWizardTotal()">
+                <div style="display: flex; gap: 0.6rem; margin-top: 0.8rem; flex-wrap: wrap;">
+                  <button type="button" onclick="setWizardSqft(1200)" class="quick-sqft-pill">30x40 (1,200 sqft)</button>
+                  <button type="button" onclick="setWizardSqft(2400)" class="quick-sqft-pill">40x60 (2,400 sqft)</button>
+                  <button type="button" onclick="setWizardSqft(4000)" class="quick-sqft-pill">50x80 (4,000 sqft)</button>
                 </div>
               </div>
 
               <div style="margin-bottom: 2rem;">
-                <label style="display: block; font-size: 0.75rem; font-weight: 800; color: #111318; margin-bottom: 0.5rem;">KALABURAGI PLOT LOCATION</label>
-                <select id="wizard-location" class="input-field" style="font-size: 0.95rem; font-weight: 700; background: #ffffff; color: #111;" onchange="recalcWizardTotal()">
+                <label style="display: block; font-size: 0.75rem; font-weight: 800; color: #111318; margin-bottom: 0.6rem; letter-spacing: 0.15em;">KALABURAGI PLOT LOCATION</label>
+                <select id="wizard-location" class="theme-select-dropdown" onchange="recalcWizardTotal()">
                   <option value="sedam">Sedam Road (Commercial & Villa Sector)</option>
                   <option value="aiwan">Aiwan-e-Shahi / Officers Layout</option>
                   <option value="ring">Ring Road Corridor</option>
@@ -389,7 +396,33 @@
       </div>
     </div>
 
-    <!-- MULTI-STEP CONSULTATION BOOKING WIZARD (Matching Ref Images 4 & 5) -->
+    <!-- SIDE-BY-SIDE BEFORE / AFTER SLIDER (Positioned above consultation booking) -->
+    <div class="section-padding" style="background-color: #ffffff; border-top: 1px solid var(--border-subtle);">
+      <div class="container text-center">
+        <span class="section-tag">STRUCTURAL TRANSFORMATION SHOWCASE</span>
+        <h2 class="section-title">FROM CONCRETE SHELL TO TIMELINES LEGACY</h2>
+        <p class="cta-subtext" style="margin-bottom: 2.5rem;">Hover or drag across the divider to compare the structural construction shell vs the completed residence.</p>
+        
+        <div id="side-by-side-container" class="side-by-side-container">
+          <!-- After Image (Bottom Layer) -->
+          <img src="assets/house_after_construction.png" alt="After Construction - Completed Residence" class="sbs-img sbs-after">
+          
+          <!-- Before Image (Clipped Top Layer) -->
+          <div id="sbs-before-wrapper" class="sbs-before-wrapper">
+            <img src="assets/house_before_construction.png" alt="Before Construction - Structural Concrete Shell" class="sbs-img sbs-before">
+          </div>
+          
+          <!-- Divider Line & Handle -->
+          <div id="sbs-divider" class="sbs-divider">
+            <div class="sbs-handle">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M18 8L22 12L18 16M6 8L2 12L6 16"/></svg>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- MULTI-STEP CONSULTATION BOOKING WIZARD (Positioned directly above footer) -->
     <div id="inquire" class="cta-wrapper">
       <div class="container">
         
@@ -508,10 +541,10 @@
               <p class="wizard-question-desc">We will confirm your appointment via phone call / WhatsApp.</p>
 
               <form id="book-final-form" onsubmit="handleBookSubmit(event)">
-                <div style="display: flex; flex-direction: column; gap: 1rem; margin-bottom: 1.5rem;">
-                  <input type="text" id="book-name" placeholder="YOUR FULL NAME" required class="input-field">
-                  <input type="tel" id="book-phone" placeholder="PHONE NUMBER (+91)" required class="input-field">
-                  <select id="book-location" class="input-field" style="background: #ffffff; color: #111;">
+                <div style="display: flex; flex-direction: column; gap: 1.2rem; margin-bottom: 1.5rem;">
+                  <input type="text" id="book-name" placeholder="YOUR FULL NAME" required class="theme-input-text">
+                  <input type="tel" id="book-phone" placeholder="PHONE NUMBER (+91)" required class="theme-input-text">
+                  <select id="book-location" class="theme-select-dropdown">
                     <option value="Sedam Road">Sedam Road Area</option>
                     <option value="Aiwan-e-Shahi">Aiwan-e-Shahi / Officers Layout</option>
                     <option value="Ring Road">Ring Road Corridor</option>
@@ -532,32 +565,6 @@
 
         </div>
 
-      </div>
-    </div>
-
-    <!-- SIDE-BY-SIDE BEFORE / AFTER SLIDER (One step above footer on Home Page Only) -->
-    <div class="section-padding" style="background-color: #ffffff; border-top: 1px solid var(--border-subtle);">
-      <div class="container text-center">
-        <span class="section-tag">STRUCTURAL TRANSFORMATION SHOWCASE</span>
-        <h2 class="section-title">FROM CONCRETE SHELL TO TIMELINES LEGACY</h2>
-        <p class="cta-subtext" style="margin-bottom: 2.5rem;">Hover or drag across the divider to compare the structural construction shell vs the completed residence.</p>
-        
-        <div id="side-by-side-container" class="side-by-side-container">
-          <!-- After Image (Bottom Layer) -->
-          <img src="assets/house_after_construction.png" alt="After Construction - Completed Residence" class="sbs-img sbs-after">
-          
-          <!-- Before Image (Clipped Top Layer) -->
-          <div id="sbs-before-wrapper" class="sbs-before-wrapper">
-            <img src="assets/house_before_construction.png" alt="Before Construction - Structural Concrete Shell" class="sbs-img sbs-before">
-          </div>
-          
-          <!-- Divider Line & Handle -->
-          <div id="sbs-divider" class="sbs-divider">
-            <div class="sbs-handle">
-              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M18 8L22 12L18 16M6 8L2 12L6 16"/></svg>
-            </div>
-          </div>
-        </div>
       </div>
     </div>
 
