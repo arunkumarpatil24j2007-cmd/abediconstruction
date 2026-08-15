@@ -226,7 +226,8 @@ body {
   position: sticky;
   top: 0;
   left: 0;
-  width: 100vw;
+  width: 100%;
+  max-width: 100%;
   height: 100vh;
   overflow: hidden;
   display: flex;
@@ -239,8 +240,8 @@ body {
   position: absolute;
   top: 0;
   left: 0;
-  width: 100vw;
-  height: 100vh;
+  width: 100%;
+  height: 100%;
   object-fit: cover;
   z-index: 1;
 }
@@ -1039,7 +1040,8 @@ body {
 
 @media (max-width: 1140px) {
   .sbs-before {
-    width: 100vw;
+    width: 100%;
+    min-width: 100%;
   }
 }
 
@@ -1330,6 +1332,33 @@ body {
 }
 
 @media (max-width: 768px) {
+  .container {
+    padding: 0 1.2rem !important;
+    margin: 0 auto !important;
+    width: 100% !important;
+    max-width: 100% !important;
+    box-sizing: border-box !important;
+  }
+
+  .section-header {
+    text-align: center !important;
+    margin-left: auto !important;
+    margin-right: auto !important;
+  }
+
+  .section-title,
+  .cta-headline,
+  .page-title {
+    text-align: center !important;
+  }
+
+  .wizard-card-wrapper {
+    margin: 0 auto !important;
+    width: 100% !important;
+    max-width: 100% !important;
+    box-sizing: border-box !important;
+  }
+
   .text-stage,
   .text-stage.ts-left,
   .text-stage.ts-right,
@@ -1337,6 +1366,7 @@ body {
     left: 0.8rem !important;
     right: 0.8rem !important;
     padding: 1.2rem 1.1rem !important;
+    box-sizing: border-box !important;
   }
 
   .minimal-headline {
@@ -1363,6 +1393,13 @@ body {
 
   .stacking-cards-container {
     height: 440px;
+    margin: 0 auto !important;
+    width: 100% !important;
+    max-width: 100% !important;
+  }
+  .stacking-card {
+    margin: 0 auto !important;
+    width: 100% !important;
   }
   .stacking-card-badge {
     font-size: 1.4rem;
